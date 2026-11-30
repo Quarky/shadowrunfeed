@@ -12,6 +12,19 @@
     <itunes:image href="https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@main/fantasy-lore/cover.png" />
     <atom:link href="https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@main/fantasy-lore/creatures.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>[D&amp;D Legends and Lore] The Lore of Avernus | D&amp;D Legends and Lore Episode 62</title>
+      <guid isPermaLink="false">fantasy-lore-866b8deadf901b29914b355e91b1ff59e766e81146ac7651f8c9a69485ada1dd</guid>
+      <link>https://podcasts.apple.com/us/podcast/d-d-legends-and-lore/id1769219620</link>
+      <description>From D&amp;D Legends and Lore — William Stark and Omar Timsah / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 33.3/100. Show-level Apple US rating: 4.8/5. Original publisher date: Tue, 24 Nov 2026 11:00:00 -0000. Themes: creatures. Publisher description: The infernal front of the eternal blood war. Here countless legions of devils engage with demonic hordes on blood soaked wastes. Here warlords and generals rise from the carnage as war machines loom large across the battlefield.&amp;nbsp;
+
+Anyone entering Avernus finds a battlefield unlike anywhere else in existence. Evidence of past carnage, such as the ruins of enormous war machines and fields of bleached bones, stretches across the horizon. Through it all, the River Styx winds its way across the </description>
+      <pubDate>Tue, 24 Nov 2026 11:00:00 -0000</pubDate>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP2293472638.mp3" length="39041996" type="audio/mpeg" />
+      <itunes:duration>1932</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
+    </item>
+    <item>
       <title>[Monster Man] Special Episode: Object Monsters</title>
       <guid isPermaLink="false">fantasy-lore-8f1f78c5edfc3372481efc53d898615185c5b1b59f17b2e0fac3103259b1af78</guid>
       <link>https://monsterman.libsyn.com/special-episode-object-monsters</link>
@@ -31,8 +44,25 @@
 
 Azeroth is the name of the world in which the majority of the Warcraft series is set. At its core dwells a slumbering worldsoul, the nascent spirit of a titan. Floating within the infinite reaches of the Great Dark Beyond, Azeroth once fell to the corruption of the Old Gods and their Black Empire, until the Pantheon of Order defeated them and began the Ordering of the planet. It has since been populated by a multitude of different races and creatures, some nativ</description>
       <pubDate>Tue, 17 Nov 2026 11:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP6249091624.mp3" length="147532365" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP6249091624.mp3" length="147602370" type="audio/mpeg" />
       <itunes:duration>3628</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
+    </item>
+    <item>
+      <title>[D&amp;D Legends and Lore] The Lore of Gold Dragons | D&amp;D Legends and Lore Episode 60</title>
+      <guid isPermaLink="false">fantasy-lore-64a4d5d9d6b7783e79c3a6ac535f14e853d23b5d925392dc14cf1c4d199cab15</guid>
+      <link>https://podcasts.apple.com/us/podcast/d-d-legends-and-lore/id1769219620</link>
+      <description>From D&amp;D Legends and Lore — William Stark and Omar Timsah / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 45.7/100. Show-level Apple US rating: 4.8/5. Original publisher date: Tue, 10 Nov 2026 14:00:00 -0000. Themes: creatures. Publisher description: In a world that begets beings of both great evil and great power, Demon Princes, Eye Tyrants, Archliches and more, who or what stands in the way of the inevitable devastation such forces of ill would deliver upon all worlds if left unchecked? Well, someone asking such a question need look no further than the Gold Dragon.
+
+
+Support us on&amp;nbsp;⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠PATREON⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ and check out the first issue of Legend Magazine for free!
+
+We are also on&amp;nbsp;⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Youtube⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
+</description>
+      <pubDate>Tue, 10 Nov 2026 14:00:00 -0000</pubDate>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP5330907336.mp3" length="60243085" type="audio/mpeg" />
+      <itunes:duration>1492</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
     </item>
@@ -61,7 +91,7 @@ Join our ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Disco
 
 Get</description>
       <pubDate>Tue, 03 Nov 2026 11:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP9927217627.mp3" length="71793071" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP9927217627.mp3" length="69523546" type="audio/mpeg" />
       <itunes:duration>1724</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -79,7 +109,7 @@ We are also on&amp;nbsp;⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Youtube⁠�
 
 Join</description>
       <pubDate>Tue, 27 Oct 2026 10:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP3053506775.mp3" length="68670169" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP3053506775.mp3" length="65522932" type="audio/mpeg" />
       <itunes:duration>1624</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -90,7 +120,7 @@ Join</description>
       <link>https://podcasts.apple.com/us/podcast/d-d-legends-and-lore/id1769219620</link>
       <description>From D&amp;D Legends and Lore — William Stark and Omar Timsah / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 35.9/100. Show-level Apple US rating: 4.8/5. Original publisher date: Tue, 20 Oct 2026 10:00:00 -0000. Themes: creatures. Publisher description: Ghouls are among the most iconic corporeal undead. Haunting graveyards, battlefields, and crypts, they hunger for the flesh of living or recently dead creatures. Once human, ghouls are vicious killers driven mad by an unending gnawing hunger. They crave nothing more than to tear into and consume the warm flesh. It consumes their every thought and overrides even their sense of self-preservation. Still, even with their deranged and destroyed minds, ghouls have a terrible cunning which enables them</description>
       <pubDate>Tue, 20 Oct 2026 10:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP8156935846.mp3" length="50235978" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP8156935846.mp3" length="47043809" type="audio/mpeg" />
       <itunes:duration>1162</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -104,7 +134,7 @@ Join</description>
 
 Support us on&amp;nbsp;⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠PATREON⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ and check </description>
       <pubDate>Tue, 13 Oct 2026 10:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP3004367520.mp3" length="61258059" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP3004367520.mp3" length="59323949" type="audio/mpeg" />
       <itunes:duration>1469</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -117,7 +147,7 @@ Support us on&amp;nbsp;⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠PATREON⁠�
 
 The cost of this immortality is death, but the fearless few who pay this price become death’s allies. Indeed, death bestows power upon them. Their fleshless bones clad in skins of armor, their brittle fingers clasping weapons with a grip of iron, these knig</description>
       <pubDate>Tue, 06 Oct 2026 10:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP7500492467.mp3" length="57258413" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP7500492467.mp3" length="55843615" type="audio/mpeg" />
       <itunes:duration>1382</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -134,7 +164,7 @@ Check out our sponsor Tabletone!
 
 Support us on&amp;nbsp;⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠PATREON⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ and check out </description>
       <pubDate>Tue, 29 Sep 2026 10:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP7711556078.mp3" length="103070092" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP7711556078.mp3" length="103791068" type="audio/mpeg" />
       <itunes:duration>2534</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -150,7 +180,7 @@ Check out our sponsor Czepku's new kickstarter Crypts and Dungeons!
 
 Support us on&amp;nbsp;⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠PATREON⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ and check out the first issue of</description>
       <pubDate>Tue, 22 Sep 2026 10:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP7953868468.mp3" length="73912066" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP7953868468.mp3" length="71763749" type="audio/mpeg" />
       <itunes:duration>1780</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -161,7 +191,7 @@ Support us on&amp;nbsp;⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠PATREON⁠�
       <link>https://podcasts.apple.com/us/podcast/d-d-legends-and-lore/id1769219620</link>
       <description>From D&amp;D Legends and Lore — William Stark and Omar Timsah / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 39.0/100. Show-level Apple US rating: 4.8/5. Original publisher date: Tue, 15 Sep 2026 10:00:00 -0000. Themes: creatures. Publisher description: In the sinister land of Thay, scheming mages called Red Wizards dominate a society steeped in magic and deceit. Those without magical or economic power are at the mercy of these fascist mages, who harshly punish any who defy them. The truth is that the Red Wizards are a threat to all of Faerun, held back by the Simbul and Rashemen and their own disorganization. Those who know Thay realize that it is the Red Wizards' own lack of a coherent structure and their refusal to combine forces that keeps </description>
       <pubDate>Tue, 15 Sep 2026 10:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP5478414251.mp3" length="101159854" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP5478414251.mp3" length="98963472" type="audio/mpeg" />
       <itunes:duration>2460</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -172,7 +202,7 @@ Support us on&amp;nbsp;⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠PATREON⁠�
       <link>https://podcasts.apple.com/us/podcast/d-d-legends-and-lore/id1769219620</link>
       <description>From D&amp;D Legends and Lore — William Stark and Omar Timsah / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 55.8/100. Show-level Apple US rating: 4.8/5. Original publisher date: Tue, 08 Sep 2026 10:00:00 -0000. Themes: cultures, creatures. Publisher description: Tavern tales across sunlit lands whisper of the Underdark, a lightless, subterranean realm that is home to fabled races and ancient, unspeakable evil. It is a domain of primeval mysteries and unending war, a hidden world of cruel masters and hopeless slaves, filled with monstrous creatures that were old before humans were born. Aboleths. Beholders. Mind Flayers. Eldritch entities of unspeakable visage. And yet, despite the potentially greater danger posed by these and other horrors of the deep, </description>
       <pubDate>Tue, 08 Sep 2026 10:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP2322956422.mp3" length="136594456" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP2322956422.mp3" length="135311318" type="audio/mpeg" />
       <itunes:duration>3322</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -185,7 +215,7 @@ Support us on&amp;nbsp;⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠PATREON⁠�
 
 But one monster, more than any other, represents the awe and terror humanity can feel before the forces of nature. It represents the inevitability of ever</description>
       <pubDate>Tue, 01 Sep 2026 10:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP4703220548.mp3" length="106493598" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP4703220548.mp3" length="104163469" type="audio/mpeg" />
       <itunes:duration>2590</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -198,7 +228,7 @@ But one monster, more than any other, represents the awe and terror humanity can
 
 His sinister machinations may take centuries, if not millennia, to come to fruition. His master plans extend across universes. And his labyrinthine, insidious intrigues are inex</description>
       <pubDate>Tue, 25 Aug 2026 10:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP9164937351.mp3" length="91815578" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP9164937351.mp3" length="90962935" type="audio/mpeg" />
       <itunes:duration>2260</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -211,7 +241,7 @@ His sinister machinations may take centuries, if not millennia, to come to fruit
 
 One such demon prince is an insidious presence that worms into mortal hearts and minds, and deceives them into turning away from righteousness to embrace brutality. This agent of destruction is Baphomet, known as the Prince of Beasts, the Trampler, the Minotaur Lord, and the Horned King. Born from the churning chaos of the Abyss near the dawn of time, Baphomet is the embodiment of savagery, one of nature’s most destructive aspects, </description>
       <pubDate>Tue, 18 Aug 2026 10:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP8229435862.mp3" length="85297405" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP8229435862.mp3" length="81603685" type="audio/mpeg" />
       <itunes:duration>2026</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -241,7 +271,7 @@ We are also on&amp;nbsp;⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Youtube⁠�
 
 Join our </description>
       <pubDate>Tue, 11 Aug 2026 13:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP7078439229.mp3" length="95014628" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP7078439229.mp3" length="91442116" type="audio/mpeg" />
       <itunes:duration>2272</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -276,7 +306,7 @@ Join our </description>
 
 Ch</description>
       <pubDate>Mon, 27 Jul 2026 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP9002651620.mp3" length="90233530" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP9002651620.mp3" length="90029772" type="audio/mpeg" />
       <itunes:duration>2190</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -316,7 +346,7 @@ We are also on&amp;nbsp;⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Youtube⁠�
 
 Join our ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Discord⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠&amp;nbs</description>
       <pubDate>Tue, 14 Jul 2026 10:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP8678073061.mp3" length="63142352" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP8678073061.mp3" length="61974153" type="audio/mpeg" />
       <itunes:duration>1486</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -347,7 +377,7 @@ We are also on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Youtube⁠⁠⁠
 
 Join our</description>
       <pubDate>Tue, 30 Jun 2026 16:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP1418803513.mp3" length="94303352" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP1418803513.mp3" length="93013945" type="audio/mpeg" />
       <itunes:duration>2262</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -369,7 +399,7 @@ Join our</description>
       <link>https://podcasts.apple.com/us/podcast/d-d-legends-and-lore/id1769219620</link>
       <description>From D&amp;D Legends and Lore — William Stark and Omar Timsah / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 35.1/100. Show-level Apple US rating: 4.8/5. Original publisher date: Tue, 16 Jun 2026 07:00:00 -0000. Themes: creatures. Publisher description: Krakens. They rule the mightiest kingdoms, lightless trenches of crushing pressures where the sun never touches, unreachable seas that writhe in anger, jagged depths under sheer black cliffs. Their home is alien, elemental, and unforgiving. And here they are masters. Cruel geniuses possessing vast strength, they wait in the dark, weaving their plots, slowly considering their next abomination, their next move in an endless evil game of vast complexity. Not merely hulking mindless brutes nor cathe</description>
       <pubDate>Tue, 16 Jun 2026 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP4015609649.mp3" length="67103958" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP4015609649.mp3" length="65793653" type="audio/mpeg" />
       <itunes:duration>1582</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -397,7 +427,7 @@ Support us on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠PATREON⁠⁠⁠⁠�
 
 We </description>
       <pubDate>Tue, 02 Jun 2026 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP7921779727.mp3" length="104902513" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP7921779727.mp3" length="103713416" type="audio/mpeg" />
       <itunes:duration>2530</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -470,7 +500,7 @@ Get your copy of ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Starseekers' Guid
 
 ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Instagram⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</description>
       <pubDate>Tue, 19 May 2026 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP9907455762.mp3" length="55823191" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP9907455762.mp3" length="54533784" type="audio/mpeg" />
       <itunes:duration>1300</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -495,7 +525,7 @@ Get your copy of ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Starseekers' Guide
 
 ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Instagram</description>
       <pubDate>Tue, 05 May 2026 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP2675030450.mp3" length="109225989" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP2675030450.mp3" length="108293937" type="audio/mpeg" />
       <itunes:duration>2644</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -533,7 +563,7 @@ Links:
   
 Lore TA Shaun's second novel, The Dissonance, is out NOW Pantheon/PRH! Buy it ANYWHERE books are sol</description>
       <pubDate>Sat, 25 Apr 2026 05:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/ROBR4174474903.mp3" length="61442081" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/ROBR4174474903.mp3" length="62397533" type="audio/mpeg" />
       <itunes:duration>3915</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/robr3326069327">Dungeons &amp; Dragons Lorecast</source>
@@ -550,7 +580,7 @@ Check out our sponsor Last Arc: Tactics Analogue!
 
 Support us o</description>
       <pubDate>Tue, 21 Apr 2026 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP4419093869.mp3" length="69549778" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP4419093869.mp3" length="66403586" type="audio/mpeg" />
       <itunes:duration>1646</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -579,7 +609,7 @@ We are also on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Youtube⁠⁠⁠⁠�
 
 Join our ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Discord⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</description>
       <pubDate>Tue, 07 Apr 2026 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP2709068343.mp3?updated=1775270291" length="74661884" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP2709068343.mp3?updated=1775270291" length="73444574" type="audio/mpeg" />
       <itunes:duration>1772</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -623,7 +653,7 @@ Links:
   
 Lore TA Shaun's second novel, The Dissonance, is out NOW Pantheon/PRH! Buy it </description>
       <pubDate>Sat, 28 Mar 2026 05:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/ROBR1573714015.mp3?updated=1774706036" length="83863127" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/ROBR1573714015.mp3?updated=1774706036" length="84818579" type="audio/mpeg" />
       <itunes:duration>5316</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/robr3326069327">Dungeons &amp; Dragons Lorecast</source>
@@ -636,7 +666,7 @@ Lore TA Shaun's second novel, The Dissonance, is out NOW Pantheon/PRH! Buy it </
 
 Her rise was meteoric, her reign was ruthless and calamitous, her power was near unrivaled, her exploits that of legend to this day, her ambition and hunger for power </description>
       <pubDate>Mon, 23 Mar 2026 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP4665382461.mp3?updated=1773899958" length="113319429" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP4665382461.mp3?updated=1773899958" length="113365401" type="audio/mpeg" />
       <itunes:duration>2770</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -651,6 +681,17 @@ Her rise was meteoric, her reign was ruthless and calamitous, her power was near
       <itunes:duration>26:58</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <source url="https://monsterman.libsyn.com/rss">Monster Man</source>
+    </item>
+    <item>
+      <title>[D&amp;D Legends and Lore] The Lore of Bahamut | D&amp;D Legends and Lore Episode 36</title>
+      <guid isPermaLink="false">fantasy-lore-f7a8b590b0f608c118f81d6bfc2cef8cb38c0c59e1c6999cc44c6f4a2e5cde49</guid>
+      <link>https://podcasts.apple.com/us/podcast/d-d-legends-and-lore/id1769219620</link>
+      <description>From D&amp;D Legends and Lore — William Stark and Omar Timsah / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 37.7/100. Show-level Apple US rating: 4.8/5. Original publisher date: Mon, 09 Mar 2026 07:00:00 -0000. Themes: creatures. Publisher description: Although scores, perhaps hundreds, of dragons are remembered in the myths and the legendary histories of the mortal world, only a handful of sages know the truth and breadth of the most noble and powerful of all Metallic Dragons. He is Bahamut. And he stands at the forefront among those gods who champion good. Communities founded on principles of justice, equality, and virtue include the Platinum Dragon in their prayers. Mortals do not choose to serve the Platinum Dragon; they are called. Wherev</description>
+      <pubDate>Mon, 09 Mar 2026 07:00:00 -0000</pubDate>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP4516838232.mp3?updated=1772391835" length="70673614" type="audio/mpeg" />
+      <itunes:duration>1704</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
     </item>
     <item>
       <title>[Monster Man] Special Episode: Worldbuilding with Elites</title>
@@ -671,7 +712,7 @@ Her rise was meteoric, her reign was ruthless and calamitous, her power was near
 
 Perhaps that is what makes the Beholder so deadly and terrifying.Few things in t</description>
       <pubDate>Mon, 23 Feb 2026 08:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP3060132633.mp3?updated=1771270756" length="103139338" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP3060132633.mp3?updated=1771270756" length="102753767" type="audio/mpeg" />
       <itunes:duration>2506</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -693,7 +734,7 @@ Perhaps that is what makes the Beholder so deadly and terrifying.Few things in t
       <link>https://podcasts.apple.com/us/podcast/d-d-legends-and-lore/id1769219620</link>
       <description>From D&amp;D Legends and Lore — William Stark and Omar Timsah / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 50.7/100. Show-level Apple US rating: 4.8/5. Original publisher date: Mon, 09 Feb 2026 08:00:00 -0000. Themes: creatures, magic. Publisher description: The young, the romantic, and the adventurous might follow the whistling wind between tall trunks, across deer paths, and down steep valleys until all at once the wood shifts, and high on a forested hill now stands a bright metropolis, its crystal towers glittering as brightly as starlight. Radiant eladrin with shining eyes and silver-spun hair stride gracefully through the city's idyllic streets, and nymphs frolic like children beneath hanging gardens and fruit trees. Fair maidens with eyes the </description>
       <pubDate>Mon, 09 Feb 2026 08:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP9284832861.mp3?updated=1770495064" length="99628871" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP9284832861.mp3?updated=1770495064" length="96482679" type="audio/mpeg" />
       <itunes:duration>2398</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -729,7 +770,7 @@ Perhaps that is what makes the Beholder so deadly and terrifying.Few things in t
 
 Dragon Distiller</description>
       <pubDate>Mon, 26 Jan 2026 08:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP9113068667.mp3?updated=1768757395" length="65260518" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP9113068667.mp3?updated=1768757395" length="64895845" type="audio/mpeg" />
       <itunes:duration>1559</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -772,7 +813,7 @@ Support us on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠PATREON⁠�
 
 We are also on ⁠</description>
       <pubDate>Mon, 12 Jan 2026 08:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP8316622073.mp3?updated=1767977977" length="127669953" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP8316622073.mp3?updated=1767977977" length="126293819" type="audio/mpeg" />
       <itunes:duration>3094</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -822,7 +863,7 @@ Dragon Distillery Handcrafted Spirits⁠
 
 S</description>
       <pubDate>Mon, 08 Dec 2025 08:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP5517022090.mp3?updated=1765039776" length="123696334" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP5517022090.mp3?updated=1765039776" length="123764249" type="audio/mpeg" />
       <itunes:duration>3030</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -837,40 +878,6 @@ S</description>
       <itunes:duration>23:28</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <source url="https://monsterman.libsyn.com/rss">Monster Man</source>
-    </item>
-    <item>
-      <title>[D&amp;D Legends and Lore] The Lore of Owlbears | D&amp;D Legends and Lore Episode 30</title>
-      <guid isPermaLink="false">fantasy-lore-08250364bd2c24f9d49b9a651391ea833d97f7e00080548f6c1ca441d5dc9737</guid>
-      <link>https://podcasts.apple.com/us/podcast/d-d-legends-and-lore/id1769219620</link>
-      <description>From D&amp;D Legends and Lore — William Stark and Omar Timsah / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 41.6/100. Show-level Apple US rating: 4.8/5. Original publisher date: Mon, 24 Nov 2025 08:00:00 -0000. Themes: creatures. Publisher description: Owlbears are terrifying, nocturnal predators that inhabit the forests of the world and the Feywild, where they hunt to satisfy their voracious appetites. Their haunting cries echo through valleys and across plains, warning to travelers that they are on the prowl. Infamous for their unfettered and violent ferocity, and their distinctive half-bear, half-owl appearance, the Owlbear is a one-of-a-kind monster. 
-
-Dragon Distillery Handcrafted Spirits
-
-
-
-Support us on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠PATREON⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</description>
-      <pubDate>Mon, 24 Nov 2025 08:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP9586181554.mp3?updated=1763844380" length="54813400" type="audio/mpeg" />
-      <itunes:duration>1278</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
-    </item>
-    <item>
-      <title>[D&amp;D Legends and Lore] The Lore of Tiamat | D&amp;D Legends and Lore Episode 29</title>
-      <guid isPermaLink="false">fantasy-lore-938966dc4b6a5c3048a0d0407e0688327fc41da791ee85662b3406ca873ed0a3</guid>
-      <link>https://podcasts.apple.com/us/podcast/d-d-legends-and-lore/id1769219620</link>
-      <description>From D&amp;D Legends and Lore — William Stark and Omar Timsah / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 39.4/100. Show-level Apple US rating: 4.8/5. Original publisher date: Mon, 10 Nov 2025 08:00:00 -0000. Themes: creatures. Publisher description: Amongst the most powerful and highest esteemed of his children is Tiamat the Dragon Queen, the chief deity of evil dragonkind. She is the evil goddess of wealth, greed, and envy. She is the patron of chromatic dragons and those whose lust for wealth overrides any other goal or concern.  She dwells on Avernus, the first layer of the Nine Hells, but her envious eyes are ever drawn to worlds of the material plane…
-
-
-
-Support us on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠PATREON⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
-
-We are also on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</description>
-      <pubDate>Mon, 10 Nov 2025 08:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP7622074253.mp3?updated=1762112147" length="72505492" type="audio/mpeg" />
-      <itunes:duration>1726</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
     </item>
     <item>
       <title>[Monster Man] Special Episode: Gods to Devils</title>
@@ -897,30 +904,8 @@ We are also on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Youtube⁠⁠⁠⁠⁠⁠�
 
 Join our ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</description>
       <pubDate>Mon, 13 Oct 2025 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP9428412053.mp3?updated=1760180676" length="100734318" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP9428412053.mp3?updated=1760180676" length="99574478" type="audio/mpeg" />
       <itunes:duration>2426</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
-    </item>
-    <item>
-      <title>[D&amp;D Legends and Lore] The Return of Vecna | D&amp;D Legends and Lore Episode 26</title>
-      <guid isPermaLink="false">fantasy-lore-d1dec012acaf18aee1045b74a6e35cf8038f0ed9927ad685622e6c23d51f3c53</guid>
-      <link>https://podcasts.apple.com/us/podcast/d-d-legends-and-lore/id1769219620</link>
-      <description>From D&amp;D Legends and Lore — William Stark and Omar Timsah / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 33.3/100. Show-level Apple US rating: 4.8/5. Original publisher date: Mon, 29 Sep 2025 07:00:00 -0000. Themes: creatures. Publisher description: Vecna. He is the secret whispered in the dark, the deathbed confession that topples an empire, the lost spell fragment that can shackle the mortal races forever. He waits in hidden places, unearthing dark knowledge and horrible, long-buried things to further his dark goals. 
-
-
-
-Support the Scorched Basin Kickstarter
-
-Support us on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠PATREON⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
-
-We are also on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Youtube⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
-
-Join our ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Discord⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
-Get your copy of ⁠⁠</description>
-      <pubDate>Mon, 29 Sep 2025 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP2981434289.mp3?updated=1759195273" length="139789565" type="audio/mpeg" />
-      <itunes:duration>3402</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
     </item>
@@ -938,7 +923,7 @@ We are also on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Youtube⁠⁠⁠⁠⁠�
 
 Join our ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Discord⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠</description>
       <pubDate>Mon, 15 Sep 2025 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP1578127954.mp3?updated=1757858887" length="108828102" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP1578127954.mp3?updated=1757858887" length="107632735" type="audio/mpeg" />
       <itunes:duration>2628</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -996,7 +981,7 @@ Support us on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠PATREON⁠⁠⁠⁠⁠�
 
 We ar</description>
       <pubDate>Mon, 02 Jun 2025 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP6596404813.mp3?updated=1748884631" length="61077508" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP6596404813.mp3?updated=1748884631" length="61072280" type="audio/mpeg" />
       <itunes:duration>1464</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -1013,7 +998,7 @@ For as long as there have been tales to tell, there have been whispered warnings
 
 But what is the truth to these tales? Are these hideous creatures truly as abominable as their </description>
       <pubDate>Mon, 14 Apr 2025 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP3719079653.mp3?updated=1748883574" length="104381465" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP3719079653.mp3?updated=1748883574" length="102753511" type="audio/mpeg" />
       <itunes:duration>2506</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -1038,7 +1023,7 @@ Check out the Shimmergloom episode @TheDrowHistorian HERE
 
 Support u</description>
       <pubDate>Mon, 24 Mar 2025 14:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP8840255928.mp3?updated=1748883626" length="61766925" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP8840255928.mp3?updated=1748883626" length="60159869" type="audio/mpeg" />
       <itunes:duration>1438</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -1068,7 +1053,7 @@ We are also on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Youtube⁠⁠⁠⁠⁠�
 
 Join our ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Discord</description>
       <pubDate>Mon, 10 Mar 2025 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP5463612566.mp3?updated=1748883663" length="141159286" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP5463612566.mp3?updated=1748883663" length="140084083" type="audio/mpeg" />
       <itunes:duration>3438</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -1094,7 +1079,7 @@ D&amp;D 5th Edition Starter Set: https://amzn.to/2WgZX6O 
 
 D&amp;D 5th Editi</description>
       <pubDate>Sat, 01 Feb 2025 06:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/ROBR1098500489.mp3?updated=1738346138" length="44581510" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/ROBR1098500489.mp3?updated=1738346138" length="45298100" type="audio/mpeg" />
       <itunes:duration>3775</itunes:duration>
       <source url="https://feeds.megaphone.fm/robr3326069327">Dungeons &amp; Dragons Lorecast</source>
     </item>
@@ -1110,7 +1095,7 @@ First Look at Lore TA Shaun's next book, the first ever Solomon Kane novel
 
 Unearth Arcana - The Artificer</description>
       <pubDate>Sat, 18 Jan 2025 06:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/ROBR7795062247.mp3?updated=1737156990" length="56234931" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/ROBR7795062247.mp3?updated=1737156990" length="56951521" type="audio/mpeg" />
       <itunes:duration>4746</itunes:duration>
       <source url="https://feeds.megaphone.fm/robr3326069327">Dungeons &amp; Dragons Lorecast</source>
     </item>
@@ -1122,7 +1107,7 @@ Unearth Arcana - The Artificer</description>
 
 Equal in power and prowess to their metallic and chromatic cousins, Gem Dragons divorce themselves from the conflict between good and evil completely. Their scales are crystalline, their powers are psionic instead of arcane, their breath weapons are not derived from the elemental energies of the inner or material plane, but from their mental command over reality itself. Theirs are the wonders of the mind,</description>
       <pubDate>Mon, 09 Dec 2024 08:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP4552606854.mp3?updated=1748883830" length="74021985" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP4552606854.mp3?updated=1748883830" length="72884088" type="audio/mpeg" />
       <itunes:duration>1758</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -1141,7 +1126,7 @@ Support us on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠PATREON⁠⁠⁠⁠⁠�
 
 We are also on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Youtube⁠⁠⁠⁠⁠⁠⁠</description>
       <pubDate>Mon, 04 Nov 2024 08:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP4495734404.mp3?updated=1748883945" length="131936046" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP4495734404.mp3?updated=1748883945" length="131952761" type="audio/mpeg" />
       <itunes:duration>3236</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <source url="https://feeds.megaphone.fm/dndlegendsandlore">D&amp;D Legends and Lore</source>
@@ -1154,7 +1139,7 @@ We are also on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Youtube⁠⁠⁠⁠⁠�
 
 BACK UNDEAD LEGIONS NOW - A collection of four adventures designed for parties of varying levels. Each has a flexible setting, optional backstory, and sample plot hooks that make</description>
       <pubDate>Mon, 07 Oct 2024 01:06:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/ROBR8003045996.mp3?updated=1728263724" length="44699559" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/ROBR8003045996.mp3?updated=1728263724" length="46178503" type="audio/mpeg" />
       <itunes:duration>3257</itunes:duration>
       <source url="https://feeds.megaphone.fm/robr3326069327">Dungeons &amp; Dragons Lorecast</source>
     </item>
@@ -1184,7 +1169,7 @@ Twitter
 Instagram
 Lookin</description>
       <pubDate>Mon, 01 Jul 2024 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP4849755378.mp3?updated=1720365973" length="76847678" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP4849755378.mp3?updated=1720365973" length="77017996" type="audio/mpeg" />
       <itunes:duration>3729</itunes:duration>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
@@ -1203,7 +1188,7 @@ Twitter
 Instagram
 Lookin</description>
       <pubDate>Tue, 18 Jun 2024 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP7306766307.mp3?updated=1718637656" length="91524819" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP7306766307.mp3?updated=1718637656" length="91965243" type="audio/mpeg" />
       <itunes:duration>4477</itunes:duration>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
@@ -1222,7 +1207,7 @@ Instagram
 Looking to sponsor an episode or just say hello? Reach out thedungeoncast@gmail.com
 Or send us something by mail at: Po Box 1784, Upland, CA -</description>
       <pubDate>Mon, 27 May 2024 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP3756563866.mp3?updated=1716791680" length="72316632" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP3756563866.mp3?updated=1716791680" length="71218443" type="audio/mpeg" />
       <itunes:duration>3462</itunes:duration>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
@@ -1233,7 +1218,7 @@ Or send us something by mail at: Po Box 1784, Upland, CA -</description>
       <description>From The Dungeoncast — Will and Brian / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 53.3/100. Show-level Apple US rating: 4.9/5. Original publisher date: Mon, 13 May 2024 07:00:00 -0000. Themes: creatures, magic, gm. Publisher description: William and Brian are breaking down a set of creatures that are proficient as militant combatants with their raw elemental strength and destructive problem solving skills. The Elemental Myrmidons will have players thinking twice before engaging in combat against these specialized foes. Find out how you can get them on your side instead this week on The Dungeoncast!
 This episode's Creator's Corner feature Writer David Simoes, author of the 5E campaign book Deicide and supplemental campaign book T</description>
       <pubDate>Mon, 13 May 2024 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP5990171670.mp3?updated=1716394201" length="109836989" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP5990171670.mp3?updated=1716394201" length="109828629" type="audio/mpeg" />
       <itunes:duration>5369</itunes:duration>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
@@ -1253,7 +1238,7 @@ Our Amazon Wishlist 
 Looking to sponsor an episode or just say hello? Reach out thedungeoncast@gmail.com
 Or send us someth</description>
       <pubDate>Mon, 15 Apr 2024 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP6458516971.mp3?updated=1716394551" length="77436934" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP6458516971.mp3?updated=1716394551" length="76418681" type="audio/mpeg" />
       <itunes:duration>3699</itunes:duration>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
@@ -1272,7 +1257,7 @@ Instagram
 Our Amazon Wishlist 
 Looking to sponsor an episode or just say hello? Reach out thedungeoncast@gmail.c</description>
       <pubDate>Mon, 01 Apr 2024 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP8118750999.mp3?updated=1716394817" length="66387179" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP8118750999.mp3?updated=1716394817" length="65413854" type="audio/mpeg" />
       <itunes:duration>3227</itunes:duration>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
@@ -1292,7 +1277,7 @@ Our Amazon Wishlist 
 Looking to sponsor an episode or just say hello? Reach out thedungeoncast@gmail.com
 Or send us s</description>
       <pubDate>Mon, 18 Mar 2024 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP5995290415.mp3?updated=1716395053" length="65624886" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP5995290415.mp3?updated=1716395053" length="63356410" type="audio/mpeg" />
       <itunes:duration>3124</itunes:duration>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
@@ -1313,7 +1298,7 @@ D&amp;D 5th Edition Starter Set: https://amzn.to/2WgZX6O 
 
 D&amp;D </description>
       <pubDate>Sat, 16 Mar 2024 05:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/ROBR1586372864.mp3?updated=1710526601" length="60425350" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/ROBR1586372864.mp3?updated=1710526601" length="61022510" type="audio/mpeg" />
       <itunes:duration>6097</itunes:duration>
       <source url="https://feeds.megaphone.fm/robr3326069327">Dungeons &amp; Dragons Lorecast</source>
     </item>
@@ -1333,7 +1318,7 @@ Our Amazon Wishlist 
 Looking to sponsor an episode or just say hello? Reach out thedungeoncast@gmail.com
 Or send us something by mail at: Po Box 1784, Upland, CA -</description>
       <pubDate>Mon, 22 Jan 2024 08:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP7997222643.mp3?updated=1716395701" length="78401286" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP7997222643.mp3?updated=1716395701" length="77579474" type="audio/mpeg" />
       <itunes:duration>3758</itunes:duration>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
@@ -1353,7 +1338,7 @@ Our Amazon Wishlist 
 Looking to sponsor an episode or just say hello? Reach out thedungeoncast@gmail.com
 Or send us something by mail at: Po Box 1784, Upland, C</description>
       <pubDate>Mon, 18 Dec 2023 11:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP5982489899.mp3?updated=1716396001" length="44491220" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP5982489899.mp3?updated=1716396001" length="43941081" type="audio/mpeg" />
       <itunes:duration>2075</itunes:duration>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
@@ -1373,7 +1358,7 @@ Our Amazon Wishlist 
 Looking to sponsor an episode or just say hello? Reach out thedungeoncast@gmail.com
 O</description>
       <pubDate>Mon, 27 Nov 2023 08:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP6058109482.mp3?updated=1716396134" length="48213777" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP6058109482.mp3?updated=1716396134" length="47552356" type="audio/mpeg" />
       <itunes:duration>2256</itunes:duration>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
@@ -1406,7 +1391,7 @@ Instagram
 Our Amazon Wishlist 
 Looking to sponsor an episode or just say hello? Reach out thedun</description>
       <pubDate>Mon, 11 Sep 2023 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP7910521218.mp3?updated=1716396815" length="59280585" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP7910521218.mp3?updated=1716396815" length="58300993" type="audio/mpeg" />
       <itunes:duration>2794</itunes:duration>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
@@ -1422,7 +1407,7 @@ Patreon
 Discord
 T</description>
       <pubDate>Mon, 28 Aug 2023 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP6438584262.mp3?updated=1716396937" length="64347774" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP6438584262.mp3?updated=1716396937" length="64173798" type="audio/mpeg" />
       <itunes:duration>3086</itunes:duration>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
@@ -1441,7 +1426,7 @@ Instagram
 Our Amazon Wishlist 
 Looking to sponsor an episode or just say hello? Reach</description>
       <pubDate>Mon, 21 Aug 2023 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP8515664353.mp3?updated=1716396990" length="68789967" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP8515664353.mp3?updated=1716396990" length="68052791" type="audio/mpeg" />
       <itunes:duration>3282</itunes:duration>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
@@ -1461,7 +1446,7 @@ Our Amazon Wishlist 
 Looking to sponsor an episode or just say hello? Reach out thedungeoncast@gmail.com
 Or send us something by mail at: Po Box 1784, Upland,</description>
       <pubDate>Mon, 07 Aug 2023 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP8075786447.mp3?updated=1716397125" length="99386511" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP8075786447.mp3?updated=1716397125" length="99331653" type="audio/mpeg" />
       <itunes:duration>4845</itunes:duration>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
@@ -1480,7 +1465,7 @@ Instagram
 Our Amazon Wishlist 
 Looking to sponsor an episode or just say hello? Reac</description>
       <pubDate>Mon, 31 Jul 2023 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP6801228258.mp3?updated=1716397179" length="79913444" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP6801228258.mp3?updated=1716397179" length="79605721" type="audio/mpeg" />
       <itunes:duration>3859</itunes:duration>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
@@ -1521,7 +1506,7 @@ Instagram
 Our Amazon Wishlist 
 Looking to sponsor an episode or just say hello? Reach out thedungeonca</description>
       <pubDate>Mon, 19 Jun 2023 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP6845304089.mp3?updated=1716397463" length="51519346" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/SBP6845304089.mp3?updated=1716397463" length="50822398" type="audio/mpeg" />
       <itunes:duration>2420</itunes:duration>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
@@ -1537,26 +1522,6 @@ Looking to sponsor an episode or just say hello? Reach out thedungeonca</descrip
       <source url="https://feeds.buzzsprout.com/222686.rss">Monsters &amp; Multiclass</source>
     </item>
     <item>
-      <title>[The Dungeoncast] Monster Mythos: Golems - The Dungeoncast Ep.341</title>
-      <guid isPermaLink="false">fantasy-lore-507ae8915f245e99b38c3dcf3e994205bc2b17cc3af2fc7c48250da67c339878</guid>
-      <link>https://www.thedungeoncast.com/</link>
-      <description>From The Dungeoncast — Will and Brian / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 52.0/100. Show-level Apple US rating: 4.9/5. Original publisher date: Mon, 22 May 2023 07:00:00 -0000. Themes: creatures, magic, gm. Publisher description: William and Brian have spent the last few months as well as their life savings constructing a creature of incredible power to guard their recording studio. A Golem! Find out what makes these constructs so incredibly strong and varied this week on The Dungeoncast!
-
-Our D&amp;D Liveplay, Superquest Saga
-Dungeoncast Merch
-Patreon
-Discord
-Twitter
-Instagram
-Our Amazon Wishlist 
-Looking to sponsor an episode or just say hello? Reach out thedungeoncast@gmail.com
-Or send us something by mail at: Po Box 1784</description>
-      <pubDate>Mon, 22 May 2023 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU9882396067.mp3?updated=1716397713" length="77717704" type="audio/mpeg" />
-      <itunes:duration>3751</itunes:duration>
-      <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
-    </item>
-    <item>
       <title>[Monster Man] Special Episode: Gods as Monsters</title>
       <guid isPermaLink="false">fantasy-lore-9cdae3ac8dba188c0dee8b8bf29ab46cd8cbc965732fcd72863c4aa733fbadac</guid>
       <link>https://monsterman.libsyn.com/special-episode-gods-as-monsters</link>
@@ -1566,25 +1531,6 @@ Or send us something by mail at: Po Box 1784</description>
       <itunes:duration>20:38</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <source url="https://monsterman.libsyn.com/rss">Monster Man</source>
-    </item>
-    <item>
-      <title>[The Dungeoncast] Monster Mythos: Bulettes - The Dungeoncast Ep.340</title>
-      <guid isPermaLink="false">fantasy-lore-ac7a2485d75b6c8053f71319bf53ae748fd4424897bf73fba3332bc837a6dfaa</guid>
-      <link>https://www.thedungeoncast.com/</link>
-      <description>From The Dungeoncast — Will and Brian / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 53.3/100. Show-level Apple US rating: 4.9/5. Original publisher date: Mon, 15 May 2023 07:00:00 -0000. Themes: creatures, magic, gm. Publisher description: William and Brian dig deep to rediscover their roots covering yet another iconic monster of D&amp;D and Pathfinder. The Bulette is a ferocious and hostile creature to all living things, wreaking havoc on it's environment while consuming anything in it's path. Learn of the full capabilities of this creature this week on The Dungeoncast!
-Check out Vixen Van Halen: https://twitter.com/vixenvanhalen
-
-Our D&amp;D Liveplay, Superquest Saga
-Dungeoncast Merch
-Patreon
-Discord
-Twitter
-Instagram
-Our Amazon Wishlis</description>
-      <pubDate>Mon, 15 May 2023 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU6812518650.mp3?updated=1716397745" length="75358087" type="audio/mpeg" />
-      <itunes:duration>3640</itunes:duration>
-      <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
     <item>
       <title>[Monster Man] Special Episode: Prey Gods</title>
@@ -1598,28 +1544,6 @@ Our Amazon Wishlis</description>
       <source url="https://monsterman.libsyn.com/rss">Monster Man</source>
     </item>
     <item>
-      <title>[The Dungeoncast] Monster Mythos: Balors - The Dungeoncast Ep.327</title>
-      <guid isPermaLink="false">fantasy-lore-65fb148bdb9772a5aaf60b6893407b89f8d92ff7cd5affa63e1440ed31bd95c1</guid>
-      <link>https://podcasts.apple.com/us/podcast/the-dungeoncast/id1175886354</link>
-      <description>From The Dungeoncast — Will and Brian / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 52.4/100. Show-level Apple US rating: 4.9/5. Original publisher date: Mon, 13 Feb 2023 08:00:00 -0000. Themes: creatures, magic, gm. Publisher description: William and Brian finally fulfill their fiendish contract by covering the biggest and baddest of the basic demons in the Abyss. Balors are up for discussion, and they're just about as dangerous as it gets before encountering the Demon Lords themselves. Learn of the fear they instill and why this week on The Dungeoncast!
-
-Be sure to check out our sponsor:
-Factor Meals
-
-Our D&amp;D Liveplay, Superquest Saga
-Dungeoncast Merch
-Patreon
-Discord
-Twitter
-Instagram
-Our Amazon Wishlist 
-Looking to sponsor an </description>
-      <pubDate>Mon, 13 Feb 2023 08:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU6588458209.mp3?updated=1716398385" length="79731502" type="audio/mpeg" />
-      <itunes:duration>3840</itunes:duration>
-      <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
-    </item>
-    <item>
       <title>[Monsters &amp; Multiclass] The Purple Worm: How to run fights with larger than life monsters</title>
       <guid isPermaLink="false">fantasy-lore-82acc2c9e0083c4e9dcb997baff3d293bb0e481b017dff319f5dc43d7f291759</guid>
       <link>https://www.buzzsprout.com/222686/episodes</link>
@@ -1629,22 +1553,6 @@ Looking to sponsor an </description>
       <itunes:duration>3369</itunes:duration>
       <itunes:explicit>true</itunes:explicit>
       <source url="https://feeds.buzzsprout.com/222686.rss">Monsters &amp; Multiclass</source>
-    </item>
-    <item>
-      <title>[The Dungeoncast] Monster Mythos: Pit Fiends - The Dungeoncast Ep.322</title>
-      <guid isPermaLink="false">fantasy-lore-062015659d4590ca73e51e1cecfe2c2c1cab9b983fc686da89e77d60ce937709</guid>
-      <link>https://www.thedungeoncast.com/</link>
-      <description>From The Dungeoncast — Will and Brian / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 50.7/100. Show-level Apple US rating: 4.9/5. Original publisher date: Tue, 10 Jan 2023 08:00:00 -0000. Themes: creatures, magic, gm. Publisher description: William and Brian are joined by How Not To DM's own Derrick Saunders to fan the dying embers of the Year of the Fiend in a big way. Pit Fiends are finally the topic of discussion, and warrant the respect based on their massive damage output along with cunning and guile that could corrupt a civilization. Discover all the devilish details this week on The Dungeoncast!
-
-Be sure to check out our sponsors:
-Factor75.com
-
-You can find How Not to DM's Derrick Saunders at the links below:
-How Not to DM L</description>
-      <pubDate>Tue, 10 Jan 2023 08:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU9394419799.mp3?updated=1716398655" length="68498620" type="audio/mpeg" />
-      <itunes:duration>3287</itunes:duration>
-      <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
     <item>
       <title>[Dungeons &amp; Dragons Lorecast] Bahamut, the Platinum Dragon God</title>
@@ -1659,7 +1567,7 @@ Equip your own adventures:
 
 D&amp;D 5th Edition Starter Set: https://amzn.to/2WgZX6O </description>
       <pubDate>Sat, 17 Dec 2022 23:50:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/ROBR5321879375.mp3?updated=1671321316" length="40040448" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/ROBR5321879375.mp3?updated=1671321316" length="40637608" type="audio/mpeg" />
       <itunes:duration>4024</itunes:duration>
       <source url="https://feeds.megaphone.fm/robr3326069327">Dungeons &amp; Dragons Lorecast</source>
     </item>
@@ -1710,7 +1618,7 @@ Instagram
 Our Amazon Wishlist 
 Looking to sponsor an episode or just say hello? Reach out thedungeoncas</description>
       <pubDate>Mon, 19 Sep 2022 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU9523757393.mp3?updated=1716399538" length="65090748" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU9523757393.mp3?updated=1716399538" length="64492543" type="audio/mpeg" />
       <itunes:duration>3077</itunes:duration>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
@@ -1759,6 +1667,45 @@ Looking to sponsor an episode or just say hello? Reach out thedungeoncas</descri
       <source url="https://feeds.buzzsprout.com/222686.rss">Monsters &amp; Multiclass</source>
     </item>
     <item>
+      <title>[The Dungeoncast] Monster Mythos: Crystal Dragons - The Dungeoncast Ep.287</title>
+      <guid isPermaLink="false">fantasy-lore-67374e06a83cf26ce31f8feede4feb6f942b5414d58e21e5affd95d61b217c54</guid>
+      <link>https://podcasts.apple.com/us/podcast/the-dungeoncast/id1175886354</link>
+      <description>From The Dungeoncast — Will and Brian / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 61.3/100. Show-level Apple US rating: 4.9/5. Original publisher date: Mon, 09 May 2022 07:00:00 -0000. Themes: creatures, magic, gm. Publisher description: Will and Brian are concluding their Journey through the main additions to Fizban's Treasury of Dragons with the illustrious Crystal Dragons! Their Neutral natures leave them with some dubious social behaviors, but are generally receptive to outsiders with good intentions. Find out just how powerful and quirky they are this week on The Dungeoncast!
+
+Our D&amp;D Liveplay, Superquest Saga
+Dungeoncast Merch
+Patreon
+Discord
+Twitter
+Instagram
+Our Amazon Wishlist 
+Looking to sponsor an episode or just say </description>
+      <pubDate>Mon, 09 May 2022 07:00:00 -0000</pubDate>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU9999165634.mp3?updated=1716400456" length="75286938" type="audio/mpeg" />
+      <itunes:duration>3616</itunes:duration>
+      <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
+    </item>
+    <item>
+      <title>[The Dungeoncast] Monster Mythos: Topaz Dragons - The Dungeoncast Ep.285</title>
+      <guid isPermaLink="false">fantasy-lore-46a7e375006b41eaf85510bc69607aca961b5292e440c231edecb82022fb45ad</guid>
+      <link>https://podcasts.apple.com/us/podcast/the-dungeoncast/id1175886354</link>
+      <description>From The Dungeoncast — Will and Brian / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 61.3/100. Show-level Apple US rating: 4.9/5. Original publisher date: Mon, 25 Apr 2022 23:09:00 -0000. Themes: creatures, magic, gm. Publisher description: Will and Brian are once again scouring Fizban's Treasury of Dragons for the seclusive and elusive Topaz dragons! Their abundant negativity is only outclassed by their illustriously lit hordes. Find out all the epic details about this gem dragon this week on The Dungeoncast!
+
+Our D&amp;D Liveplay, Superquest Saga
+Dungeoncast Merch
+Patreon
+Discord
+Twitter
+Instagram
+Our Amazon Wishlist 
+Looking to sponsor an episode or just say hello? Reach out thedungeoncast@gmail.com
+Or send us something by mail at: </description>
+      <pubDate>Mon, 25 Apr 2022 23:09:00 -0000</pubDate>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU5066876582.mp3?updated=1716400515" length="49849788" type="audio/mpeg" />
+      <itunes:duration>2344</itunes:duration>
+      <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
+    </item>
+    <item>
       <title>[The Dungeoncast] Monster Mythos: Amethyst Dragons - The Dungeoncast Ep.280</title>
       <guid isPermaLink="false">fantasy-lore-2d5bad13f167e74ac11c02e76afb7322c94b64204a5d5d77bb630fa47359ce22</guid>
       <link>https://podcasts.apple.com/us/podcast/the-dungeoncast/id1175886354</link>
@@ -1778,7 +1725,7 @@ Our Amazon Wishlist 
 Looking to sponsor an episode or just say hello? Reach out thedungeoncast@gmail.com
 Or send us something by mail at: Po Box 1784, Upland, CA</description>
       <pubDate>Mon, 21 Mar 2022 07:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU4175246757.mp3?updated=1716400731" length="55060919" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU4175246757.mp3?updated=1716400731" length="55014420" type="audio/mpeg" />
       <itunes:duration>2602</itunes:duration>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
@@ -1813,7 +1760,7 @@ Our Amazon Wishlist 
 Looking to sponsor an episode or just say hello? Reach out thedungeoncast@gmail.com
 Or sen</description>
       <pubDate>Mon, 21 Feb 2022 08:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU5496963670.mp3?updated=1716400932" length="62345141" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU5496963670.mp3?updated=1716400932" length="62955882" type="audio/mpeg" />
       <itunes:duration>3000</itunes:duration>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
@@ -1832,7 +1779,7 @@ Instagram
 Our Amazon Wishlist 
 Looking to sponsor an episode or just say hello? Reach out thedungeoncas</description>
       <pubDate>Mon, 24 Jan 2022 08:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU2662043672.mp3?updated=1716401182" length="64561003" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU2662043672.mp3?updated=1716401182" length="64137296" type="audio/mpeg" />
       <itunes:duration>3059</itunes:duration>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
@@ -1897,7 +1844,7 @@ Looking to sponsor an episode or just say hello? Reach out thedungeoncast@gmail.
 Or send us something by mail at: Po Box 1784, Upland, CA - 91785
 Learn more about your ad choice</description>
       <pubDate>Mon, 08 Nov 2021 08:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU7877497211.mp3?updated=1716401696" length="59436075" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU7877497211.mp3?updated=1716401696" length="59253739" type="audio/mpeg" />
       <itunes:duration>2814</itunes:duration>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
@@ -2145,7 +2092,7 @@ Our D&amp;D Liveplay, Superquest Saga
 Dungeoncast Merch
 </description>
       <pubDate>Mon, 21 Sep 2020 00:49:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU3132131986.mp3?updated=1716404509" length="52921286" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU3132131986.mp3?updated=1716404509" length="53362755" type="audio/mpeg" />
       <itunes:duration>2547</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
@@ -2267,7 +2214,7 @@ Our Amazon Wishlist 
 Looking to sponsor an episode or just say hello? Reach out thedungeoncast@gmail.com
 Or send us somet</description>
       <pubDate>Mon, 09 Dec 2019 00:19:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU9293440114.mp3?updated=1716406438" length="60154197" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU9293440114.mp3?updated=1716406438" length="59472400" type="audio/mpeg" />
       <itunes:duration>2852</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
@@ -2287,7 +2234,7 @@ Instagram
 Our Amazon Wishlist 
 Looking to sponsor an episode or just say hello? Reach out thedungeoncast@gma</description>
       <pubDate>Mon, 18 Nov 2019 00:09:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU5575078539.mp3?updated=1716406634" length="52348134" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU5575078539.mp3?updated=1716406634" length="51801652" type="audio/mpeg" />
       <itunes:duration>2469</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
@@ -2319,7 +2266,7 @@ Our Amazon Wishlist 
 Looking to sponsor an episode or just say hello? Reach out thedungeoncast@gmail.com
 Or send u</description>
       <pubDate>Sun, 29 Sep 2019 21:49:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU3209357565.mp3?updated=1716406943" length="39992660" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU3209357565.mp3?updated=1716406943" length="39251827" type="audio/mpeg" />
       <itunes:duration>1842</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
@@ -2335,7 +2282,7 @@ Dungeoncast Merch
 Patreon
 Disc</description>
       <pubDate>Mon, 09 Sep 2019 01:39:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU1722957710.mp3?updated=1716407082" length="50438018" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU1722957710.mp3?updated=1716407082" length="50229038" type="audio/mpeg" />
       <itunes:duration>2390</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
@@ -2357,7 +2304,7 @@ Instagram
 Our Amazon Wishlist 
 Looking to sponsor an episode or just say hello? Reach out th</description>
       <pubDate>Tue, 13 Aug 2019 00:31:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU5174787779.mp3?updated=1716407250" length="47657595" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU5174787779.mp3?updated=1716407250" length="47758427" type="audio/mpeg" />
       <itunes:duration>2266</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
@@ -2377,7 +2324,7 @@ Instagram
 Our Amazon Wishlist 
 Looking to sponsor an episode or just say hello? Reach out thedungeoncast@gmail.c</description>
       <pubDate>Sun, 21 Jul 2019 23:55:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU7127456549.mp3?updated=1716407357" length="48203520" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU7127456549.mp3?updated=1716407357" length="47460075" type="audio/mpeg" />
       <itunes:duration>2251</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
@@ -2411,7 +2358,7 @@ Our Amazon Wishlist 
 Looking to sponsor an episode or just say hello? Reach out thedungeoncast@gmail.com
 Or send us something by mail at</description>
       <pubDate>Sun, 16 Jun 2019 19:18:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU9537905796.mp3?updated=1716407493" length="48205961" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU9537905796.mp3?updated=1716407493" length="47763447" type="audio/mpeg" />
       <itunes:duration>2266</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
@@ -2433,7 +2380,7 @@ Instagram
 Our Amazon Wishlist 
 Looking to sponsor an episode or just say hell</description>
       <pubDate>Sun, 19 May 2019 21:04:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU8451586505.mp3?updated=1716407667" length="50575531" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU8451586505.mp3?updated=1716407667" length="50194666" type="audio/mpeg" />
       <itunes:duration>2389</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
@@ -2464,7 +2411,7 @@ Instagram
 Our Amazon Wishlist 
 Looking to sponsor an episode or just say hello? Reach out thedungeoncast@gmail.c</description>
       <pubDate>Sun, 21 Apr 2019 19:47:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU8760373148.mp3?updated=1716407809" length="57030815" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU8760373148.mp3?updated=1716407809" length="56931549" type="audio/mpeg" />
       <itunes:duration>2726</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
@@ -2497,7 +2444,7 @@ Instagram
 Our Amazon Wishlist 
 Looking to sponsor an episode or just say</description>
       <pubDate>Mon, 25 Mar 2019 00:20:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU7232004577.mp3?updated=1716407989" length="74944474" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU7232004577.mp3?updated=1716407989" length="74925143" type="audio/mpeg" />
       <itunes:duration>3624</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
@@ -2512,6 +2459,27 @@ Looking to sponsor an episode or just say</description>
       <itunes:duration>11:56</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <source url="https://monsterman.libsyn.com/rss">Monster Man</source>
+    </item>
+    <item>
+      <title>[The Dungeoncast] Monster Mythos: Metallic Dragons II - The Dungeoncast Ep.121</title>
+      <guid isPermaLink="false">fantasy-lore-92f0d3a2bd508152a5ca8c10a5f8e8affef89dd4051e05a4eaa23e1cb17e70ba</guid>
+      <link>https://anchor.fm/the-dungeoncast/episodes/Monster-Mythos-Metallic-Dragons-II---The-Dungeoncast-Ep-121-elg6gh</link>
+      <description>From The Dungeoncast — Will and Brian / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 63.1/100. Show-level Apple US rating: 4.9/5. Original publisher date: Mon, 25 Feb 2019 01:37:00 -0000. Themes: creatures, magic, gm. Publisher description: Will and Brian are back at it again with the Year of the Dragon! It's a brand new batch of Metallic Dragons to talk about, all with unique and somewhat alien personalities this week on The Dungeoncast!
+
+This week's episode was brought to you by the Airship of Brackas - available now on Kickstarter: https://www.kickstarter.com/projects/jstreissand/airships-of-brackas-a-supplement-for-5e?ref=user_menu
+
+Our D&amp;D Liveplay, Superquest Saga
+Dungeoncast Merch
+Patreon
+Discord
+Twitter
+Instagram
+Our Amazon</description>
+      <pubDate>Mon, 25 Feb 2019 01:37:00 -0000</pubDate>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU3967463148.mp3?updated=1716408106" length="72057883" type="audio/mpeg" />
+      <itunes:duration>3481</itunes:duration>
+      <itunes:explicit>yes</itunes:explicit>
+      <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
     </item>
     <item>
       <title>[Monsters &amp; Multiclass] Sorcerer/Warlock and the Bheur Hag (Hags Part 2)</title>
@@ -2542,7 +2510,7 @@ Instagram
 Our Amazon Wishlist 
 Looking to sponsor an</description>
       <pubDate>Mon, 28 Jan 2019 00:28:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU1605720355.mp3?updated=1716408259" length="62036605" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU1605720355.mp3?updated=1716408259" length="62598237" type="audio/mpeg" />
       <itunes:duration>3009</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
@@ -2569,7 +2537,7 @@ Website - thedungeonbooth.com/ - iTunes - YouTube - Stitcher
 
 O</description>
       <pubDate>Mon, 07 Jan 2019 01:02:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU5889847053.mp3?updated=1716408415" length="51825859" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU5889847053.mp3?updated=1716408415" length="51374985" type="audio/mpeg" />
       <itunes:duration>2448</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
@@ -2591,7 +2559,7 @@ O</description>
       <link>https://anchor.fm/the-dungeoncast/episodes/Monster-Mythos-Aboleths---The-Dungeoncast-Ep-106-elg6i3</link>
       <description>From The Dungeoncast — Will and Brian / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 62.2/100. Show-level Apple US rating: 4.9/5. Original publisher date: Mon, 12 Nov 2018 00:48:00 -0000. Themes: creatures, magic, gm. Publisher description: Crystal Lake's history of enslavement doesn't deter counselors from setting up a summer camp in the woodsy area. Superstitious locals warn against it, but the fresh-faced young people -- Jack (Kevin Bacon), Alice (Adrienne King), Bill (Harry Crosby), Marcie (Jeannine Taylor) and Ned (Mark Nelson) -- pay little heed to the old-timers. Then they find themselves enslaved by a brutal monster. As they're enslaved, enslaved and enslaved, the counselors struggle to stay not enslaved against a merciless</description>
       <pubDate>Mon, 12 Nov 2018 00:48:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU6390935613.mp3?updated=1716408671" length="36254018" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU6390935613.mp3?updated=1716408671" length="36195500" type="audio/mpeg" />
       <itunes:duration>2139</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
@@ -2611,7 +2579,7 @@ Patreon
 Discord
 </description>
       <pubDate>Sun, 21 Oct 2018 23:07:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU7921383473.mp3?updated=1716408760" length="47953175" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU7921383473.mp3?updated=1716408760" length="47118089" type="audio/mpeg" />
       <itunes:duration>2822</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
@@ -2633,7 +2601,7 @@ Discord
       <link>https://anchor.fm/the-dungeoncast/episodes/Monster-Mythos-Ogres-and-Trolls---The-Dungeoncast-Ep-85-elg6jq</link>
       <description>From The Dungeoncast — Will and Brian / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 57.4/100. Show-level Apple US rating: 4.9/5. Original publisher date: Sun, 17 Jun 2018 21:00:00 -0000. Themes: creatures, magic, gm. Publisher description: It's BOGO week on The Dungeoncast! Will and Brian are talking about the 5E Ogres and Trolls. These hulking masses of monster are as dangerous as they are stupid. A perfect edition to your campaign; sure to strike fear into the hearts of your adventurers. Especially if they show up in their birthday suits. Talking Points: Building Blocks, Force Of Nature, Smash Everything, The Worst Place To Be, Naked And Stupid And Hungry And Angry, Alternate Ogre Realities, Troublesome Trolls, The Hows And Whys</description>
       <pubDate>Sun, 17 Jun 2018 21:00:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU7921268477.mp3?updated=1716409458" length="47873432" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU7921268477.mp3?updated=1716409458" length="48109578" type="audio/mpeg" />
       <itunes:duration>2283</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
@@ -2666,7 +2634,7 @@ Discord
       <link>https://anchor.fm/the-dungeoncast/episodes/Monster-Mythos-Hags---The-Dungeoncast-Ep-77-elg6j6</link>
       <description>From The Dungeoncast — Will and Brian / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 61.7/100. Show-level Apple US rating: 4.9/5. Original publisher date: Mon, 23 Apr 2018 01:04:00 -0000. Themes: creatures, magic, gm. Publisher description: Is that The Wicked Witch of the West riding a sled mushed on by four Bullywugs at the edge of the woods? Nope, just a Hag and you should stay away from it. Will and Brian are getting into the mind of a creature that's as ruthless and repulsive as it is strange and whimsical this week on The Dungeoncast! Talking Points: Favorite Kind Of Lady, Mythology VS D&amp;D, Babas Bad Witches, Living Forever 101, Misery Business, Hag Classic, Triggering The Donner Party, Part Of The Ship, The Worst Wallet, Mega</description>
       <pubDate>Mon, 23 Apr 2018 01:04:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU3364553874.mp3?updated=1716409881" length="59170291" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU3364553874.mp3?updated=1716409881" length="59572054" type="audio/mpeg" />
       <itunes:duration>2856</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
@@ -2677,7 +2645,7 @@ Discord
       <link>https://anchor.fm/the-dungeoncast/episodes/Monster-Mythos-Drow-Dark-Elves--The-Dungeoncast-Ep-71-elg6is</link>
       <description>From The Dungeoncast — Will and Brian / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 67.9/100. Show-level Apple US rating: 4.9/5. Original publisher date: Mon, 12 Mar 2018 00:21:00 -0000. Themes: creatures, cultures, magic, gm. Publisher description: The ill will of Lolth permeates every facet of this culture down to the absence of love and the worshipping of spiders. Will and Brian are working over the details of Drow sociology this week on The Dungeoncast! This one is a wild ride from start to finish. Talking Points: Heavy Lore, Responsible For Everything, Centaurology, Not Talkin' 'Bout Drizzt, The Murky Matriarchy, Beating The Love Out Of You, All The Treachery And Murder, I Skinned Your Boyfriend, A Plethora Of Spiders, Living In The Sh</description>
       <pubDate>Mon, 12 Mar 2018 00:21:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU6826734017.mp3?updated=1716410091" length="52500622" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU6826734017.mp3?updated=1716410091" length="51624997" type="audio/mpeg" />
       <itunes:duration>2432</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
@@ -2694,6 +2662,19 @@ Discord
       <source url="https://monsterman.libsyn.com/rss">Monster Man</source>
     </item>
     <item>
+      <title>[The Dungeoncast] Monster Mythos: Metallic Dragons - The Dungeoncast Ep.42</title>
+      <guid isPermaLink="false">fantasy-lore-22cdea23d31cb76194bb42aa6e0392a877621694dac3bc5fa6e48d787303dd15</guid>
+      <link>https://anchor.fm/the-dungeoncast/episodes/Monster-Mythos-Metallic-Dragons---The-Dungeoncast-Ep-42-elg6dn</link>
+      <description>From The Dungeoncast — Will and Brian / Realm. Kind: lore. Editorial algorithm score (not listener episode rating): 64.4/100. Show-level Apple US rating: 4.9/5. Original publisher date: Sun, 13 Aug 2017 21:48:00 -0000. Themes: creatures, magic, gm. Publisher description: They're metallic, they quest, and know they're the best. Opposing their chromatic counterparts, these cunning creatures are motivated to do good in the world. Will and Brian are talking all about Gold, Silver, Bronze, Brass, and Copper dragons this week on The Dungeoncast! Talking Points: 2 Breathz, Better Than You, Waywayway Longer Than Elves, The Insatiable Socializer, Mercs Against Tyranny, Tier-3 Hoard, Silver Dragon Squad, This Isn't Even My Final Form, Angus McDonald
+
+Our D&amp;D Liveplay, Sup</description>
+      <pubDate>Sun, 13 Aug 2017 21:48:00 -0000</pubDate>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU7600605877.mp3?updated=1716411265" length="63727207" type="audio/mpeg" />
+      <itunes:duration>3065</itunes:duration>
+      <itunes:explicit>yes</itunes:explicit>
+      <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
+    </item>
+    <item>
       <title>[The Dungeoncast] Monster Mythos: The Fey - The Dungeoncast Ep.33</title>
       <guid isPermaLink="false">fantasy-lore-009a2e7d7a04c3b2263ce6508f884f4d7769df7669614b51c972987a0927b252</guid>
       <link>https://anchor.fm/the-dungeoncast/episodes/Monster-Mythos-The-Fey---The-Dungeoncast-Ep-33-elg6ih</link>
@@ -2701,7 +2682,7 @@ Discord
 
 Our D&amp;D Liveplay, Superquest Sa</description>
       <pubDate>Sun, 11 Jun 2017 23:05:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU4015505871.mp3?updated=1716411546" length="53057381" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU4015505871.mp3?updated=1716411546" length="52548303" type="audio/mpeg" />
       <itunes:duration>3162</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
@@ -2723,7 +2704,7 @@ Looking to sponsor an episode or just say hello? Reach out thedungeoncast@gmail.
 Or send us something by mail at: Po Box 1784, Upland, CA - 91785
 Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <pubDate>Mon, 30 Jan 2017 02:29:00 -0000</pubDate>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU4053374036.mp3?updated=1716412081" length="47745655" type="audio/mpeg" />
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/bwUd3PHC9DH3VTlBXDTt/prfx.byspotify.com/e/pscrb.fm/rss/p/p.podderapp.com/3154757013/mgln.ai/e/495/traffic.megaphone.fm/BLU4053374036.mp3?updated=1716412081" length="47073155" type="audio/mpeg" />
       <itunes:duration>2819</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
       <source url="https://feeds.megaphone.fm/BLU8261889823">The Dungeoncast</source>
