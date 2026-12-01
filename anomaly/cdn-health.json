@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-24T15:18:29.635130+00:00",
+  "checked_at_utc": "2026-12-01T23:12:42.909677+00:00",
   "canonical_feed_url": "https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@main/anomaly/feed-v2.xml",
   "state": "verified",
   "podbean_access": "External RSS compatibility checked; user account cannot be inspected",
@@ -28,7 +28,7 @@
       "matches": true,
       "http_status": 200,
       "content_type": "application/xml",
-      "age": "",
+      "age": "0",
       "cache_control": "public, max-age=604800, s-maxage=43200",
       "etag": "W/\"28c91-26fc9306e8de7cfe\"",
       "actual_sha256": "962d169e13d03a83de4bb27afc78e37d49c291e10c34bf9e5f5697a7230f7fc5",
@@ -47,7 +47,7 @@
       "matches": true,
       "http_status": 200,
       "content_type": "application/xml",
-      "age": "",
+      "age": "0",
       "cache_control": "public, max-age=604800, s-maxage=43200",
       "etag": "W/\"415b-0f3b559fdcc67218\"",
       "actual_sha256": "38675931e08dbb889e1988dc8a9a5fa4428f55d083f1b46262d77b27ceee2a82",
@@ -78,7 +78,7 @@
     "skipped": "Rate-limit safe; no repeated automatic invalidation"
   },
   "immutable_revision_probe": {
-    "url": "https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@a0008ea53bee32c97ebfdf3e2462b99f7e7d8ee7/anomaly/feed-v2.xml",
+    "url": "https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@f36dfee382ff3cf3038999de4ce9f14354e1d73f/anomaly/feed-v2.xml",
     "matches": true,
     "headers": {
       "http_status": 200,
