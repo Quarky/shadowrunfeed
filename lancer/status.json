@@ -350,7 +350,7 @@
       }
     ]
   },
-  "sha256": "1c9221bbedc2a045a91c6fc1c45364425e666970f639112059195f0417826d83",
+  "sha256": "6bafaa1a519ab2f65ac1b5afe19d972c8fa1c0d76a55e378efe5df4507f55e13",
   "feed_url": "https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@main/lancer/feed.xml",
   "fresh_subscription_alias": "https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@main/lancer/gameplay-first.xml",
   "note": "Source enclosures (not audio bytes) verified in RSS. Podcast-app import and individual playback are separate checks."
