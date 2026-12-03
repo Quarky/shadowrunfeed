@@ -10,6 +10,8 @@ on:
       - "anomaly/fresh-episode-catalog.json"
       - "anomaly/verify_published_rss.py"
       - "anomaly/README.md"
+      - "anomaly/extend_existing_feed.py"
+      - "anomaly/feed-v5.xml"
       - ".github/workflows/update-anomaly-feed.yml"
   schedule:
     - cron: "43 4 * * 2"
@@ -67,6 +69,8 @@ jobs:
           assert {x['theme'] for x in data}==set(json.loads((root/'catalog.json').read_text())['themes'])
           print('PASS: 120 unique direct-publisher enclosures, 60/60 interleave, 6 chapters, PNG')
           PY
+      - name: Preserve subscription identity and append verified inspiration extension
+        run: python3 anomaly/extend_existing_feed.py v2
       - name: Publish validated feed and manifest to main
         run: |
           git config user.name "github-actions[bot]"
@@ -75,7 +79,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to Anomaly RSS"
           else
-            git commit -m "Publish rebuilt Anomaly RSS as a new 120-episode podcast"
+            git commit -m "Publish Anomaly RSS with stable identities and inspiration extension"
             # Generated files are authoritative for this workflow; a concurrently
             # committed placeholder status must not create an add/add conflict.
             git pull --rebase -X theirs origin main

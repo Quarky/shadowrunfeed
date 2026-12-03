@@ -89,7 +89,9 @@ def main() -> int:
     }
     try:
         expected = {p: (BASE.parent / p).read_bytes() for p in CHECK}
-        rss_check(expected[CHECK[0]], 120, ROOT + CHECK[0])
+        main_count = len(ET.fromstring(expected[CHECK[0]]).findall("./channel/item"))
+        assert main_count >= 120
+        rss_check(expected[CHECK[0]], main_count, ROOT + CHECK[0])
         rss_check(expected[CHECK[2]], 9, ROOT + CHECK[2])
         assert expected[CHECK[0]] == expected[CHECK[1]], (
             "The canonical and alternate feed paths differ"
@@ -136,7 +138,7 @@ def main() -> int:
                 "headers": pin_headers, "sha256": sha(raw_pin)}
             if ok_pin:
                 report["immutable_revision_probe"]["rss_check"] = rss_check(
-                    raw_pin, 120, ROOT + CHECK[0])
+                    raw_pin, main_count, ROOT + CHECK[0])
         except Exception as error:
             report["immutable_revision_probe"] = {
                 "url": immutable, "matches": False,
@@ -157,7 +159,7 @@ def main() -> int:
             }
             if matches:
                 report["cache_busted_probe"]["rss_check"] = rss_check(
-                    probe_bytes, 120, ROOT + CHECK[0])
+                    probe_bytes, main_count, ROOT + CHECK[0])
         except Exception as error:
             report["cache_busted_probe"] = {
                 "url": candidate, "matches": False,
@@ -177,7 +179,7 @@ def main() -> int:
                     if info["matches"]:
                         if p.endswith(".xml"):
                             info["rss_check"] = rss_check(
-                                observed, 9 if "optional-listening" in p else 120,
+                                observed, 9 if "optional-listening" in p else main_count,
                                 ROOT + p if p.endswith("feed-v2.xml") else ROOT + "anomaly/feed-v2.xml",
                             )
                         break

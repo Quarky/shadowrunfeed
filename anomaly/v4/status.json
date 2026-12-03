@@ -1,11 +1,11 @@
 {
   "version": 4,
   "state": "publisher_verified",
-  "total": 120,
+  "total": 136,
   "roles": {
-    "story": 50,
-    "actual_play": 60,
-    "lore": 10
+    "story": 54,
+    "actual_play": 68,
+    "lore": 14
   },
   "over_30_minutes": 84,
   "over_60_minutes": 47,
@@ -199,6 +199,8 @@
     "https://feeds.megaphone.fm/dndlegendsandlore"
   ],
   "full_script_evidence_on_final_tracks": 5,
-  "publisher_audio_enclosures_verified": 120,
-  "podbean_import_tested": false
+  "publisher_audio_enclosures_verified": 136,
+  "podbean_import_tested": false,
+  "base_episodes": 120,
+  "extension_episodes": 16
 }

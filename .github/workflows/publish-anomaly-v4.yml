@@ -6,6 +6,8 @@ on:
     paths:
       - 'anomaly/v4/generate.py'
       - 'anomaly/v4/policy.json'
+      - 'anomaly/extend_existing_feed.py'
+      - 'anomaly/feed-v5.xml'
       - '.github/workflows/publish-anomaly-v4.yml'
 permissions:
   contents: write
@@ -15,6 +17,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 anomaly/v4/run_and_diagnose.py
+      - name: Preserve existing V4 identity and append inspiration extension
+        run: python3 anomaly/extend_existing_feed.py v4
       - name: Commit published media index
         run: |
           git add anomaly/v4/build-diagnostic.json

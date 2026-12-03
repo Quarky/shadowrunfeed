@@ -1,9 +1,9 @@
 {
   "generated_at": "2026-10-20T18:30:00+00:00",
   "state": "published",
-  "total_episodes": 120,
-  "story": 60,
-  "actual_play": 60,
+  "total_episodes": 136,
+  "story": 64,
+  "actual_play": 68,
   "themes": {
     "communities": 20,
     "eilistraee": 20,
@@ -20,5 +20,9 @@
   "audio_rehosted": false,
   "interleave_valid": true,
   "published_rss_engine": "new-standalone-catalog",
-  "rss_identity": "anomaly:new-2026-uuid"
+  "rss_identity": "anomaly:new-2026-uuid",
+  "lore": 4,
+  "base_episodes": 120,
+  "extension_episodes": 16,
+  "base_interleave_valid": true
 }
