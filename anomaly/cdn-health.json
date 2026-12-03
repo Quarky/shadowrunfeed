@@ -1,45 +1,45 @@
 {
-  "checked_at_utc": "2026-12-01T23:12:42.909677+00:00",
+  "checked_at_utc": "2026-12-03T08:03:08.017769+00:00",
   "canonical_feed_url": "https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@main/anomaly/feed-v2.xml",
   "state": "verified",
   "podbean_access": "External RSS compatibility checked; user account cannot be inspected",
   "paths": {
     "anomaly/feed-v2.xml": {
-      "expected_sha256": "962d169e13d03a83de4bb27afc78e37d49c291e10c34bf9e5f5697a7230f7fc5",
+      "expected_sha256": "c7224db1caaf4b875986bcd214eb126c6a7d990e3b04eaf21e5dff688ac55969",
       "matches": true,
       "http_status": 200,
       "content_type": "application/xml",
       "age": "0",
       "cache_control": "public, max-age=604800, s-maxage=43200",
-      "etag": "W/\"28c91-26fc9306e8de7cfe\"",
-      "actual_sha256": "962d169e13d03a83de4bb27afc78e37d49c291e10c34bf9e5f5697a7230f7fc5",
-      "bytes": 167057,
+      "etag": "W/\"2defd-6df2191da96fabb0\"",
+      "actual_sha256": "c7224db1caaf4b875986bcd214eb126c6a7d990e3b04eaf21e5dff688ac55969",
+      "bytes": 188157,
       "attempts": 1,
       "rss_check": {
         "title": "Anomaly - Stories and Tabletop Actual Plays",
-        "episodes": 120,
-        "lastBuildDate": "Tue, 20 Oct 2026 18:30:00 GMT",
-        "unique_guids": 120,
-        "playable_enclosures": 120
+        "episodes": 136,
+        "lastBuildDate": "Thu, 03 Dec 2026 07:55:00 GMT",
+        "unique_guids": 136,
+        "playable_enclosures": 136
       }
     },
     "anomaly/feed.xml": {
-      "expected_sha256": "962d169e13d03a83de4bb27afc78e37d49c291e10c34bf9e5f5697a7230f7fc5",
+      "expected_sha256": "c7224db1caaf4b875986bcd214eb126c6a7d990e3b04eaf21e5dff688ac55969",
       "matches": true,
       "http_status": 200,
       "content_type": "application/xml",
       "age": "0",
       "cache_control": "public, max-age=604800, s-maxage=43200",
-      "etag": "W/\"28c91-26fc9306e8de7cfe\"",
-      "actual_sha256": "962d169e13d03a83de4bb27afc78e37d49c291e10c34bf9e5f5697a7230f7fc5",
-      "bytes": 167057,
+      "etag": "W/\"2defd-6df2191da96fabb0\"",
+      "actual_sha256": "c7224db1caaf4b875986bcd214eb126c6a7d990e3b04eaf21e5dff688ac55969",
+      "bytes": 188157,
       "attempts": 1,
       "rss_check": {
         "title": "Anomaly - Stories and Tabletop Actual Plays",
-        "episodes": 120,
-        "lastBuildDate": "Tue, 20 Oct 2026 18:30:00 GMT",
-        "unique_guids": 120,
-        "playable_enclosures": 120
+        "episodes": 136,
+        "lastBuildDate": "Thu, 03 Dec 2026 07:55:00 GMT",
+        "unique_guids": 136,
+        "playable_enclosures": 136
       }
     },
     "anomaly/optional-listening/feed-v2.xml": {
@@ -78,41 +78,41 @@
     "skipped": "Rate-limit safe; no repeated automatic invalidation"
   },
   "immutable_revision_probe": {
-    "url": "https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@f36dfee382ff3cf3038999de4ce9f14354e1d73f/anomaly/feed-v2.xml",
+    "url": "https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@25d56f7adaf254fc03f655822cf2ca5a3d17cecb/anomaly/feed-v2.xml",
     "matches": true,
     "headers": {
       "http_status": 200,
       "content_type": "application/xml",
-      "age": "",
+      "age": "0",
       "cache_control": "public, max-age=31536000, s-maxage=31536000, immutable",
-      "etag": "W/\"28c91-26fc9306e8de7cfe\""
+      "etag": "W/\"2defd-6df2191da96fabb0\""
     },
-    "sha256": "962d169e13d03a83de4bb27afc78e37d49c291e10c34bf9e5f5697a7230f7fc5",
+    "sha256": "c7224db1caaf4b875986bcd214eb126c6a7d990e3b04eaf21e5dff688ac55969",
     "rss_check": {
       "title": "Anomaly - Stories and Tabletop Actual Plays",
-      "episodes": 120,
-      "lastBuildDate": "Tue, 20 Oct 2026 18:30:00 GMT",
-      "unique_guids": 120,
-      "playable_enclosures": 120
+      "episodes": 136,
+      "lastBuildDate": "Thu, 03 Dec 2026 07:55:00 GMT",
+      "unique_guids": 136,
+      "playable_enclosures": 136
     }
   },
   "cache_busted_probe": {
-    "url": "https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@main/anomaly/feed-v2.xml?v=962d169e13d03a83de4b",
+    "url": "https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@main/anomaly/feed-v2.xml?v=c7224db1caaf4b875986",
     "matches": true,
     "headers": {
       "http_status": 200,
       "content_type": "application/xml",
       "age": "",
       "cache_control": "public, max-age=604800, s-maxage=43200",
-      "etag": "W/\"28c91-26fc9306e8de7cfe\""
+      "etag": "W/\"2defd-6df2191da96fabb0\""
     },
-    "sha256": "962d169e13d03a83de4bb27afc78e37d49c291e10c34bf9e5f5697a7230f7fc5",
+    "sha256": "c7224db1caaf4b875986bcd214eb126c6a7d990e3b04eaf21e5dff688ac55969",
     "rss_check": {
       "title": "Anomaly - Stories and Tabletop Actual Plays",
-      "episodes": 120,
-      "lastBuildDate": "Tue, 20 Oct 2026 18:30:00 GMT",
-      "unique_guids": 120,
-      "playable_enclosures": 120
+      "episodes": 136,
+      "lastBuildDate": "Thu, 03 Dec 2026 07:55:00 GMT",
+      "unique_guids": 136,
+      "playable_enclosures": 136
     }
   }
 }
