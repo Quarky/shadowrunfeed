@@ -12,11 +12,11 @@
     <itunes:category text="Leisure" />
     <atom:link href="https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@main/star-wars/campaign-mynock.xml" rel="self" type="application/rss+xml" />
     <image>
-      <url>https://megaphone.imgix.net/podcasts/addc7f94-3e89-11ed-84be-573c9e6cfdff/image/1539738470artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</url>
+      <url>https://megaphone-images.spotifycdn.com/podcasts/addc7f94-3e89-11ed-84be-573c9e6cfdff/image/1539738470artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</url>
       <title>Campaign — The Mynock — curated Star Wars actual play</title>
       <link>https://github.com/Quarky/shadowrunfeed/tree/main/star-wars</link>
     </image>
-    <itunes:image href="https://megaphone.imgix.net/podcasts/addc7f94-3e89-11ed-84be-573c9e6cfdff/image/1539738470artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+    <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/addc7f94-3e89-11ed-84be-573c9e6cfdff/image/1539738470artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
     <item>
       <title>Episode One Hundred Five</title>
       <link>http://www.oneshotpodcast.com/category/campaign/campaign-podcast/</link>
@@ -29,7 +29,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>146</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/027b701e-3e8a-11ed-a6e0-97432819b941/image/1539149934artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/027b701e-3e8a-11ed-a6e0-97432819b941/image/1539149934artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Fin(dar)</itunes:subtitle>
       <itunes:summary>Fin(dar)
 
@@ -55,7 +55,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>145</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/02d55d90-3e8a-11ed-a6e0-d74775183361/image/1539149815artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/02d55d90-3e8a-11ed-a6e0-d74775183361/image/1539149815artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Dear Mynock</itunes:subtitle>
       <itunes:summary>Dear Mynock
 
@@ -81,7 +81,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>2</itunes:season>
       <itunes:episode>144</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/032b4f7a-3e8a-11ed-a6e0-3f1d1e47626f/image/1538977447artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/032b4f7a-3e8a-11ed-a6e0-3f1d1e47626f/image/1538977447artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Only fools worship dead gods.</itunes:subtitle>
       <itunes:summary>Only fools worship dead gods.
 
@@ -107,7 +107,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>143</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/0380a484-3e8a-11ed-a6e0-2f166ea7eac4/image/1538530811artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0380a484-3e8a-11ed-a6e0-2f166ea7eac4/image/1538530811artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Of diplomacy and goop.</itunes:subtitle>
       <itunes:summary>Of diplomacy and goop.
 
@@ -133,7 +133,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>142</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/03eda2d2-3e8a-11ed-a6e0-0b57594210f3/image/1538530781artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/03eda2d2-3e8a-11ed-a6e0-0b57594210f3/image/1538530781artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The boys fight the final boss.</itunes:subtitle>
       <itunes:summary>The boys fight the final boss.
 
@@ -159,7 +159,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>141</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/04439908-3e8a-11ed-a6e0-13f40732e21a/image/1537305011artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/04439908-3e8a-11ed-a6e0-13f40732e21a/image/1537305011artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Blue chases his goal of humiliating his political enemy, but in the process, he risks losing what he has with the people he loves most.</itunes:subtitle>
       <itunes:summary>Blue chases his goal of humiliating his political enemy, but in the process, he risks losing what he has with the people he loves most.
 
@@ -185,7 +185,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>2</itunes:season>
       <itunes:episode>140</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/0499b78e-3e8a-11ed-a6e0-b760238b6c0d/image/1537304347artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0499b78e-3e8a-11ed-a6e0-b760238b6c0d/image/1537304347artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>There are forces in this world that we'll never understand. But we tell the stories none the less.</itunes:subtitle>
       <itunes:summary>There are forces in this world that we'll never understand. But we tell the stories none the less.
 
@@ -211,7 +211,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>139</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/04f46030-3e8a-11ed-a6e0-d34a96c3083d/image/1536126587artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/04f46030-3e8a-11ed-a6e0-d34a96c3083d/image/1536126587artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The boys begin a desperate fight for their lives and the freedom of the Verpine people as they begin their fight with Inquisitor Sadet.</itunes:subtitle>
       <itunes:summary>The boys begin a desperate fight for their lives and the freedom of the Verpine people as they begin their fight with Inquisitor Sadet.
 
@@ -237,7 +237,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>2</itunes:season>
       <itunes:episode>138</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/054cb992-3e8a-11ed-a6e0-c75e1f7114d6/image/1537304705artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/054cb992-3e8a-11ed-a6e0-c75e1f7114d6/image/1537304705artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Those who fly outside the banner of the Red Feather aren't all they say.</itunes:subtitle>
       <itunes:summary>Those who fly outside the banner of the Red Feather aren't all they say.
 
@@ -263,7 +263,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>137</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/05a71568-3e8a-11ed-a6e0-5b4673bd0fc5/image/1534954069artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/05a71568-3e8a-11ed-a6e0-5b4673bd0fc5/image/1534954069artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Blue takes the Bluebird crew to a tailor so they can arrive at the Imperial Gala in style.</itunes:subtitle>
       <itunes:summary>Blue takes the Bluebird crew to a tailor so they can arrive at the Imperial Gala in style.
 
@@ -289,7 +289,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>2</itunes:season>
       <itunes:episode>136</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/0601849e-3e8a-11ed-a6e0-5b1483ddadcc/image/1544587167artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0601849e-3e8a-11ed-a6e0-5b1483ddadcc/image/1544587167artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The Mariner is no myth. I ain't seen him, but don't need to see to know what's real.</itunes:subtitle>
       <itunes:summary>The Mariner is no myth. I ain't seen him, but don't need to see to know what's real.
 
@@ -315,7 +315,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>135</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/065c93b6-3e8a-11ed-a6e0-6ff8ebe99d70/image/1533686528artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/065c93b6-3e8a-11ed-a6e0-6ff8ebe99d70/image/1533686528artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The boys re-infiltrate the Lode Mining corporation to prepare their trap for Inquisitor Sadet. They are surprised by the defenses awaiting them.</itunes:subtitle>
       <itunes:summary>The boys re-infiltrate the Lode Mining corporation to prepare their trap for Inquisitor Sadet. They are surprised by the defenses awaiting them.
 
@@ -341,7 +341,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>133</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/070dc636-3e8a-11ed-a6e0-ffb71afbd526/image/1532469370artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/070dc636-3e8a-11ed-a6e0-ffb71afbd526/image/1532469370artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>With Synox taking his leave to do a top-secret assignment, Minister blue faces the greatest challenge of his career. Can his friendship with Zreo and frenemyship with Aava survive the strain of his stress? </itunes:subtitle>
       <itunes:summary>With Synox taking his leave to do a top-secret assignment, Minister blue faces the greatest challenge of his career. Can his friendship with Zreo and frenemyship with Aava survive the strain of his stress?
 
@@ -367,7 +367,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>132</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/0768c022-3e8a-11ed-a6e0-7b9854ea00c1/image/1531254502artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0768c022-3e8a-11ed-a6e0-7b9854ea00c1/image/1531254502artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The crew lays out their strategy for battling Inquisitor Sadet. If their fighting is as anywhere near as uncoordinated and chaotic as their planning, then they are dead for sure.</itunes:subtitle>
       <itunes:summary>The crew lays out their strategy for battling Inquisitor Sadet. If their fighting is as anywhere near as uncoordinated and chaotic as their planning, then they are dead for sure.
 
@@ -393,7 +393,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>131</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/07bf6d64-3e8a-11ed-a6e0-63b5f95b36e8/image/1530033006artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/07bf6d64-3e8a-11ed-a6e0-63b5f95b36e8/image/1530033006artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Aava and Zero confront Raxus only to discover she has been completely taken by The Fanged God. They must decide a way to defeat her and what they are willing to risk to do it.</itunes:subtitle>
       <itunes:summary>Aava and Zero confront Raxus only to discover she has been completely taken by The Fanged God. They must decide a way to defeat her and what they are willing to risk to do it.
 
@@ -421,7 +421,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>130</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/08152542-3e8a-11ed-a6e0-d79222824ece/image/1529356336artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/08152542-3e8a-11ed-a6e0-d79222824ece/image/1529356336artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>After a lengthy explanation of human behavior and imperial tactics to the Verpine, the boys take a moment to relax before heading off to face Inquisitor Sadet.</itunes:subtitle>
       <itunes:summary>After a lengthy explanation of human behavior and imperial tactics to the Verpine, the boys take a moment to relax before heading off to face Inquisitor Sadet.
 
@@ -450,7 +450,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>129</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/086b226c-3e8a-11ed-a6e0-3bab8182b57a/image/1527876641artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/086b226c-3e8a-11ed-a6e0-3bab8182b57a/image/1527876641artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The boys pester the Verpine to give them dogs to eat. Oh, also they deliver them world shattering evidence of imperial cruelty that could provoke a civil war. Tryst and Leenik seem pretty hung up on the dog thing tho. </itunes:subtitle>
       <itunes:summary>The boys pester the Verpine to give them dogs to eat. Oh, also they deliver them world shattering evidence of imperial cruelty that could provoke a civil war. Tryst and Leenik seem pretty hung up on the dog thing tho.
 
@@ -476,7 +476,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>128</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/08c0f232-3e8a-11ed-a6e0-ff1fe740f555/image/1520908707artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/08c0f232-3e8a-11ed-a6e0-ff1fe740f555/image/1520908707artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>We play Hearts by That's No Moon rules, which means, I think, that we just win now.</itunes:subtitle>
       <itunes:summary>We play Hearts by That's No Moon rules, which means, I think, that we just win now.
 
@@ -502,7 +502,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>127</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/0916c126-3e8a-11ed-a6e0-df78bd851167/image/1518443100artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0916c126-3e8a-11ed-a6e0-df78bd851167/image/1518443100artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>This is the third fight that's taken place in this gymnasium this arc. The boys really liked this set piece, huh? </itunes:subtitle>
       <itunes:summary>This is the third fight that's taken place in this gymnasium this arc. The boys really liked this set piece, huh?
 
@@ -528,7 +528,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>126</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/096bf4a2-3e8a-11ed-a6e0-b3cd490ff5b7/image/1517043566artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/096bf4a2-3e8a-11ed-a6e0-b3cd490ff5b7/image/1517043566artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>A Trial</itunes:subtitle>
       <itunes:summary>A Trial
 
@@ -554,7 +554,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>125</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/09c24fa0-3e8a-11ed-a6e0-17abdf697098/image/1514240025artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/09c24fa0-3e8a-11ed-a6e0-17abdf697098/image/1514240025artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>A dickens of a holiday special.</itunes:subtitle>
       <itunes:summary>A dickens of a holiday special.
 
@@ -580,7 +580,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>124</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/0a184806-3e8a-11ed-a6e0-4f79e261c59d/image/1514175551artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0a184806-3e8a-11ed-a6e0-4f79e261c59d/image/1514175551artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>In which we finally earn our explicit rating.</itunes:subtitle>
       <itunes:summary>In which we finally earn our explicit rating.
 
@@ -606,7 +606,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>123</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/0a705d84-3e8a-11ed-a6e0-1b6b81b198e4/image/1512904538artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0a705d84-3e8a-11ed-a6e0-1b6b81b198e4/image/1512904538artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>In which the boys are no better than they should be.</itunes:subtitle>
       <itunes:summary>In which the boys are no better than they should be.
 
@@ -632,7 +632,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>122</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/0ad050f4-3e8a-11ed-a6e0-f7e28a6586ec/image/1511331134artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0ad050f4-3e8a-11ed-a6e0-f7e28a6586ec/image/1511331134artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>¯\_(ツ)_/¯</itunes:subtitle>
       <itunes:summary>¯_(ツ)_/¯
 
@@ -658,7 +658,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>121</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/0b26b55c-3e8a-11ed-a6e0-4374e3df3d41/image/1511328451artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0b26b55c-3e8a-11ed-a6e0-4374e3df3d41/image/1511328451artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>It's time for a new plan and quick, but will the Mynock crew be able to capture ... on purpose?</itunes:subtitle>
       <itunes:summary>It's time for a new plan and quick, but will the Mynock crew be able to capture ... on purpose?
 
@@ -684,7 +684,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>120</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/0b7d33b4-3e8a-11ed-a6e0-47e921ef764b/image/1510425214artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0b7d33b4-3e8a-11ed-a6e0-47e921ef764b/image/1510425214artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Talek Trechnia acquired </itunes:subtitle>
       <itunes:summary>Talek Trechnia acquired
 
@@ -710,7 +710,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>119</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/0bd38d54-3e8a-11ed-a6e0-9fa721a1db27/image/1508378872artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0bd38d54-3e8a-11ed-a6e0-9fa721a1db27/image/1508378872artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>THE EMPIRE STRIKES LEENIK</itunes:subtitle>
       <itunes:summary>THE EMPIRE STRIKES LEENIK
 
@@ -736,7 +736,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>118</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/0c29c7fa-3e8a-11ed-a6e0-fb688c8c591e/image/1506582326artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0c29c7fa-3e8a-11ed-a6e0-fb688c8c591e/image/1506582326artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The crew of the Mynock has some shower thoughts.</itunes:subtitle>
       <itunes:summary>The crew of the Mynock has some shower thoughts.
 
@@ -762,7 +762,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>117</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/0c80a822-3e8a-11ed-a6e0-d7a5e5bbd003/image/1504909082artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0c80a822-3e8a-11ed-a6e0-d7a5e5bbd003/image/1504909082artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>GURT EXPECTATIONS! The crew of the Mynock executes its plan of larceny through seduction. Can they pull off subterfuge, or will they be left high and Drine?</itunes:subtitle>
       <itunes:summary>GURT EXPECTATIONS! The crew of the Mynock executes its plan of larceny through seduction. Can they pull off subterfuge, or will they be left high and Drine?
 
@@ -788,7 +788,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>116</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/0cd79d8a-3e8a-11ed-a6e0-cb66bbe23431/image/1502708427artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0cd79d8a-3e8a-11ed-a6e0-cb66bbe23431/image/1502708427artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Target: Talek Trechnia</itunes:subtitle>
       <itunes:summary>Target: Talek Trechnia
 
@@ -814,7 +814,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>115</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/0d2e4072-3e8a-11ed-a6e0-67569b7bc992/image/1500179230artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0d2e4072-3e8a-11ed-a6e0-67569b7bc992/image/1500179230artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>An awkward conversation with an astromech ensues. Will Lyn and the boys make a new friend? Or are they simply mala-droid?</itunes:subtitle>
       <itunes:summary>An awkward conversation with an astromech ensues. Will Lyn and the boys make a new friend? Or are they simply mala-droid?
 
@@ -840,7 +840,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>114</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/0d862a30-3e8a-11ed-a6e0-67d4f1fcd5f4/image/1498855863artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0d862a30-3e8a-11ed-a6e0-67d4f1fcd5f4/image/1498855863artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>As usual for the Mynock, the Garbage will do. Will they Dianoga another day? Or will they die as they lived - covered in trash?</itunes:subtitle>
       <itunes:summary>As usual for the Mynock, the Garbage will do. Will they Dianoga another day? Or will they die as they lived - covered in trash?
 
@@ -866,7 +866,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>113</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/0de25e36-3e8a-11ed-a6e0-a7a294e7cb0c/image/1497782157artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0de25e36-3e8a-11ed-a6e0-a7a294e7cb0c/image/1497782157artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Miraculously, the crew makes it through at least 15 minutes of intelligence analysis without anyone pointing out anything interesting about the word analysis </itunes:subtitle>
       <itunes:summary>Miraculously, the crew makes it through at least 15 minutes of intelligence analysis without anyone pointing out anything interesting about the word analysis
 
@@ -892,7 +892,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>112</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/0e396744-3e8a-11ed-a6e0-b36612cfc105/image/1495278358artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0e396744-3e8a-11ed-a6e0-b36612cfc105/image/1495278358artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Target: Cliff Teth</itunes:subtitle>
       <itunes:summary>Target: Cliff Teth
 
@@ -918,7 +918,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>111</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/0e8fcbfc-3e8a-11ed-a6e0-63e6c9ad06a7/image/1495012632artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0e8fcbfc-3e8a-11ed-a6e0-63e6c9ad06a7/image/1495012632artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>It takes about 5 minutes talking to Lyn's ex before the Verpine's spell is broken. The boys are back. </itunes:subtitle>
       <itunes:summary>It takes about 5 minutes talking to Lyn's ex before the Verpine's spell is broken. The boys are back.
 
@@ -944,7 +944,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>110</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/0ee6efb8-3e8a-11ed-a6e0-bb63f251b91f/image/1493933879artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0ee6efb8-3e8a-11ed-a6e0-bb63f251b91f/image/1493933879artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Time to get down to Bzzzxness. Let's hope the boys don't bug their new friend. </itunes:subtitle>
       <itunes:summary>Time to get down to Bzzzxness. Let's hope the boys don't bug their new friend.
 
@@ -970,7 +970,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>109</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/0f3d8dc8-3e8a-11ed-a6e0-4f9518820bd6/image/1492987492artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0f3d8dc8-3e8a-11ed-a6e0-4f9518820bd6/image/1492987492artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>For perhaps the first time in their lives, the boys try their very best to be polite. </itunes:subtitle>
       <itunes:summary>For perhaps the first time in their lives, the boys try their very best to be polite.
 
@@ -996,7 +996,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>108</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/0f9502e2-3e8a-11ed-a6e0-c7f905516a36/image/1491609565artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0f9502e2-3e8a-11ed-a6e0-c7f905516a36/image/1491609565artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>After the Kaiburr Crystals escaped an imperial trap during Shelova Week, Inquisitor Louphan has a mess to clean up.</itunes:subtitle>
       <itunes:summary>After the Kaiburr Crystals escaped an imperial trap during Shelova Week, Inquisitor Louphan has a mess to clean up.
 
@@ -1022,7 +1022,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>107</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/0feb6c86-3e8a-11ed-a6e0-63ef3f3deff0/image/1490918681artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0feb6c86-3e8a-11ed-a6e0-63ef3f3deff0/image/1490918681artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Having spent all their credits just to get here, our heroes will have to once again face danger in order to pay their debts.</itunes:subtitle>
       <itunes:summary>Having spent all their credits just to get here, our heroes will have to once again face danger in order to pay their debts.
 
@@ -1048,7 +1048,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>106</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1042321e-3e8a-11ed-a6e0-bf7f9a50a06e/image/1490307155artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1042321e-3e8a-11ed-a6e0-bf7f9a50a06e/image/1490307155artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Bobottle</itunes:subtitle>
       <itunes:summary>Bobottle
 
@@ -1074,7 +1074,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>105</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/10992f42-3e8a-11ed-a6e0-7739afe0103f/image/1489070032artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/10992f42-3e8a-11ed-a6e0-7739afe0103f/image/1489070032artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Bottle</itunes:subtitle>
       <itunes:summary>Bottle
 
@@ -1100,7 +1100,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>104</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/10eff94e-3e8a-11ed-a6e0-c33383cd9a52/image/1488570234artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/10eff94e-3e8a-11ed-a6e0-c33383cd9a52/image/1488570234artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Our good old boys from the ISB cherish a brief moment of respite, then rally to contend with the smuggler who's more than he seems. But will they remember to shoot their propo piece?!</itunes:subtitle>
       <itunes:summary>Our good old boys from the ISB cherish a brief moment of respite, then rally to contend with the smuggler who's more than he seems. But will they remember to shoot their propo piece?!
 
@@ -1126,7 +1126,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>103</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/11475784-3e8a-11ed-a6e0-7f94301f503c/image/1487399314artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/11475784-3e8a-11ed-a6e0-7f94301f503c/image/1487399314artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>It's been 498 days, 16 months, since I foolishly said this, "The Mynock pulls out of hyperspace and into the Phindar system as we begin A! New!! Arc!! Maybe we’ll be able to get through this one in less than half a year?"
 
 </itunes:subtitle>
@@ -1154,7 +1154,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>102</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/119e9062-3e8a-11ed-a6e0-93d0e6c0c5d9/image/1486251452artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/119e9062-3e8a-11ed-a6e0-93d0e6c0c5d9/image/1486251452artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Attachments and Reunions </itunes:subtitle>
       <itunes:summary>Attachments and Reunions
 
@@ -1180,7 +1180,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>101</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/11f5ceb8-3e8a-11ed-a6e0-77e7fe8d81da/image/1485650663artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/11f5ceb8-3e8a-11ed-a6e0-77e7fe8d81da/image/1485650663artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Shopping, Texting, Closets, Car Rides</itunes:subtitle>
       <itunes:summary>Shopping, Texting, Closets, Car Rides
 
@@ -1206,7 +1206,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>100</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/124d34aa-3e8a-11ed-a6e0-2f9fa72b6dc3/image/1484926703artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/124d34aa-3e8a-11ed-a6e0-2f9fa72b6dc3/image/1484926703artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Infighting all fought out, the boys find themselves on the precipice of lateness to another fight. Will they make it in time for their lateness to still run fashionable?</itunes:subtitle>
       <itunes:summary>Infighting all fought out, the boys find themselves on the precipice of lateness to another fight. Will they make it in time for their lateness to still run fashionable?
 
@@ -1232,7 +1232,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>99</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/12a4ce36-3e8a-11ed-a6e0-abe2fc721fae/image/1482610936artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/12a4ce36-3e8a-11ed-a6e0-abe2fc721fae/image/1482610936artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>In which, after a year and two months of having thematically been on Phindar, the boys fly back to Phindar. To shop. </itunes:subtitle>
       <itunes:summary>In which, after a year and two months of having thematically been on Phindar, the boys fly back to Phindar. To shop.
 
@@ -1258,7 +1258,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>98</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/13002574-3e8a-11ed-a6e0-b384e38a2f14/image/1481938390artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/13002574-3e8a-11ed-a6e0-b384e38a2f14/image/1481938390artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Sleepovers and Phone Calls basically</itunes:subtitle>
       <itunes:summary>Sleepovers and Phone Calls basically
 
@@ -1284,7 +1284,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>97</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1358332c-3e8a-11ed-a6e0-f3fc3d7584e5/image/1480545218artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1358332c-3e8a-11ed-a6e0-f3fc3d7584e5/image/1480545218artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>In which I figure they'll do things, but they just chill in the PI office mostly.</itunes:subtitle>
       <itunes:summary>In which I figure they'll do things, but they just chill in the PI office mostly.
 
@@ -1310,7 +1310,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>96</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/13c78060-3e8a-11ed-a6e0-376ddff6cd43/image/1479785991artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/13c78060-3e8a-11ed-a6e0-376ddff6cd43/image/1479785991artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Our good boys in red and blue have done their duty. It turns out some of the production issues on Metalorn are actually programming issues. But how do we program people without the holonet? And what is Unreal City?</itunes:subtitle>
       <itunes:summary>Our good boys in red and blue have done their duty. It turns out some of the production issues on Metalorn are actually programming issues. But how do we program people without the holonet? And what is Unreal City?
 
@@ -1336,7 +1336,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>95</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/141eda40-3e8a-11ed-a6e0-ef8633c61f95/image/1478122309artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/141eda40-3e8a-11ed-a6e0-ef8633c61f95/image/1478122309artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>With Teemo the Hutt dead, and The Surrex locked down, Jubna and Binbon have a few precious hours to find the killer, and cover up the murder.</itunes:subtitle>
       <itunes:summary>With Teemo the Hutt dead and the surrex locked down Jubna and Binbon have a few precious hours to find the killer and cover up the murder.
 
@@ -1362,7 +1362,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>94</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1476ab8a-3e8a-11ed-a6e0-d701ef03424b/image/1477456367artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1476ab8a-3e8a-11ed-a6e0-d701ef03424b/image/1477456367artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>After meeting Jubna's unfaithful ex-Girlfriend Gorra and her venture capitalist fiance at the bar, it seemed like their journey to Phindar had hit rock bottom. Little did Binbon and Jubna know that this would be merely an opening act for the most trying night of their lives, as a dark shadow emerges from their past...</itunes:subtitle>
       <itunes:summary>After meeting Jubna's unfaithful ex-Girlfriend Gorra and her venture capitalist fiance at the bar, it seemed like their journey to Phindar had hit rock bottom. Little did Binbon and Jubna know that this would be merely an opening act for the most trying night of their lives, as a dark shadow emerges from their past...
 
@@ -1388,7 +1388,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>93</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/14cdfdd6-3e8a-11ed-a6e0-5f5ac1eec1ca/image/1476890026artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/14cdfdd6-3e8a-11ed-a6e0-5f5ac1eec1ca/image/1476890026artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>As rain pours on their vacation, Binbon and Jubna explore the wonders of the Surrex hotel and find a whole lot more than they bargained for.</itunes:subtitle>
       <itunes:summary>As rain pours on their vacation, Binbon and Jubna explore the wonders of the Surrex hotel and find a whole lot more than they bargained for.
 
@@ -1414,7 +1414,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>92</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/15258ab0-3e8a-11ed-a6e0-3f1119cba350/image/1476277735artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/15258ab0-3e8a-11ed-a6e0-3f1119cba350/image/1476277735artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Though Binbon and Jubna have lead prosperous lives by Tatooine standards, they find themselves feeling as though they are missing something. To clear their heads and lift their spirits Jubna has brought Binbon on a work Vacation to B.H.I.K.K.E. Work Week: Phnidar.​</itunes:subtitle>
       <itunes:summary>Though Binbon and Jubna have lead prosperous lives by Tatooine standards, they find themselves feeling as though they are missing something. To clear their heads and lift their spirits Jubna has brought Binbon on a work Vacation to B.H.I.K.K.E. Work Week: Phnidar.​
 
@@ -1440,7 +1440,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>91</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/159409cc-3e8a-11ed-a6e0-376da80173e2/image/1475208021artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/159409cc-3e8a-11ed-a6e0-376da80173e2/image/1475208021artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Tryst continues to deal out patience on the Wild Karrde, but can he maintain his sabacc face around an unexpected visitor? What will this array of idiots do next?</itunes:subtitle>
       <itunes:summary>Tryst continues to deal out patience on the Wild Karrde, but can he maintain his sabacc face around an unexpected visitor? What will this array of idiots do next?
 
@@ -1466,7 +1466,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>90</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/15ead202-3e8a-11ed-a6e0-f7eb7ff0a059/image/1474583439artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/15ead202-3e8a-11ed-a6e0-f7eb7ff0a059/image/1474583439artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Bacta does that thing, Tryst showcases his explosive temperament, and Leenik vents some stuff.</itunes:subtitle>
       <itunes:summary>Bacta does that thing, Tryst showcases his explosive temperament, and Leenik vents some stuff.
 
@@ -1492,7 +1492,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>89</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1641ba36-3e8a-11ed-a6e0-13952df53b7f/image/1474044797artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1641ba36-3e8a-11ed-a6e0-13952df53b7f/image/1474044797artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>In which the crew of the Mynock celebrates coming back together by immediately splitting back up the party. GOOD JOB TEAM.</itunes:subtitle>
       <itunes:summary>In which the crew of the Mynock celebrates coming back together by immediately splitting back up the party. GOOD JOB TEAM.
 
@@ -1518,7 +1518,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>88</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/16999ada-3e8a-11ed-a6e0-d34f83d7be26/image/1473418693artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/16999ada-3e8a-11ed-a6e0-d34f83d7be26/image/1473418693artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>In which the crew, reunited, rolls the destiny roll, then completely ignores the game in favor of arguing with each other for the duration of the episode. It's good to be back. </itunes:subtitle>
       <itunes:summary>In which the crew, reunited, rolls the destiny roll, then completely ignores the game in favor of arguing with each other for the duration of the episode. It's good to be back.
 
@@ -1544,7 +1544,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>87</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/16f16472-3e8a-11ed-a6e0-8f3ef09f2d60/image/1472871987artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/16f16472-3e8a-11ed-a6e0-8f3ef09f2d60/image/1472871987artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Nice.</itunes:subtitle>
       <itunes:summary>Nice.
 
@@ -1570,7 +1570,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>86</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/17487f46-3e8a-11ed-a6e0-6b4c9ee9b23d/image/1472096370artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/17487f46-3e8a-11ed-a6e0-6b4c9ee9b23d/image/1472096370artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Campaign's in-character panel from Gencon 2016</itunes:subtitle>
       <itunes:summary>Campaign's in-character panel from Gencon 2016
 
@@ -1596,7 +1596,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>85</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/17a3e6ec-3e8a-11ed-a6e0-07e97a47d796/image/1471606964artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/17a3e6ec-3e8a-11ed-a6e0-07e97a47d796/image/1471606964artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Sand's great! It's coarse, and rough, and irritating, and it gets everywhere! </itunes:subtitle>
       <itunes:summary>Sand's great! It's coarse, and rough, and irritating, and it gets everywhere!
 
@@ -1622,7 +1622,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>84</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/17fff482-3e8a-11ed-a6e0-6f6fb2d017ef/image/1470147892artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/17fff482-3e8a-11ed-a6e0-6f6fb2d017ef/image/1470147892artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>In which theories are tested.</itunes:subtitle>
       <itunes:summary>In which theories are tested.
 
@@ -1648,7 +1648,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>83</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/185c0efc-3e8a-11ed-a6e0-2b969cf363ba/image/1469069857artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/185c0efc-3e8a-11ed-a6e0-2b969cf363ba/image/1469069857artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Execute episode 66.</itunes:subtitle>
       <itunes:summary>Execute episode 66.
 
@@ -1674,7 +1674,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>82</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/18b8142c-3e8a-11ed-a6e0-2f3844e0bee2/image/1466705813artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/18b8142c-3e8a-11ed-a6e0-2f3844e0bee2/image/1466705813artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>IN WHICH EVERYONE ADVANCES THE PLOT</itunes:subtitle>
       <itunes:summary>IN WHICH EVERYONE ADVANCES THE PLOT
 
@@ -1700,7 +1700,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>81</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1913a152-3e8a-11ed-a6e0-8f530eed7ac5/image/1465679336artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1913a152-3e8a-11ed-a6e0-8f530eed7ac5/image/1465679336artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Lyn and Tryst take the kids on a field trip through Tlön, while the rest of the crew puts off their exciting heist for as long as possible.</itunes:subtitle>
       <itunes:summary>Lyn and Tryst take the kids on a field trip through Tlön, while the rest of the crew puts off their exciting heist for as long as possible.
 
@@ -1726,7 +1726,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>80</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/196f97c8-3e8a-11ed-a6e0-bbc8141a9767/image/1464746344artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/196f97c8-3e8a-11ed-a6e0-bbc8141a9767/image/1464746344artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>In which Leenik, Bacta, and Chartreuse engage in a feat of dairy-ing do! Will they be creamed? Is everyone completely fudged?!</itunes:subtitle>
       <itunes:summary>In which Leenik, Bacta, and Chartreuse engage in a feat of dairy-ing do! Will they be creamed? Is everyone completely fudged?!
 
@@ -1752,7 +1752,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>79</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/19cb140e-3e8a-11ed-a6e0-778f28b9db3a/image/1463593084artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/19cb140e-3e8a-11ed-a6e0-778f28b9db3a/image/1463593084artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>In which I get to check "Pretend Married" off my bucket list.</itunes:subtitle>
       <itunes:summary>In which I get to check "Pretend Married" off my bucket list.
 
@@ -1778,7 +1778,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>78</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1a2705ac-3e8a-11ed-a6e0-fbb07010ebe1/image/1462895577artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1a2705ac-3e8a-11ed-a6e0-fbb07010ebe1/image/1462895577artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>From a secret fortress concealed safely within imperial borders at the galaxy's core, the sentinels of security keep their watch. The ISB, II, and Inquisition identify, analyze, and neutralize rebel threats to intergalactic peace.</itunes:subtitle>
       <itunes:summary>From a secret fortress concealed safely within imperial borders at the galaxy's core, the sentinels of security keep their watch. The ISB, II, and Inquisition identify, analyze, and neutralize rebel threats to intergalactic peace.
 
@@ -1804,7 +1804,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>77</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1a7f83c6-3e8a-11ed-a6e0-87aee5f42b02/image/1462108341artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1a7f83c6-3e8a-11ed-a6e0-87aee5f42b02/image/1462108341artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>A clone and a rodian walk into a bar.</itunes:subtitle>
       <itunes:summary>A  clone and a rodian walk into a bar.
 
@@ -1830,7 +1830,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>76</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1ad69a94-3e8a-11ed-a6e0-2b15274e3167/image/1461370850artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1ad69a94-3e8a-11ed-a6e0-2b15274e3167/image/1461370850artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>What better way to celebrate an increment of 10 than a slumber party? </itunes:subtitle>
       <itunes:summary>What better way to celebrate an increment of 10 than a slumber party?
 
@@ -1856,7 +1856,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>75</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1b2de272-3e8a-11ed-a6e0-235ecb8fa018/image/1460576220artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1b2de272-3e8a-11ed-a6e0-235ecb8fa018/image/1460576220artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Welcome to Chatsville. Chatting's pretty cool in Chatsville. Everyone's chatting it like it's the latest, hippest trend in talking. </itunes:subtitle>
       <itunes:summary>Welcome to Chatsville. Chatting's pretty cool in Chatsville. Everyone's chatting it like it's the latest, hippest trend in talking.
 
@@ -1882,7 +1882,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>74</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1b83f8c4-3e8a-11ed-a6e0-a7bd25ce9b6b/image/1459442398artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1b83f8c4-3e8a-11ed-a6e0-a7bd25ce9b6b/image/1459442398artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Fun with Pliff and Jane.</itunes:subtitle>
       <itunes:summary>Fun with Pliff and Jane.
 
@@ -1908,7 +1908,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>73</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1bdafb2e-3e8a-11ed-a6e0-4f499ea3a703/image/1458767067artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1bdafb2e-3e8a-11ed-a6e0-4f499ea3a703/image/1458767067artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>In which half the party starts a quest line, and half the party shops. </itunes:subtitle>
       <itunes:summary>In which half the party starts a quest line, and half the party shops.
 
@@ -1934,7 +1934,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>72</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1c3149e8-3e8a-11ed-a6e0-3f96235f8929/image/1457583864artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1c3149e8-3e8a-11ed-a6e0-3f96235f8929/image/1457583864artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>In the conclusion to our first sidequest, Coneman and Tupp hunt for one honest cop amidst Phindar Station's pubs and speakeasies. Will they find their being, or is all lost?</itunes:subtitle>
       <itunes:summary>In the conclusion to our first sidequest, Coneman and Tupp hunt for one honest cop amidst Phindar Station's pubs and speakeasies. Will they find their being, or is all lost?
 
@@ -1960,7 +1960,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>71</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1c882f92-3e8a-11ed-a6e0-9792c8276921/image/1457098370artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1c882f92-3e8a-11ed-a6e0-9792c8276921/image/1457098370artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>In which many voicemails are left</itunes:subtitle>
       <itunes:summary>In which many voicemails are left
 
@@ -1986,7 +1986,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>70</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1cde807c-3e8a-11ed-a6e0-035005ca1768/image/1456145146artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1cde807c-3e8a-11ed-a6e0-035005ca1768/image/1456145146artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>With dawn only a few hours away, I think we're safe to call it a night. Looking back, a whole lot happened that first day of BHIKKE. </itunes:subtitle>
       <itunes:summary>With dawn only a few hours away, I think we're safe to call it a night. Looking back, a whole lot happened that first day of BHIKKE.
 
@@ -2012,7 +2012,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>69</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1d355f46-3e8a-11ed-a6e0-af2ed8613fc4/image/1455290636artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1d355f46-3e8a-11ed-a6e0-af2ed8613fc4/image/1455290636artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Bacta boogies down at the BHIKKE Ball, Tryst and Lyn seek the aid of Coneman and Tupp, and Leenik gets some advice from an unlikely source.</itunes:subtitle>
       <itunes:summary>Bacta boogies down at the BHIKKE Ball, Tryst and Lyn seek the aid of Coneman and Tupp, and Leenik gets some advice from an unlikely source.
 
@@ -2038,7 +2038,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>68</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1d8cf0e4-3e8a-11ed-a6e0-6b1619558555/image/1454592597artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1d8cf0e4-3e8a-11ed-a6e0-6b1619558555/image/1454592597artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Everyone's favorite super sleuths square off against some grade-Aurek mooks. Tupp's opponent? An in-distress medical droid that definitely had a different name last episode. Coneman's? Three seasoned bounty hunters. Seems like a pretty fair fight for the prize-winning author. </itunes:subtitle>
       <itunes:summary>Everyone's favorite super sleuths square off against some grade-Aurek mooks. Tupp's opponent? An in-distress medical droid that definitely had a different name last episode. Coneman's? Three seasoned bounty hunters. Seems like a pretty fair fight for the prize-winning author.
 
@@ -2064,7 +2064,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>67</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1df7ff56-3e8a-11ed-a6e0-233454071752/image/1453993914artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1df7ff56-3e8a-11ed-a6e0-233454071752/image/1453993914artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The Final Installment of Bounty About Bespin: A Geelo Bros &amp; Sons Adventure (Featuring Chartruse!) How will those rascally Geelo Bros. explain the fallout of this one? </itunes:subtitle>
       <itunes:summary>The Final Installment of Bounty About Bespin: A Geelo Bros &amp; Sons Adventure (Featuring Chartruse!) How will those rascally Geelo Bros. explain the fallout of this one?
 
@@ -2090,7 +2090,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>66</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1e4f0922-3e8a-11ed-a6e0-cf86d3ee2840/image/1453558075artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1e4f0922-3e8a-11ed-a6e0-cf86d3ee2840/image/1453558075artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Having attracted Traxx's attention, it's time for Geelo Bros. and Sons (and Chartreuse!) to get find out exactly what they're getting themselves into. Hopefully, it won't be TROUBLE ON TIBANNOPOLIS! </itunes:subtitle>
       <itunes:summary>Having attracted Traxx's attention, it's time for Geelo Bros. and Sons (and Chartreuse!) to get find out exactly what they're getting themselves into. Hopefully, it won't be TROUBLE ON TIBANNOPOLIS!
 
@@ -2116,7 +2116,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>65</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1ea63882-3e8a-11ed-a6e0-637592ab8a64/image/1452839210artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1ea63882-3e8a-11ed-a6e0-637592ab8a64/image/1452839210artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>With a blue-chip prospect in their sites, can the Geelo Bros. deal with the action in Cloud City's more clandestine cloisters? Or will they fold under pressure? </itunes:subtitle>
       <itunes:summary>With a blue-chip prospect in their sites, can the Geelo Bros. deal with the action in Cloud City's more clandestine cloisters? Or will they fold under pressure?
 
@@ -2142,7 +2142,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>64</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1f0699e8-3e8a-11ed-a6e0-c39867671607/image/1452240949artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1f0699e8-3e8a-11ed-a6e0-c39867671607/image/1452240949artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>We made a hard-boiled joke in the last title card, but darn it if Coneman and Tupp don't eat some eggs this episode as a new dawn rises on Phindar Station. </itunes:subtitle>
       <itunes:summary>We made a hard-boiled joke in the last title card, but darn it if Coneman and Tupp don't eat some eggs this episode as a new dawn rises on Phindar Station.
 
@@ -2168,7 +2168,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>63</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1f5dd924-3e8a-11ed-a6e0-d344503c81f6/image/1451850495artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1f5dd924-3e8a-11ed-a6e0-d344503c81f6/image/1451850495artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The Geelo brothers are at it again! A bounty on Bespin? What malarky!
 </itunes:subtitle>
       <itunes:summary>The Geelo brothers are at it again! A bounty on Bespin? What malarky!
@@ -2195,7 +2195,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>62</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1fb50fb4-3e8a-11ed-a6e0-67881cfcd6b1/image/1451078012artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1fb50fb4-3e8a-11ed-a6e0-67881cfcd6b1/image/1451078012artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Ok, first of all, Merry Christmas. Second, hard-boil some eggs and strap yourselves in for some very serious detective work.</itunes:subtitle>
       <itunes:summary>Ok, first of all, Merry Christmas. Second, hard-boil some eggs and strap yourselves in for some very serious detective work.
 
@@ -2221,7 +2221,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>61</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/200c4c0c-3e8a-11ed-a6e0-6fe337fcac1f/image/1450921478artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/200c4c0c-3e8a-11ed-a6e0-6fe337fcac1f/image/1450921478artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>With a dangerous dianoga firmly decimated, will Leenik and Bacta be able to sneak into BHIKKE before Sneak and Tubaik bike in?
 </itunes:subtitle>
       <itunes:summary>With a dangerous dianoga firmly decimated, will Leenik and Bacta be able to sneak into BHIKKE before Sneak and Tubaik bike in?
@@ -2248,7 +2248,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>60</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/20653a4c-3e8a-11ed-a6e0-a3ad3d16f721/image/1450722101artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/20653a4c-3e8a-11ed-a6e0-a3ad3d16f721/image/1450722101artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Did you guys know that Star Wars comes out tomorrow? That's kind of insane, right? I guess the guys fight a monster.   [Noisy Person Cards](http://paracosmpress.com/npc/) [THE WIKI!](http://one-shot.wikia.com/wiki/Campaign:Campaign)</itunes:subtitle>
       <itunes:summary>Did you guys know that Star Wars comes out tomorrow? That's kind of insane, right? I guess the guys fight a monster.   Noisy Person Cards THE WIKI!
 
@@ -2274,7 +2274,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>59</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/20bc668c-3e8a-11ed-a6e0-2321b052e992/image/1450722086artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/20bc668c-3e8a-11ed-a6e0-2321b052e992/image/1450722086artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>You know what? It's been awhile since the gang planned and shopped. ¯\\_(ツ)\_/¯ I guess they also go to a dance. </itunes:subtitle>
       <itunes:summary>You know what? It's been awhile since the gang planned and shopped. ¯\_(ツ)_/¯ I guess they also go to a dance. 
 
@@ -2300,7 +2300,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>58</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2112ef5c-3e8a-11ed-a6e0-232d54505fae/image/1450722077artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2112ef5c-3e8a-11ed-a6e0-232d54505fae/image/1450722077artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Holy Smokes, Episode 50! We mark the occasion by dedicating more than 5 minutes to a conversation taking place between 3 NPCs with no PCs in sight. Also, that villain's back. Check out some OFFICIAL CHARACTER ART Done as always by  esteemed adventurer  [Marian Churchland](https://hchom.wordpress.com/)TAMLIN JORUNTONY GEELO With collar by super cool kid [Brandon Graham](https://royalboiler.wordpress.com/)AAVA AREKCC1812: SYNOX </itunes:subtitle>
       <itunes:summary>Holy Smokes, Episode 50! We mark the occasion by dedicating more than 5 minutes to a conversation taking place between 3 NPCs with no PCs in sight. Also, that villain's back. Check out some OFFICIAL CHARACTER ART Done as always by  esteemed adventurer  Marian ChurchlandTAMLIN JORUNTONY GEELO With collar by super cool kid Brandon GrahamAAVA AREKCC1812: SYNOX 
 
@@ -2326,7 +2326,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>57</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/216cf2ea-3e8a-11ed-a6e0-b3926c0be066/image/1450722065artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/216cf2ea-3e8a-11ed-a6e0-b3926c0be066/image/1450722065artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Ok. This one is Tryst on two dinner dates. They're taking place in the same restaurant. Hijinks... ensue... I want to reiterate that this is a Star Wars game.</itunes:subtitle>
       <itunes:summary>Ok. This one is Tryst on two dinner dates. They're taking place in the same restaurant. Hijinks... ensue... I want to reiterate that this is a Star Wars game.
 
@@ -2352,7 +2352,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>56</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/21c47a10-3e8a-11ed-a6e0-67f816a15fbf/image/1450722055artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/21c47a10-3e8a-11ed-a6e0-67f816a15fbf/image/1450722055artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>This one was once described to me as "definitely a shopping and smooching episode." I think that's a fair assessment.</itunes:subtitle>
       <itunes:summary>This one was once described to me as "definitely a shopping and smooching episode." I think that's a fair assessment.
 
@@ -2378,7 +2378,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>55</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/221bc180-3e8a-11ed-a6e0-9f3c089fe026/image/1450722043artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/221bc180-3e8a-11ed-a6e0-9f3c089fe026/image/1450722043artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>In which the Mynock crew sneaks in to BHIKKE This week, Kat and James are headed to [AcadeCon](https://www.kickstarter.com/projects/therpgacademy/acadecon-2015-into-the-wilds-presented-by-the-rpg)And! Johnny O'Mara is performing at the [Compass Improv Festival](http://www.compassimprov.org/) as a part of Houndstooth!! See them this Friday (the 13th! Spooky!) at the Improv Shop at 9:30 pm.</itunes:subtitle>
       <itunes:summary>In which the Mynock crew sneaks in to BHIKKE This week, Kat and James are headed to AcadeConAnd! Johnny O'Mara is performing at the Compass Improv Festival as a part of Houndstooth!! See them this Friday (the 13th! Spooky!) at the Improv Shop at 9:30 pm.
 
@@ -2404,7 +2404,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>54</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2273a2a6-3e8a-11ed-a6e0-37f8e628ad26/image/1450722029artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2273a2a6-3e8a-11ed-a6e0-37f8e628ad26/image/1450722029artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Despite a growing list of lethal enemies, the Mynock crew discovers a new passion: matchmaking. LIVE EVENTS [Metatopia](http://www.dexposure.com/m2015.html) November 5-8 [Acadecon](https://www.kickstarter.com/projects/therpgacademy/acadecon-2015-into-the-wilds-presented-by-the-rpg) November 13-15</itunes:subtitle>
       <itunes:summary>Despite a growing list of lethal enemies, the Mynock crew discovers a new passion: matchmaking. LIVE EVENTS Metatopia November 5-8 Acadecon November 13-15
 
@@ -2430,7 +2430,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>53</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/22cb9268-3e8a-11ed-a6e0-93dedc20142f/image/1450722015artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/22cb9268-3e8a-11ed-a6e0-93dedc20142f/image/1450722015artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>In which, straight-faced, the boys try to tell a veterinary physician that Tony Vornskr weighs 400lbs and possesses greater than human intelligence. LIVE EVENTS [Night of 10,000 Nights](https://www.facebook.com/events/1490340271262640/) [Metatopia](http://www.dexposure.com/m2015.html) November 5-8 [Acadecon](https://www.kickstarter.com/projects/therpgacademy/acadecon-2015-into-the-wilds-presented-by-the-rpg) November 13-15</itunes:subtitle>
       <itunes:summary>In which, straight-faced, the boys try to tell a veterinary physician that Tony Vornskr weighs 400lbs and possesses greater than human intelligence. LIVE EVENTS Night of 10,000 Nights Metatopia November 5-8 Acadecon November 13-15
 
@@ -2456,7 +2456,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>52</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2322f4fe-3e8a-11ed-a6e0-f32f7e0869f8/image/1450721999artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2322f4fe-3e8a-11ed-a6e0-f32f7e0869f8/image/1450721999artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>In which the crew of the Mynock goes through Phindian customs. Gripping, gripping stuff. [VALORCON](http://valorcon.com/)October 16-18 FRIDAY: 6PM-7PM Playing Likable Characters 8PM-10PM Campaign Vs. Improvised Star Trek SATURDAY: 11AM-12PM Gaming podcasts 101 2PM-3PM GMing Roundtable Come join this roundtable discussion between GMs – audience participation encouraged. Experienced GMs and game designers will be discussing mechanics, the state of the industry, and various topics relating to running and creating RPGs. 3PM-8PM Flight of the Robins 9PM-??? Main Stage Dread SUNDAY: 12PM-1PM Not Designing a Heartbreaker 2PM-5PM Wes Anderson Fiasco [NIGHT OF 10,000 NIGHTS](https://www.facebook.com/events/1490340271262640/)</itunes:subtitle>
       <itunes:summary>In which the crew of the Mynock goes through Phindian customs. Gripping, gripping stuff. VALORCONOctober 16-18 FRIDAY: 6PM-7PM Playing Likable Characters 8PM-10PM Campaign Vs. Improvised Star Trek SATURDAY: 11AM-12PM Gaming podcasts 101 2PM-3PM GMing Roundtable Come join this roundtable discussion between GMs – audience participation encouraged. Experienced GMs and game designers will be discussing mechanics, the state of the industry, and various topics relating to running and creating RPGs. 3PM-8PM Flight of the Robins 9PM-??? Main Stage Dread SUNDAY: 12PM-1PM Not Designing a Heartbreaker 2PM-5PM Wes Anderson Fiasco NIGHT OF 10,000 NIGHTS
 
@@ -2482,7 +2482,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>51</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/237b0cf2-3e8a-11ed-a6e0-4fedd412823b/image/1450721983artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/237b0cf2-3e8a-11ed-a6e0-4fedd412823b/image/1450721983artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The Mynock pulls out of hyperspace and into the Phindar system as we begin A! New!! Arc!! Maybe we'll be able to get through this one in less than half a year? Probably not! [Valorcon](http://valorcon.com/) October 16-18 FRIDAY: 6PM-7PM Playing Likable Characters 8PM-10PM Campaign Vs. Improvised Star Trek SATURDAY: 11AM-12PM Gaming podcasts 101 2PM-3PM GMing Roundtable Come join this roundtable discussion between GMs – audience participation encouraged. Experienced GMs and game designers will be discussing mechanics, the state of the industry, and various topics relating to running and creating RPGs. 3PM-8PM Flight of the Robins 9PM-??? Main Stage Dread SUNDAY: 12PM-1PM Not Designing a Heartbreaker 2PM-5PM Wes Anderson Fiasco New to the Mynock crew’s escapades? Their earlier adventures start the banner of the ONE SHOT podcast: [Episode 1](http://peachesandhotsauce.com/podcasts/22-star-wars-3-5-part-1) [Episode 2](http://peachesandhotsauce.com/podcasts/23-star-wars-3-5-part-2) [Episode 3](http://peachesandhotsauce.com/podcasts/24-star-wars-3-5-part-3) [Episode 4](http://peachesandhotsauce.com/podcasts/25-star-wars-edge-empire) [Episode 5](http://peachesandhotsauce.com/podcasts/27-star-ward-edge-empire-part-2) [Episode 6](http://peachesandhotsauce.com/podcasts/one-shot/28-star-wars-edge-empire-part-3)And then continue here Starting with [Episode 1](http://www.oneshotpodcast.com/campaign/episode-one/).</itunes:subtitle>
       <itunes:summary>The Mynock pulls out of hyperspace and into the Phindar system as we begin A! New!! Arc!! Maybe we'll be able to get through this one in less than half a year? Probably not! Valorcon October 16-18 FRIDAY: 6PM-7PM Playing Likable Characters 8PM-10PM Campaign Vs. Improvised Star Trek SATURDAY: 11AM-12PM Gaming podcasts 101 2PM-3PM GMing Roundtable Come join this roundtable discussion between GMs – audience participation encouraged. Experienced GMs and game designers will be discussing mechanics, the state of the industry, and various topics relating to running and creating RPGs. 3PM-8PM Flight of the Robins 9PM-??? Main Stage Dread SUNDAY: 12PM-1PM Not Designing a Heartbreaker 2PM-5PM Wes Anderson Fiasco New to the Mynock crew’s escapades? Their earlier adventures start the banner of the ONE SHOT podcast: Episode 1 Episode 2 Episode 3 Episode 4 Episode 5 Episode 6And then continue here Starting with Episode 1.
 
@@ -2508,7 +2508,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>50</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/23d2fad4-3e8a-11ed-a6e0-9fe31835ad53/image/1450721963artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/23d2fad4-3e8a-11ed-a6e0-9fe31835ad53/image/1450721963artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>On a very special, very spooky episode of CAMPAIGN, the Mynock crew plays Dread to resolve their encroaching rabbit problem. [Valorcon](http://valorcon.com/) [K.A.T. audio clip](http://campaignpodcast.tumblr.com/post/130194007822/kitchen-ai-technologies-ok-heres-the-thing#notes)Thanks for the hot theremin beats, Gary!!</itunes:subtitle>
       <itunes:summary>On a very special, very spooky episode of CAMPAIGN, the Mynock crew plays Dread to resolve their encroaching rabbit problem. Valorcon K.A.T. audio clipThanks for the hot theremin beats, Gary!!
 
@@ -2534,7 +2534,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>49</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/242aa2fc-3e8a-11ed-a6e0-4f6e911f6f38/image/1450721940artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/242aa2fc-3e8a-11ed-a6e0-4f6e911f6f38/image/1450721940artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Post-Mandalore Bottle Part 2: In which honestly very little happens.</itunes:subtitle>
       <itunes:summary>Post-Mandalore Bottle Part 2: In which honestly very little happens.
 
@@ -2560,7 +2560,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>48</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/24827c2a-3e8a-11ed-a6e0-d309b4a220d0/image/1450721920artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/24827c2a-3e8a-11ed-a6e0-d309b4a220d0/image/1450721920artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Tuckered out from an elongated arc on Mandalore, the crew of the Mynock settles in for a lengthy coversation that takes place over not one, but TWO bottle episodes.  What excitement awaits Leenik, Bacta, Tryst, Lyntel, Tamlin, Tony, and universally beloved author Nemoidian Sparks as they snuggle into the Mynock's limited kitchen booth space and dish out ice cream? What thrills can be found in the depths of a teacup?? Pick up you clipboard at home, and tune in to find out!</itunes:subtitle>
       <itunes:summary>Tuckered out from an elongated arc on Mandalore, the crew of the Mynock settles in for a lengthy coversation that takes place over not one, but TWO bottle episodes.  What excitement awaits Leenik, Bacta, Tryst, Lyntel, Tamlin, Tony, and universally beloved author Nemoidian Sparks as they snuggle into the Mynock's limited kitchen booth space and dish out ice cream? What thrills can be found in the depths of a teacup?? Pick up you clipboard at home, and tune in to find out!
 
@@ -2586,7 +2586,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>47</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/24f51244-3e8a-11ed-a6e0-179a38e61267/image/1450721903artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/24f51244-3e8a-11ed-a6e0-179a38e61267/image/1450721903artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Reunited, the Mynock crew soars through the skies of Mandalore trying their darnedest to just leave this arc behind already.</itunes:subtitle>
       <itunes:summary>Reunited, the Mynock crew soars through the skies of Mandalore trying their darnedest to just leave this arc behind already.
 
@@ -2612,7 +2612,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>46</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/254d602a-3e8a-11ed-a6e0-6b3674e03be9/image/1450721888artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/254d602a-3e8a-11ed-a6e0-6b3674e03be9/image/1450721888artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>In which the boys forget the word holocron, continue infringing on musical copyright, and reopen some old wounds.  </itunes:subtitle>
       <itunes:summary>In which the boys forget the word holocron, continue infringing on musical copyright, and reopen some old wounds.  
 
@@ -2638,7 +2638,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>45</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/25a538b8-3e8a-11ed-a6e0-7b1a46250ac4/image/1450721871artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/25a538b8-3e8a-11ed-a6e0-7b1a46250ac4/image/1450721871artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>In which the boys do more sound effects than expected, and put us in gratuitously needless risk of musical copyright infringement.</itunes:subtitle>
       <itunes:summary>In which the boys do more sound effects than expected, and put us in gratuitously needless risk of musical copyright infringement.
 
@@ -2664,7 +2664,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>44</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/25fca79c-3e8a-11ed-a6e0-aff161bcee5e/image/1450721855artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/25fca79c-3e8a-11ed-a6e0-aff161bcee5e/image/1450721855artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Five years before their infiltration of the Murder Ball, The Crew of the Mynock was not even the crew of the Mynock. On the run from the Empire, with no ship, or lives to return to, our heroes found themselves in orbit around Socorro. On this planet of smugglers and thieves, Tryst Valentine confronts one of his greatest foes: his past.     GEEK SHOW [Interview](https://www.facebook.com/events/953518344670772/) August 14 10:00 PM Stage 773 CONVENTIONS [Valorcon](http://valorcon.com/) October 16-18 [Metatopia](http://www.dexposure.com/m2015.html) November 5-8 [Acadecon](https://www.kickstarter.com/projects/therpgacademy/acadecon-2015-into-the-wilds-presented-by-the-rpg) November 13-15​</itunes:subtitle>
       <itunes:summary>Five years before their infiltration of the Murder Ball, The Crew of the Mynock was not even the crew of the Mynock. On the run from the Empire, with no ship, or lives to return to, our heroes found themselves in orbit around Socorro. On this planet of smugglers and thieves, Tryst Valentine confronts one of his greatest foes: his past.     GEEK SHOW Interview August 14 10:00 PM Stage 773 CONVENTIONS Valorcon October 16-18 Metatopia November 5-8 Acadecon November 13-15​
 
@@ -2690,7 +2690,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>43</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/265436ec-3e8a-11ed-a6e0-878a061eb6dc/image/1450721839artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/265436ec-3e8a-11ed-a6e0-878a061eb6dc/image/1450721839artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>With more than a potential new vest on the line, can the Mynock crew keep their cool as they back their enemies into a corner?  </itunes:subtitle>
       <itunes:summary>With more than a potential new vest on the line, can the Mynock crew keep their cool as they back their enemies into a corner?  
 
@@ -2716,7 +2716,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>42</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/26ab9e64-3e8a-11ed-a6e0-f716ad38e048/image/1450721823artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/26ab9e64-3e8a-11ed-a6e0-f716ad38e048/image/1450721823artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Now unarmed, Leenik shall find out how salt is the taste of another bounty hunter's breadsticks, and how hard is the way up and down another bounty hunter's stairs.</itunes:subtitle>
       <itunes:summary>Now unarmed, Leenik shall find out how salt is the taste of another bounty hunter's breadsticks, and how hard is the way up and down another bounty hunter's stairs.
 
@@ -2742,7 +2742,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>41</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2702cdec-3e8a-11ed-a6e0-17bb062dc4b1/image/1450721804artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2702cdec-3e8a-11ed-a6e0-17bb062dc4b1/image/1450721804artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>While it looks like Minister Blue, Agent Zero, and the rest of the imps have the upper hand, our heroes are armed to the teeth, and willing to pay an arm and a leg to keep the Emperor's paws off the ones they love.
 
 </itunes:subtitle>
@@ -2770,7 +2770,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>40</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/275ecba6-3e8a-11ed-a6e0-0b53a2c899ba/image/1450721789artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/275ecba6-3e8a-11ed-a6e0-0b53a2c899ba/image/1450721789artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The gang has finally reunited, and must now decide whether or not to risk the wellbeing of their small space family on an insane gambit to save Tryst's estranged sister Christmas Valentine from Imperial clutches. SPONSOR [Metahumans Rising](https://www.kickstarter.com/projects/housedok/metahumans-rising)</itunes:subtitle>
       <itunes:summary>The gang has finally reunited, and must now decide whether or not to risk the wellbeing of their small space family on an insane gambit to save Tryst's estranged sister Christmas Valentine from Imperial clutches. SPONSOR Metahumans Rising
 
@@ -2796,7 +2796,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>39</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/27b5b61e-3e8a-11ed-a6e0-5f5a0ee0f62b/image/1450721774artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/27b5b61e-3e8a-11ed-a6e0-5f5a0ee0f62b/image/1450721774artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Tryst finds the ship while Leenik and Bacta face down an Inquisitor. Tensions ramp as things start to look a little more recognizably Stars War.</itunes:subtitle>
       <itunes:summary>Tryst finds the ship while Leenik and Bacta face down an Inquisitor. Tensions ramp as things start to look a little more recognizably Stars War.
 
@@ -2822,7 +2822,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>38</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/280cde08-3e8a-11ed-a6e0-5fd475d4e93b/image/1450721758artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/280cde08-3e8a-11ed-a6e0-5fd475d4e93b/image/1450721758artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>In which Leenik and Bacta hold their noses to talk like storm troopers for most of an episode.</itunes:subtitle>
       <itunes:summary>In which Leenik and Bacta hold their noses to talk like storm troopers for most of an episode.
 
@@ -2848,7 +2848,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>37</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/28648b9e-3e8a-11ed-a6e0-fb8e9acff7eb/image/1450721731artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/28648b9e-3e8a-11ed-a6e0-fb8e9acff7eb/image/1450721731artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>With Christmas delivered to the Kybur Krystals Tryst merely has to play one more concert in order to earn their credentials and get the crew off Mandalore. It should be smooth sailing from here on.</itunes:subtitle>
       <itunes:summary>With Christmas delivered to the Kybur Krystals Tryst merely has to play one more concert in order to earn their credentials and get the crew off Mandalore. It should be smooth sailing from here on.
 
@@ -2874,7 +2874,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>36</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/28bbba0e-3e8a-11ed-a6e0-df450c2b3689/image/1450721711artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/28bbba0e-3e8a-11ed-a6e0-df450c2b3689/image/1450721711artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>After successfully "rescuing" Tryst's sister from the Cloud City Cavaliers the crew of the Mynock seeks some well earned rest. However, the Motel 66 offers them more than they bargained for.
 
 </itunes:subtitle>
@@ -2902,7 +2902,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>35</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2912b318-3e8a-11ed-a6e0-df8c779874d7/image/1450721694artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2912b318-3e8a-11ed-a6e0-df8c779874d7/image/1450721694artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>In which we pay proper homage to Scooby Doo for the f̶i̶r̶s̶t̶ second of undoubtedly many montages.</itunes:subtitle>
       <itunes:summary>In which we pay proper homage to Scooby Doo for the f̶i̶r̶s̶t̶ second of undoubtedly many montages.
 
@@ -2928,7 +2928,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>34</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/29690240-3e8a-11ed-a6e0-831309c05d5b/image/1450721675artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/29690240-3e8a-11ed-a6e0-831309c05d5b/image/1450721675artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Tryst and Bacta reconnect with long estranged family while Leenik has a crisis of faith.</itunes:subtitle>
       <itunes:summary>Tryst and Bacta reconnect with long estranged family while Leenik has a crisis of faith.
 
@@ -2954,7 +2954,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>33</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/29c0b288-3e8a-11ed-a6e0-533e3e32aa36/image/1450721658artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/29c0b288-3e8a-11ed-a6e0-533e3e32aa36/image/1450721658artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>With only one elevator ride standing before them and the Cloud City Cavaliers, just how long can the boys avoid advancing the plot??? We're kidding. They talk to the band.  </itunes:subtitle>
       <itunes:summary>With only one elevator ride standing before them and the Cloud City Cavaliers, just how long can the boys avoid advancing the plot??? We're kidding. They talk to the band.  
 
@@ -2980,7 +2980,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>32</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2a18482c-3e8a-11ed-a6e0-1f53c2b80fca/image/1450721625artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2a18482c-3e8a-11ed-a6e0-1f53c2b80fca/image/1450721625artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The boys are out of their meeting with the Kaiburr Crystals, and feeling pretty down about their options. As a commentator noted, when Obligation hits, it hits hard. If you like what we do, please consider supporting [our Patreon](https://www.patreon.com/oneshotpodcast "Our Patreon").</itunes:subtitle>
       <itunes:summary>The boys are out of their meeting with the Kaiburr Crystals, and feeling pretty down about their options. As a commentator noted, when Obligation hits, it hits hard. If you like what we do, please consider supporting our Patreon.
 
@@ -3006,7 +3006,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>31</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2a6efa6e-3e8a-11ed-a6e0-df392436726e/image/1450721601artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2a6efa6e-3e8a-11ed-a6e0-df392436726e/image/1450721601artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The Mynock crew talks to some band.   Thank you to special guest Becki Schneider!</itunes:subtitle>
       <itunes:summary>The Mynock crew talks to some band.   Thank you to special guest Becki Schneider!
 
@@ -3032,7 +3032,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>30</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2ac77b58-3e8a-11ed-a6e0-470c01741388/image/1450721584artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2ac77b58-3e8a-11ed-a6e0-470c01741388/image/1450721584artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The thrilling conclusion to the Kaiburr Crystals' show! I have to give it to the boys, even though they dragged on the prelude to this quest for almost 10 hours now, they \*did\* manage to get the full, dangerous anarcho glam-punk show experience.</itunes:subtitle>
       <itunes:summary>The thrilling conclusion to the Kaiburr Crystals' show! I have to give it to the boys, even though they dragged on the prelude to this quest for almost 10 hours now, they *did* manage to get the full, dangerous anarcho glam-punk show experience.
 
@@ -3058,7 +3058,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>29</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2b1de506-3e8a-11ed-a6e0-3b002ea5991c/image/1450721564artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2b1de506-3e8a-11ed-a6e0-3b002ea5991c/image/1450721564artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>So remember how at the end of last episode we joked about it taking 2 more episodes to actually get through the concert before finally meeting this band of truly, truly, truly outrageous space pirates? Yeah. Aheheheh... about that.</itunes:subtitle>
       <itunes:summary>So remember how at the end of last episode we joked about it taking 2 more episodes to actually get through the concert before finally meeting this band of truly, truly, truly outrageous space pirates? Yeah. Aheheheh... about that.
 
@@ -3084,7 +3084,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>28</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2b75418e-3e8a-11ed-a6e0-c75dab44fc9f/image/1450721551artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2b75418e-3e8a-11ed-a6e0-c75dab44fc9f/image/1450721551artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The boys are \*at\* the Kaiburr Crystals show! Now all they need to do is get backstage, speak to Thumper, and arrange a post-concert meeting with the band. That sounds simple enough. Oh? That doesn't sound simple? That's the entire episode? Great. [Indie+](http://www.indieplus.org/ "Indie+")</itunes:subtitle>
       <itunes:summary>The boys are *at* the Kaiburr Crystals show! Now all they need to do is get backstage, speak to Thumper, and arrange a post-concert meeting with the band. That sounds simple enough. Oh? That doesn't sound simple? That's the entire episode? Great. Indie+
 
@@ -3110,7 +3110,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>27</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2bcc735a-3e8a-11ed-a6e0-53715cf6e800/image/1450721534artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2bcc735a-3e8a-11ed-a6e0-53715cf6e800/image/1450721534artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Officially done with every possible shopping trip, the crew of the Mynock make their way to Shelova Week.</itunes:subtitle>
       <itunes:summary>Officially done with every possible shopping trip, the crew of the Mynock make their way to Shelova Week.
 
@@ -3136,7 +3136,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>26</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2c233802-3e8a-11ed-a6e0-7fd8be7af39c/image/1450721514artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2c233802-3e8a-11ed-a6e0-7fd8be7af39c/image/1450721514artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>In the wake of Leenik's surprisingly grim stint at leadership, the crew of the Mynock must now escape from the local imperial forces patrolling the port city Bralteer. But with two crew members out of commission, and two others definitely controlled by the GM, who's capable of making the necessary piloting rolls to get out of this one?</itunes:subtitle>
       <itunes:summary>In the wake of Leenik's surprisingly grim stint at leadership, the crew of the Mynock must now escape from the local imperial forces patrolling the port city Bralteer. But with two crew members out of commission, and two others definitely controlled by the GM, who's capable of making the necessary piloting rolls to get out of this one?
 
@@ -3162,7 +3162,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>25</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2c7bdd22-3e8a-11ed-a6e0-970e8323b2bd/image/1450721494artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2c7bdd22-3e8a-11ed-a6e0-970e8323b2bd/image/1450721494artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Episode 21. What are the words I can say? Likely the best episode we've recorded yet. Likely the best we'll ever record. Say what you want about Episode 21, but we were on task the whole time.</itunes:subtitle>
       <itunes:summary>Episode 21. What are the words I can say? Likely the best episode we've recorded yet. Likely the best we'll ever record. Say what you want about Episode 21, but we were on task the whole time.
 
@@ -3188,7 +3188,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>24</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2cd748e2-3e8a-11ed-a6e0-0b13da5958a9/image/1450721473artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2cd748e2-3e8a-11ed-a6e0-0b13da5958a9/image/1450721473artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Leenik spends an entire combat sitting on the floor of a warehouse.    </itunes:subtitle>
       <itunes:summary>Leenik spends an entire combat sitting on the floor of a warehouse.    
 
@@ -3214,7 +3214,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>23</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2d32c370-3e8a-11ed-a6e0-dbfdaa450724/image/1450721457artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2d32c370-3e8a-11ed-a6e0-dbfdaa450724/image/1450721457artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>  The crew has a few hours to kill before they're supposed to hit their second drop of the night, so they fill the time as only tourists can. Two words: Ghost. Tour.</itunes:subtitle>
       <itunes:summary>  The crew has a few hours to kill before they're supposed to hit their second drop of the night, so they fill the time as only tourists can. Two words: Ghost. Tour.
 
@@ -3240,7 +3240,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>22</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2d8f415e-3e8a-11ed-a6e0-a7beba05f52e/image/1450721436artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2d8f415e-3e8a-11ed-a6e0-a7beba05f52e/image/1450721436artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>  Ah, that classic RPG moment when the GM talks to herself in character for far too long. We're playing for realsies now! It's also time to make the trek back to Guns Guns Gun 2 (even more guns). Star Was Lingo Notes: Glee Anselm: A water planet. Best known as the Nautolan home planet. Ducky: Good Aurek: Roughly the letter "A" Aurek is the first letter of the Aurebesh (basic) alphabet. Lambs: Folks on the lamb - fugitives Frink: A Corellian expletive Frang: A Twi'lek expletive  </itunes:subtitle>
       <itunes:summary>  Ah, that classic RPG moment when the GM talks to herself in character for far too long. We're playing for realsies now! It's also time to make the trek back to Guns Guns Gun 2 (even more guns). Star Was Lingo Notes: Glee Anselm: A water planet. Best known as the Nautolan home planet. Ducky: Good Aurek: Roughly the letter "A" Aurek is the first letter of the Aurebesh (basic) alphabet. Lambs: Folks on the lamb - fugitives Frink: A Corellian expletive Frang: A Twi'lek expletive  
 
@@ -3266,7 +3266,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>21</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2deb9be8-3e8a-11ed-a6e0-1f58215181d1/image/1450721399artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2deb9be8-3e8a-11ed-a6e0-1f58215181d1/image/1450721399artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>We're at the end of our first flashback, and Trystan Valentine, Binbon, and Jubna are about to get up to risky business. They've unanimously decided it's time to backstab jerkwad smuggler Jacinto Reth. But, in order to do so, they're going to need to call upon Teemo the Hutt.Special thanks to our guest players Stephen Kroppa and Mike Migdall! You two are the gundark's pajamas. </itunes:subtitle>
       <itunes:summary>We're at the end of our first flashback, and Trystan Valentine, Binbon, and Jubna are about to get up to risky business. They've unanimously decided it's time to backstab jerkwad smuggler Jacinto Reth. But, in order to do so, they're going to need to call upon Teemo the Hutt.Special thanks to our guest players Stephen Kroppa and Mike Migdall! You two are the gundark's pajamas. 
 
@@ -3292,7 +3292,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>20</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2e47d642-3e8a-11ed-a6e0-bb37da09d1f4/image/1450721382artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2e47d642-3e8a-11ed-a6e0-bb37da09d1f4/image/1450721382artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Looking to make a quick butt full of credits Trystan Valentine and his friends Binbon and Jubna have agreed to sneak into a Hutt controlled spaceport and steal commandeered cargo from Teemo the Hutt. Naturally this lead to a singing competition.
 
 </itunes:subtitle>
@@ -3320,7 +3320,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>19</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2e9faff2-3e8a-11ed-a6e0-e39b0d9c8101/image/1450721358artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2e9faff2-3e8a-11ed-a6e0-e39b0d9c8101/image/1450721358artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>When a mysterious smuggler breaks into the home of a young Trystan Valentine, he offers Tryst and his friends what could be the deal of a lifetime.
 
 </itunes:subtitle>
@@ -3348,7 +3348,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>18</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2efb02a8-3e8a-11ed-a6e0-7f4dc997da7f/image/1450721342artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2efb02a8-3e8a-11ed-a6e0-7f4dc997da7f/image/1450721342artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The Mynock crew sets down on Mandalore, and pretty much just shops. That's practically the entire episode.  </itunes:subtitle>
       <itunes:summary>The Mynock crew sets down on Mandalore, and pretty much just shops. That's practically the entire episode.  
 
@@ -3374,7 +3374,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>17</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2f56a310-3e8a-11ed-a6e0-039afc3c5fd5/image/1450721327artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2f56a310-3e8a-11ed-a6e0-039afc3c5fd5/image/1450721327artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>  The Mynock arrives at Vanquo, ready to set down, steal some ID tags, and research the kark out of some soil. But first, clipboard in hand, Bacta has some things that need addressing.</itunes:subtitle>
       <itunes:summary>  The Mynock arrives at Vanquo, ready to set down, steal some ID tags, and research the kark out of some soil. But first, clipboard in hand, Bacta has some things that need addressing.
 
@@ -3400,7 +3400,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>16</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2fb2a2f0-3e8a-11ed-a6e0-d7a6e83c18b4/image/1450721313artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2fb2a2f0-3e8a-11ed-a6e0-d7a6e83c18b4/image/1450721313artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Stuck in hyperspace for a few days, the crew of the Mynock returns to their roots: talking to each other for way too long for this to really be considered an actual play. Settle in for our first ever Bottle Episode.  </itunes:subtitle>
       <itunes:summary>Stuck in hyperspace for a few days, the crew of the Mynock returns to their roots: talking to each other for way too long for this to really be considered an actual play. Settle in for our first ever Bottle Episode.  
 
@@ -3426,7 +3426,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>15</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/300e514a-3e8a-11ed-a6e0-6f2083e1c898/image/1450721297artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/300e514a-3e8a-11ed-a6e0-6f2083e1c898/image/1450721297artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>They’re out of combat, and out of time. How will the guys get off the Bargain Hunter as the smuggler band shrugs off their nausea? Also, we’re coming up on the end of our first arc. They boys are going to have to dogfight their way to freedom. How does ship-to-ship combat even work?</itunes:subtitle>
       <itunes:summary>They’re out of combat, and out of time. How will the guys get off the Bargain Hunter as the smuggler band shrugs off their nausea? Also, we’re coming up on the end of our first arc. They boys are going to have to dogfight their way to freedom. How does ship-to-ship combat even work?
 
@@ -3452,7 +3452,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>14</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/306a3f5a-3e8a-11ed-a6e0-d3575dc14175/image/1450721279artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/306a3f5a-3e8a-11ed-a6e0-d3575dc14175/image/1450721279artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Roll for initiative! With the hull of the Bargain Hunter busted open and the vacuum of space exposed, the Mynock crew’s going to have to cling tight as they try to escape the dread smuggle Jorj Car’das.</itunes:subtitle>
       <itunes:summary>Roll for initiative! With the hull of the Bargain Hunter busted open and the vacuum of space exposed, the Mynock crew’s going to have to cling tight as they try to escape the dread smuggle Jorj Car’das.
 
@@ -3478,7 +3478,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>13</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/30c5ab88-3e8a-11ed-a6e0-a3de85b7e02b/image/1450721260artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/30c5ab88-3e8a-11ed-a6e0-a3de85b7e02b/image/1450721260artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>It’s time for Tryst to finally test his hand at piloting. I’m sure nothing unexpected will crop up on that front. Meanwhile, Bacta attempts to put the jump on Jorj Car’das while Leenik helps himself to a second serving of meatloaf.</itunes:subtitle>
       <itunes:summary>It’s time for Tryst to finally test his hand at piloting. I’m sure nothing unexpected will crop up on that front. Meanwhile, Bacta attempts to put the jump on Jorj Car’das while Leenik helps himself to a second serving of meatloaf.
 
@@ -3504,7 +3504,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>12</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/31215b40-3e8a-11ed-a6e0-df21de14b7f3/image/1450721240artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/31215b40-3e8a-11ed-a6e0-df21de14b7f3/image/1450721240artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The Crew gets up to some some capital N Nonsense in this year's Life Day Holiday Special.    </itunes:subtitle>
       <itunes:summary>The Crew gets up to some some capital N Nonsense in this year's Life Day Holiday Special.    
 
@@ -3530,7 +3530,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>11</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/317af664-3e8a-11ed-a6e0-c3665be1b41c/image/1450721223artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/317af664-3e8a-11ed-a6e0-c3665be1b41c/image/1450721223artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Tryst and Lyn get to the heart of the story arc while Leenik and Bacta come face to face with Jorj Car'das!
 
 </itunes:subtitle>
@@ -3558,7 +3558,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>10</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/31d62214-3e8a-11ed-a6e0-0f56211c3b16/image/1450721204artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/31d62214-3e8a-11ed-a6e0-0f56211c3b16/image/1450721204artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Enter Lyntel! As Tryst gets familiar with the Explore Corps newcomer, Bacta and Leenik get themselves Leeniked even further. Hopefully they thought this one through.  </itunes:subtitle>
       <itunes:summary>Enter Lyntel! As Tryst gets familiar with the Explore Corps newcomer, Bacta and Leenik get themselves Leeniked even further. Hopefully they thought this one through.  
 
@@ -3584,7 +3584,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>9</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/323185be-3e8a-11ed-a6e0-ef9012ef7910/image/1450721183artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/323185be-3e8a-11ed-a6e0-ef9012ef7910/image/1450721183artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>A new challenger approaches! Or, more accurately, each leg of the split part approaches as yet unseen challengers. As Bacta and Leenik bond with a kindred spirit, the unlikely trio of Tryst, Tamlin, and Tony skulk through Myrkr's dense forests in search of an elusive Exploration Corps thief.
 
 </itunes:subtitle>
@@ -3612,7 +3612,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>8</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/328c7302-3e8a-11ed-a6e0-6799950d630b/image/1450721166artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/328c7302-3e8a-11ed-a6e0-6799950d630b/image/1450721166artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>With the party split, the ship missing, and Jorj Car'das hot on thair tails the crew of the Mynok mus get captured twice as hard if they want to survive this episode!
 
 </itunes:subtitle>
@@ -3640,7 +3640,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>7</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/32e84c90-3e8a-11ed-a6e0-a7b9dab34d5b/image/1450721151artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/32e84c90-3e8a-11ed-a6e0-a7b9dab34d5b/image/1450721151artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>With little Tamlin watching nervously from the dense underbrush of Myrkyr’s Great Forest, the crew of the Mynock springs into battle against an unseen and deadly foe. Will the boys hold Cardas’ crew at bay, or will the unseen assailant send off a message to her employer, alerting him to they boy’s position?
 
 </itunes:subtitle>
@@ -3668,7 +3668,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>6</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/33434cc6-3e8a-11ed-a6e0-0b95dc200928/image/1450721131artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/33434cc6-3e8a-11ed-a6e0-0b95dc200928/image/1450721131artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The crew of the Mynok flees the scene of Cardas' forest research camp just as the notorious smuggler's men kill the Imperial research tame the were supposedly protecting. Left with nothing but questions they return to the Mynok to discover a chilling surprise...
 
 </itunes:subtitle>
@@ -3696,7 +3696,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>5</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/33b09236-3e8a-11ed-a6e0-4beb5dce6939/image/1450721112artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/33b09236-3e8a-11ed-a6e0-4beb5dce6939/image/1450721112artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>A poorly conceived plan becomes a poorly implemented plan as the boys investigate an Imperial research camp on Myrkr.
 
 </itunes:subtitle>
@@ -3724,7 +3724,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>4</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/340beb54-3e8a-11ed-a6e0-2bc74c8eaf3a/image/1450721093artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/340beb54-3e8a-11ed-a6e0-2bc74c8eaf3a/image/1450721093artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>After happening upon a mysterious ship hidden in the forests of Myrkr the crew of the Mynok decides the planet hold too many mysteries to leave unexplored. After some debate they decide to head into the forest and discover the disturbance in the force luring at the hear of this alien wood.
 
 </itunes:subtitle>
@@ -3752,7 +3752,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>3</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/3467dcf2-3e8a-11ed-a6e0-971966f30f0b/image/1450721076artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/3467dcf2-3e8a-11ed-a6e0-971966f30f0b/image/1450721076artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>With Bacta an Tamlin suffering from the effects of vornskr poison, Leenik and Tryst must find an antidote on their own. Meanwhile, the scouting droid has returned with information about a mysterious signal on Myrkr.
 
 </itunes:subtitle>
@@ -3780,7 +3780,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>2</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/34c34aec-3e8a-11ed-a6e0-3717c7e1fedb/image/1450721062artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/34c34aec-3e8a-11ed-a6e0-3717c7e1fedb/image/1450721062artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Last episode painted Myrkr as a sylvan bastion of relaxation and profusely poured potables. This week, the claws come out as local wildlife closes in around the crew of the Mynock. Will the boys be able to resist the Vornskr's venom? Will force-sensitive monsters make off with little Tamlin? Roll for initiative!</itunes:subtitle>
       <itunes:summary>Last episode painted Myrkr as a sylvan bastion of relaxation and profusely poured potables. This week, the claws come out as local wildlife closes in around the crew of the Mynock. Will the boys be able to resist the Vornskr's venom? Will force-sensitive monsters make off with little Tamlin? Roll for initiative!
 
@@ -3806,7 +3806,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>1</itunes:episode>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/351ed77c-3e8a-11ed-a6e0-dbbdcceb9eb0/image/1450721046artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/351ed77c-3e8a-11ed-a6e0-dbbdcceb9eb0/image/1450721046artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Fleeing their misadventure aboard the unfinished Death Star, the crew of the Mynock find themselves low on fuel in an unfamiliar system. Worse yet, this strange world may be a hideout for smugglers and bounty hunters who have ties to the Empire. New to the Trsy, Leenik, and Bacta's escapades? Check out their earlier adventures under the banner of the ONE SHOT podcast: [Episode 1](http://peachesandhotsauce.com/podcasts/22-star-wars-3-5-part-1) [Episode 2](http://peachesandhotsauce.com/podcasts/23-star-wars-3-5-part-2) [Episode 3](http://peachesandhotsauce.com/podcasts/24-star-wars-3-5-part-3) [Episode 4](http://peachesandhotsauce.com/podcasts/25-star-wars-edge-empire) [Episode 5](http://peachesandhotsauce.com/podcasts/27-star-ward-edge-empire-part-2) [Episode 6](http://peachesandhotsauce.com/podcasts/one-shot/28-star-wars-edge-empire-part-3)</itunes:subtitle>
       <itunes:summary>Fleeing their misadventure aboard the unfinished Death Star, the crew of the Mynock find themselves low on fuel in an unfamiliar system. Worse yet, this strange world may be a hideout for smugglers and bounty hunters who have ties to the Empire. New to the Trsy, Leenik, and Bacta's escapades? Check out their earlier adventures under the banner of the ONE SHOT podcast: Episode 1 Episode 2 Episode 3 Episode 4 Episode 5 Episode 6
 
