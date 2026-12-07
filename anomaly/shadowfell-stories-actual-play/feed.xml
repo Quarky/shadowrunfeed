@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Anomaly — Shadowfell: Stories &amp; Actual Play (Curated)</title>
+<link>https://github.com/Quarky/shadowrunfeed/tree/main/anomaly/shadowfell-stories-actual-play</link>
+<description>Human-produced published fiction and actual-play audio interleaved in listening order. Stories are outside-fiction inspirations, tabletop sessions belong to their creators, neither records Reality Shards canon.</description>
+<language>en</language>
+<itunes:author>Anomaly curated listening index — original publishers retain audio</itunes:author>
+<itunes:explicit>true</itunes:explicit>
+<itunes:summary>Human-produced published fiction and actual-play audio interleaved in listening order. Stories are outside-fiction inspirations, tabletop sessions belong to their creators, neither records Reality Shards canon.</itunes:summary>
+<itunes:type>episodic</itunes:type>
+<atom:link href="https://raw.githubusercontent.com/Quarky/shadowrunfeed/main/anomaly/shadowfell-stories-actual-play/feed.xml" rel="self" type="application/rss+xml" />
+<image><url>https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@main/anomaly/cover.png</url><title>Anomaly — Shadowfell: Stories &amp; Actual Play (Curated)</title><link>https://github.com/Quarky/shadowrunfeed</link></image>
+<itunes:image href="https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@main/anomaly/cover.png" />
+<item>
+<title>001 • STORY • The White Vault - Season 1 | Ep. 1 | Fristed</title>
+<link>https://thewhitevault.com/</link>
+<description>Original publisher recording. Theme: STORY. Listening focus: Claustrophobic exploration; a fictional audio drama, not a D&amp;D account. Source: 132 - STORY - The White Vault - Season 1 | Ep. 1 | Fristed. Source link: https://thewhitevault.com/. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">26bddbd4-d94f-587c-9666-544d81fdd25c</guid>
+<pubDate>Mon, 07 Dec 2026 21:00:00 GMT</pubDate>
+<enclosure url="https://www.podtrac.com/pts/redirect.mp3/mgln.ai/e/495/pscrb.fm/rss/p/traffic.megaphone.fm/SBP4699056280.mp3?updated=1756892862" length="31112802" type="audio/mpeg" />
+<itunes:episode>1</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: STORY. Listening focus: Claustrophobic exploration; a fictional audio drama, not a D&amp;D account. Source: 132 - STORY - The White Vault - Season 1 | Ep. 1 | Fristed. Source link: https://thewhitevault.com/. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>002 • ACTUAL PLAY • D&amp;D 5e - Library of Sorrows - TTRPG One Shot</title>
+<link>https://beholdertonoone.podbean.com/e/dd-5e-library-of-sorrows-ttrpg-one-shot/</link>
+<description>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: Horror one-shot centered on a library of sorrows. Source: D&amp;D 5e - Library of Sorrows - TTRPG One Shot. Source link: https://beholdertonoone.podbean.com/e/dd-5e-library-of-sorrows-ttrpg-one-shot/. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">8652a571-f4db-5363-970c-af2ac8bdc491</guid>
+<pubDate>Mon, 07 Dec 2026 20:59:00 GMT</pubDate>
+<enclosure url="https://dts.podtrac.com/redirect.mp3/pdcn.co/e/mcdn.podbean.com/mf/web/48qhgm/Library_of_Sorrows_mixdown9aeh0.mp3" length="117094362" type="audio/mpeg" />
+<itunes:episode>2</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: Horror one-shot centered on a library of sorrows. Source: D&amp;D 5e - Library of Sorrows - TTRPG One Shot. Source link: https://beholdertonoone.podbean.com/e/dd-5e-library-of-sorrows-ttrpg-one-shot/. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>003 • STORY • The Silt Verses - Chapter 1: Let Me Speak First Of Revelations</title>
+<link>https://www.thesiltverses.com/</link>
+<description>Original publisher recording. Theme: STORY. Listening focus: Religious dread and uncanny landscapes; begin the narrative at chapter one. Source: 011 - STORY - The Silt Verses - Chapter 1: Let Me Speak First Of Revelations. Source link: https://www.thesiltverses.com/. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">22cc8270-b486-5be7-8c7b-04ead7c06e70</guid>
+<pubDate>Mon, 07 Dec 2026 20:58:00 GMT</pubDate>
+<enclosure url="https://sphinx.acast.com/p/open/s/5fec690f8211cf453a1b89e2/e/5fec6de02c11c711a01d7562/media.mp3" length="132511006" type="audio/mpeg" />
+<itunes:episode>3</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: STORY. Listening focus: Religious dread and uncanny landscapes; begin the narrative at chapter one. Source: 011 - STORY - The Silt Verses - Chapter 1: Let Me Speak First Of Revelations. Source link: https://www.thesiltverses.com/. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>004 • ACTUAL PLAY • Break On Through to the Other Side</title>
+<link>https://featsandfables.podbean.com/e/break-on-through-to-the-other-side/</link>
+<description>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: Actual-play planar transition; some arc context is useful. Source: Break On Through to the Other Side. Source link: https://featsandfables.podbean.com/e/break-on-through-to-the-other-side/. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">d55a71bf-b11e-58c2-82e8-2f66434d2507</guid>
+<pubDate>Mon, 07 Dec 2026 20:57:00 GMT</pubDate>
+<enclosure url="https://mcdn.podbean.com/mf/web/fjmngq/Ep_45_Break_On_Through_to_the_Other_Sideaipsi.mp3" length="114999856" type="audio/mpeg" />
+<itunes:episode>4</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: Actual-play planar transition; some arc context is useful. Source: Break On Through to the Other Side. Source link: https://featsandfables.podbean.com/e/break-on-through-to-the-other-side/. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>005 • STORY • The Silt Verses - Chapter 2: And Next Of Dark Deceit</title>
+<link>https://www.thesiltverses.com/</link>
+<description>Original publisher recording. Theme: STORY. Listening focus: Continue the performed fiction in original chapter order. Source: 013 - STORY - The Silt Verses - Chapter 2: And Next Of Dark Deceit. Source link: https://www.thesiltverses.com/. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">a12ed256-3d25-5245-9f49-514d731b1c4f</guid>
+<pubDate>Mon, 07 Dec 2026 20:56:00 GMT</pubDate>
+<enclosure url="https://sphinx.acast.com/p/open/s/5fec690f8211cf453a1b89e2/e/600429e77be22d077a2f40d0/media.mp3" length="115476480" type="audio/mpeg" />
+<itunes:episode>5</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: STORY. Listening focus: Continue the performed fiction in original chapter order. Source: 013 - STORY - The Silt Verses - Chapter 2: And Next Of Dark Deceit. Source link: https://www.thesiltverses.com/. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>006 • ACTUAL PLAY • When an Angel Tells You to Do Something</title>
+<link>https://featsandfables.podbean.com/e/when-an-angel-tells-you-to-do-something/</link>
+<description>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: Continue the same tabletop arc. Source: When an Angel Tells You to Do Something. Source link: https://featsandfables.podbean.com/e/when-an-angel-tells-you-to-do-something/. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">c4ce7a80-7dc3-52b4-ac72-d477898cd37b</guid>
+<pubDate>Mon, 07 Dec 2026 20:55:00 GMT</pubDate>
+<enclosure url="https://mcdn.podbean.com/mf/web/ade8wa/Ep_46_When_an_Angel_Tells_You_to_Do_Something_Audio9zkgi.mp3" length="92656005" type="audio/mpeg" />
+<itunes:episode>6</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: Continue the same tabletop arc. Source: When an Angel Tells You to Do Something. Source link: https://featsandfables.podbean.com/e/when-an-angel-tells-you-to-do-something/. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>007 • STORY • The Silt Verses - Chapter 3: Then I'll Speak Of Champions</title>
+<link>https://shows.acast.com/the-silt-verses/episodes/then-ill-speak-of-champions</link>
+<description>Original publisher recording. Theme: STORY. Listening focus: Fictional consequences of belief and monstrous forces. Source: 074 - STORY - The Silt Verses - Chapter 3: Then I'll Speak Of Champions. Source link: https://shows.acast.com/the-silt-verses/episodes/then-ill-speak-of-champions. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">1e242b53-172a-5d1f-8ef7-3618e6d4815b</guid>
+<pubDate>Mon, 07 Dec 2026 20:54:00 GMT</pubDate>
+<enclosure url="https://sphinx.acast.com/p/open/s/5fec690f8211cf453a1b89e2/e/60169f164c199305cbeab89b/media.mp3" length="101224488" type="audio/mpeg" />
+<itunes:episode>7</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: STORY. Listening focus: Fictional consequences of belief and monstrous forces. Source: 074 - STORY - The Silt Verses - Chapter 3: Then I'll Speak Of Champions. Source link: https://shows.acast.com/the-silt-verses/episodes/then-ill-speak-of-champions. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>008 • ACTUAL PLAY • Finishing the Fallen</title>
+<link>https://featsandfables.podbean.com/e/finishing-the-fallen/</link>
+<description>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: Documented Shadowfell battle with fallen worshippers. Source: Finishing the Fallen. Source link: https://featsandfables.podbean.com/e/finishing-the-fallen/. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">6914757a-8cae-590c-87d0-eaf86be695a6</guid>
+<pubDate>Mon, 07 Dec 2026 20:53:00 GMT</pubDate>
+<enclosure url="https://mcdn.podbean.com/mf/web/xhve6c/Ep_47_Finishing_the_Fallen_Audio8hvo2.mp3" length="108344517" type="audio/mpeg" />
+<itunes:episode>8</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: Documented Shadowfell battle with fallen worshippers. Source: Finishing the Fallen. Source link: https://featsandfables.podbean.com/e/finishing-the-fallen/. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>009 • STORY • Old Gods of Appalachia - Episode 0.5: The Witch Queen</title>
+<link>https://www.oldgodsofappalachia.com/episodes/2019-11-06/episode-0-point-5_the-witch-queen/201910291403467287</link>
+<description>Original publisher recording. Theme: STORY. Listening focus: Rural supernatural dread and the cost of bargains. Source: 070 - STORY - Old Gods of Appalachia - Episode 0.5: The Witch Queen. Source link: https://www.oldgodsofappalachia.com/episodes/2019-11-06/episode-0-point-5_the-witch-queen/201910291403467287. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">8d664e59-6d6b-562b-92d7-fb3b8f97d9d1</guid>
+<pubDate>Mon, 07 Dec 2026 20:52:00 GMT</pubDate>
+<enclosure url="https://sphinx.acast.com/old-gods-of-appalachia/episode0.5-thewitchqueen/media.mp3" length="46862840" type="audio/mpeg" />
+<itunes:episode>9</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: STORY. Listening focus: Rural supernatural dread and the cost of bargains. Source: 070 - STORY - Old Gods of Appalachia - Episode 0.5: The Witch Queen. Source link: https://www.oldgodsofappalachia.com/episodes/2019-11-06/episode-0-point-5_the-witch-queen/201910291403467287. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>010 • ACTUAL PLAY • Arc1: The Frost Curse (Episode 3): Horde of the Meenlock | The Frost Walkers</title>
+<link>https://frostwalkerspodcast.podbean.com/e/frost-walkers-episode-3-horde-of-the-meenlock/</link>
+<description>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: An actual-play episode naming meenlocks; episode 3 of a continuing story. Source: Arc1: The Frost Curse (Episode 3): Horde of the Meenlock | The Frost Walkers . Source link: https://frostwalkerspodcast.podbean.com/e/frost-walkers-episode-3-horde-of-the-meenlock/. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">b3324b02-6da8-5ff9-b7d5-b5acdd77473d</guid>
+<pubDate>Mon, 07 Dec 2026 20:51:00 GMT</pubDate>
+<enclosure url="https://mcdn.podbean.com/mf/web/itqw2s/Episode_3_Conjoined_complete_.mp3" length="126017158" type="audio/mpeg" />
+<itunes:episode>10</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: An actual-play episode naming meenlocks; episode 3 of a continuing story. Source: Arc1: The Frost Curse (Episode 3): Horde of the Meenlock | The Frost Walkers . Source link: https://frostwalkerspodcast.podbean.com/e/frost-walkers-episode-3-horde-of-the-meenlock/. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>011 • STORY • Old Gods of Appalachia - Episode 1: Old Number Seven: Barlo, Kentucky 1917: Part One</title>
+<link>https://www.oldgodsofappalachia.com/episodes/2019-11-07/episode-1_old-number-seven-barlo-kentucky-1917-part-one/201910291438513698</link>
+<description>Original publisher recording. Theme: STORY. Listening focus: Start the Barlo tale in published order. Source: 072 - STORY - Old Gods of Appalachia - Episode 1: Old Number Seven: Barlo, Kentucky 1917: Part One. Source link: https://www.oldgodsofappalachia.com/episodes/2019-11-07/episode-1_old-number-seven-barlo-kentucky-1917-part-one/201910291438513698. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">927bdf70-3df7-59e6-b7e2-fa4a3f506a38</guid>
+<pubDate>Mon, 07 Dec 2026 20:50:00 GMT</pubDate>
+<enclosure url="https://sphinx.acast.com/old-gods-of-appalachia/episode1-oldnumberseven-barlo-kentucky1917-partone/media.mp3" length="33477939" type="audio/mpeg" />
+<itunes:episode>11</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: STORY. Listening focus: Start the Barlo tale in published order. Source: 072 - STORY - Old Gods of Appalachia - Episode 1: Old Number Seven: Barlo, Kentucky 1917: Part One. Source link: https://www.oldgodsofappalachia.com/episodes/2019-11-07/episode-1_old-number-seven-barlo-kentucky-1917-part-one/201910291438513698. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>012 • ACTUAL PLAY • Dark Dice - Season 1 | Ep. 1 | The Silent One</title>
+<link>https://darkdice.com/</link>
+<description>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: Horror-focused roleplaying and sound design. Source: 085 - ACTUAL PLAY - Dark Dice - Season 1 | Ep. 1 | The Silent One. Source link: https://darkdice.com/. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">f09a1a53-538e-52e0-b80f-2ad23a9a644b</guid>
+<pubDate>Mon, 07 Dec 2026 20:49:00 GMT</pubDate>
+<enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/495/traffic.megaphone.fm/SBP7121054325.mp3?updated=1749765771" length="45967999" type="audio/mpeg" />
+<itunes:episode>12</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: Horror-focused roleplaying and sound design. Source: 085 - ACTUAL PLAY - Dark Dice - Season 1 | Ep. 1 | The Silent One. Source link: https://darkdice.com/. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>013 • STORY • Old Gods of Appalachia - Episode 2: The Schoolhouse: Barlo Kentucky 1917: Part Two</title>
+<link>https://www.oldgodsofappalachia.com/episodes/2019-11-14/episode-2_the-schoolhouse-barlo-kentucky-1917-part-two/201911140515406838</link>
+<description>Original publisher recording. Theme: STORY. Listening focus: Continue the Barlo story. Source: 080 - STORY - Old Gods of Appalachia - Episode 2: The Schoolhouse: Barlo Kentucky 1917: Part Two. Source link: https://www.oldgodsofappalachia.com/episodes/2019-11-14/episode-2_the-schoolhouse-barlo-kentucky-1917-part-two/201911140515406838. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">ac97df20-b95a-5350-952e-c6a556b4830b</guid>
+<pubDate>Mon, 07 Dec 2026 20:48:00 GMT</pubDate>
+<enclosure url="https://sphinx.acast.com/old-gods-of-appalachia/episode2-theschoolhouse-barlokentucky1917-parttwo/media.mp3" length="36302836" type="audio/mpeg" />
+<itunes:episode>13</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: STORY. Listening focus: Continue the Barlo story. Source: 080 - STORY - Old Gods of Appalachia - Episode 2: The Schoolhouse: Barlo Kentucky 1917: Part Two. Source link: https://www.oldgodsofappalachia.com/episodes/2019-11-14/episode-2_the-schoolhouse-barlo-kentucky-1917-part-two/201911140515406838. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>014 • ACTUAL PLAY • RPPR — Drow and Dracoliches - Fate Accelerated: Drow and Dracoliches – Episode 1</title>
+<link>https://actualplay.roleplayingpublicradio.com/2025/01/systems/dungeons-and-dragons/fate-accelerated-drow-and-dracoliches-episode-1/</link>
+<description>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: Drow conflict and character decision-making; different RPG ruleset. Source: 022 - ACTUAL PLAY - RPPR — Drow and Dracoliches - Fate Accelerated: Drow and Dracoliches – Episode 1. Source link: https://actualplay.roleplayingpublicradio.com/2025/01/systems/dungeons-and-dragons/fate-accelerated-drow-and-dracoliches-episode-1/. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">dc6cad62-aa2c-57aa-b2ef-5d94b2ee07a6</guid>
+<pubDate>Mon, 07 Dec 2026 20:47:00 GMT</pubDate>
+<enclosure url="https://media.blubrry.com/rpg_actual_play/actualplay.roleplayingpublicradio.com/podcasts/RPPR-Fate-Drow-Dracoliches-ep01.mp3" length="52806249" type="audio/mpeg" />
+<itunes:episode>14</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: Drow conflict and character decision-making; different RPG ruleset. Source: 022 - ACTUAL PLAY - RPPR — Drow and Dracoliches - Fate Accelerated: Drow and Dracoliches – Episode 1. Source link: https://actualplay.roleplayingpublicradio.com/2025/01/systems/dungeons-and-dragons/fate-accelerated-drow-and-dracoliches-episode-1/. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>015 • STORY • The Magnus Archives - MAG 32 Hive</title>
+<link>https://play.acast.com/s/themagnusarchives/mag-32-hive</link>
+<description>Original publisher recording. Theme: STORY. Listening focus: Standalone uncanny infestation horror. Source: 108 - STORY - The Magnus Archives - MAG 32 Hive. Source link: https://play.acast.com/s/themagnusarchives/mag-32-hive. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">d7096ce0-2d95-52aa-af86-b50abb094505</guid>
+<pubDate>Mon, 07 Dec 2026 20:46:00 GMT</pubDate>
+<enclosure url="https://sphinx.acast.com/themagnusarchives/mag-32-hive/media.mp3" length="19068695" type="audio/mpeg" />
+<itunes:episode>15</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: STORY. Listening focus: Standalone uncanny infestation horror. Source: 108 - STORY - The Magnus Archives - MAG 32 Hive. Source link: https://play.acast.com/s/themagnusarchives/mag-32-hive. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>016 • ACTUAL PLAY • RPPR — Drow and Dracoliches - Fate Accelerated: Drow and Dracoliches – Episode 2</title>
+<link>https://actualplay.roleplayingpublicradio.com/2025/01/genre/fantasy/fate-accelerated-drow-and-dracoliches-episode-2/</link>
+<description>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: Drow actual play continuing from episode one. Source: 041 - ACTUAL PLAY - RPPR — Drow and Dracoliches - Fate Accelerated: Drow and Dracoliches – Episode 2. Source link: https://actualplay.roleplayingpublicradio.com/2025/01/genre/fantasy/fate-accelerated-drow-and-dracoliches-episode-2/. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">17c36e7d-8555-5bde-bcc9-2ecf708fe9b7</guid>
+<pubDate>Mon, 07 Dec 2026 20:45:00 GMT</pubDate>
+<enclosure url="https://media.blubrry.com/rpg_actual_play/actualplay.roleplayingpublicradio.com/podcasts/RPPR-Fate-Drow-Dracoliches-ep02.mp3" length="44052051" type="audio/mpeg" />
+<itunes:episode>16</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: Drow actual play continuing from episode one. Source: 041 - ACTUAL PLAY - RPPR — Drow and Dracoliches - Fate Accelerated: Drow and Dracoliches – Episode 2. Source link: https://actualplay.roleplayingpublicradio.com/2025/01/genre/fantasy/fate-accelerated-drow-and-dracoliches-episode-2/. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>017 • STORY • Counterbalance - 01 | Windshell</title>
+<link>https://trilunis.com/counterbalance-episode-01</link>
+<description>Original publisher recording. Theme: STORY. Listening focus: Performed fantasy story with atmospheric magical stakes. Source: 052 - STORY - Counterbalance - 01 | Windshell. Source link: https://trilunis.com/counterbalance-episode-01. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">c3e2d213-57e7-54a8-89a7-d4baf5dba9a3</guid>
+<pubDate>Mon, 07 Dec 2026 20:44:00 GMT</pubDate>
+<enclosure url="https://sphinx.acast.com/p/open/s/6ab68b65fb182c6fb5dc9171/e/4c3d65542a63425896bc703184de7f20/media.mp3" length="14892721" type="audio/mpeg" />
+<itunes:episode>17</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: STORY. Listening focus: Performed fantasy story with atmospheric magical stakes. Source: 052 - STORY - Counterbalance - 01 | Windshell. Source link: https://trilunis.com/counterbalance-episode-01. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>018 • ACTUAL PLAY • RPPR — Drow and Dracoliches - Fate Accelerated: Drow and Dracoliches – Episode 3</title>
+<link>https://actualplay.roleplayingpublicradio.com/2025/02/genre/fantasy/fate-accelerated-drow-and-dracoliches-episode-3/</link>
+<description>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: A third consecutive chapter of the selected actual play. Source: 036 - ACTUAL PLAY - RPPR — Drow and Dracoliches - Fate Accelerated: Drow and Dracoliches – Episode 3. Source link: https://actualplay.roleplayingpublicradio.com/2025/02/genre/fantasy/fate-accelerated-drow-and-dracoliches-episode-3/. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">9f74edf8-ad48-54f8-baf0-42e42428cdd8</guid>
+<pubDate>Mon, 07 Dec 2026 20:43:00 GMT</pubDate>
+<enclosure url="https://media.blubrry.com/rpg_actual_play/actualplay.roleplayingpublicradio.com/podcasts/RPPR-Fate-Drow-Dracoliches-ep03.mp3" length="53351072" type="audio/mpeg" />
+<itunes:episode>18</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: A third consecutive chapter of the selected actual play. Source: 036 - ACTUAL PLAY - RPPR — Drow and Dracoliches - Fate Accelerated: Drow and Dracoliches – Episode 3. Source link: https://actualplay.roleplayingpublicradio.com/2025/02/genre/fantasy/fate-accelerated-drow-and-dracoliches-episode-3/. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>019 • STORY • Counterbalance - 02 | Broken Soul</title>
+<link>https://trilunis.com/counterbalance-episode-02</link>
+<description>Original publisher recording. Theme: STORY. Listening focus: Continuity, uncertainty and supernatural consequences. Source: 076 - STORY - Counterbalance - 02 | Broken Soul. Source link: https://trilunis.com/counterbalance-episode-02. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">91e12c01-37be-58de-9a5f-66bca13b29ea</guid>
+<pubDate>Mon, 07 Dec 2026 20:42:00 GMT</pubDate>
+<enclosure url="https://sphinx.acast.com/p/open/s/6ab68b65fb182c6fb5dc9171/e/f78249a2f97b4dd994ccc43d32cf15b9/media.mp3" length="21215190" type="audio/mpeg" />
+<itunes:episode>19</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: STORY. Listening focus: Continuity, uncertainty and supernatural consequences. Source: 076 - STORY - Counterbalance - 02 | Broken Soul. Source link: https://trilunis.com/counterbalance-episode-02. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>020 • ACTUAL PLAY • RPPR — Drow and Dracoliches - Fate Accelerated: Drow and Dracoliches – Episode 4</title>
+<link>https://actualplay.roleplayingpublicradio.com/2025/02/genre/fantasy/fate-accelerated-drow-and-dracoliches-episode-4/</link>
+<description>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: Completes this four-episode arc excerpt. Source: 107 - ACTUAL PLAY - RPPR — Drow and Dracoliches - Fate Accelerated: Drow and Dracoliches – Episode 4. Source link: https://actualplay.roleplayingpublicradio.com/2025/02/genre/fantasy/fate-accelerated-drow-and-dracoliches-episode-4/. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">5009c868-3495-56db-bef0-213a5c792af4</guid>
+<pubDate>Mon, 07 Dec 2026 20:41:00 GMT</pubDate>
+<enclosure url="https://media.blubrry.com/rpg_actual_play/actualplay.roleplayingpublicradio.com/podcasts/RPPR-Fate-Drow-Dracoliches-ep04.mp3" length="53851563" type="audio/mpeg" />
+<itunes:episode>20</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: Completes this four-episode arc excerpt. Source: 107 - ACTUAL PLAY - RPPR — Drow and Dracoliches - Fate Accelerated: Drow and Dracoliches – Episode 4. Source link: https://actualplay.roleplayingpublicradio.com/2025/02/genre/fantasy/fate-accelerated-drow-and-dracoliches-episode-4/. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>021 • STORY • The Silt Verses - Chapter 4: Of Lovers, Gods and Beasts</title>
+<link>https://www.thesiltverses.com/</link>
+<description>Original publisher recording. Theme: STORY. Listening focus: Continue the original narrative before later chapters. Source: 078 - STORY - The Silt Verses - Chapter 4: Of Lovers, Gods and Beasts. Source link: https://www.thesiltverses.com/. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">03974966-2132-5615-9027-e42769625a7e</guid>
+<pubDate>Mon, 07 Dec 2026 20:40:00 GMT</pubDate>
+<enclosure url="https://sphinx.acast.com/p/open/s/5fec690f8211cf453a1b89e2/e/602a3b1c10822357e93eefbb/media.mp3" length="137940177" type="audio/mpeg" />
+<itunes:episode>21</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: STORY. Listening focus: Continue the original narrative before later chapters. Source: 078 - STORY - The Silt Verses - Chapter 4: Of Lovers, Gods and Beasts. Source link: https://www.thesiltverses.com/. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>022 • ACTUAL PLAY • Venture Forth - Ep 1 - No Rest at Coldcrest</title>
+<link>https://www.buzzsprout.com/1694983/episodes/7949080-ep-1-no-rest-at-coldcrest.mp3</link>
+<description>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: Accessible start to an additional table before its darker encounters. Source: 006 - ACTUAL PLAY - Venture Forth - Ep 1 - No Rest at Coldcrest. Source link: https://www.buzzsprout.com/1694983/episodes/7949080-ep-1-no-rest-at-coldcrest.mp3. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">f3bbc0b4-856e-58df-ada8-aa633b1cff7d</guid>
+<pubDate>Mon, 07 Dec 2026 20:39:00 GMT</pubDate>
+<enclosure url="https://www.buzzsprout.com/1694983/episodes/7949080-ep-1-no-rest-at-coldcrest.mp3" length="163612934" type="audio/mpeg" />
+<itunes:episode>22</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: Accessible start to an additional table before its darker encounters. Source: 006 - ACTUAL PLAY - Venture Forth - Ep 1 - No Rest at Coldcrest. Source link: https://www.buzzsprout.com/1694983/episodes/7949080-ep-1-no-rest-at-coldcrest.mp3. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>023 • STORY • Old Gods of Appalachia - Episode 3: The Covenant: Barlo, Kentucky 1917:  Part Three</title>
+<link>https://www.oldgodsofappalachia.com/episodes/2019-11-28/episode-3_the-covenant-barlo-kentucky-1917-part-three/201911140956046608</link>
+<description>Original publisher recording. Theme: STORY. Listening focus: Third Barlo installment, in chronological sequence. Source: 120 - STORY - Old Gods of Appalachia - Episode 3: The Covenant: Barlo, Kentucky 1917:  Part Three. Source link: https://www.oldgodsofappalachia.com/episodes/2019-11-28/episode-3_the-covenant-barlo-kentucky-1917-part-three/201911140956046608. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">3d31c499-310c-5e92-a3ae-baafd050f394</guid>
+<pubDate>Mon, 07 Dec 2026 20:38:00 GMT</pubDate>
+<enclosure url="https://sphinx.acast.com/old-gods-of-appalachia/episode3-thecovenant-barlo-kentucky1917-partthree/media.mp3" length="39235416" type="audio/mpeg" />
+<itunes:episode>23</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: STORY. Listening focus: Third Barlo installment, in chronological sequence. Source: 120 - STORY - Old Gods of Appalachia - Episode 3: The Covenant: Barlo, Kentucky 1917:  Part Three. Source link: https://www.oldgodsofappalachia.com/episodes/2019-11-28/episode-3_the-covenant-barlo-kentucky-1917-part-three/201911140956046608. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>024 • ACTUAL PLAY • Venture Forth - Ep 2 - Down to the River</title>
+<link>https://www.buzzsprout.com/1694983/episodes/8179158-ep-2-down-to-the-river.mp3</link>
+<description>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: Continue the party narrative. Source: 073 - ACTUAL PLAY - Venture Forth - Ep 2 - Down to the River. Source link: https://www.buzzsprout.com/1694983/episodes/8179158-ep-2-down-to-the-river.mp3. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">9c02815e-0e86-57c5-94d7-c303c8b05d60</guid>
+<pubDate>Mon, 07 Dec 2026 20:37:00 GMT</pubDate>
+<enclosure url="https://www.buzzsprout.com/1694983/episodes/8179158-ep-2-down-to-the-river.mp3" length="164281989" type="audio/mpeg" />
+<itunes:episode>24</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: Continue the party narrative. Source: 073 - ACTUAL PLAY - Venture Forth - Ep 2 - Down to the River. Source link: https://www.buzzsprout.com/1694983/episodes/8179158-ep-2-down-to-the-river.mp3. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>025 • STORY • The Silt Verses - Chapter 5: My Song Is Long And Twisted</title>
+<link>https://www.thesiltverses.com/listen-now</link>
+<description>Original publisher recording. Theme: STORY. Listening focus: Further performed dark fantasy and social horror. Source: 088 - STORY - The Silt Verses - Chapter 5: My Song Is Long And Twisted. Source link: https://www.thesiltverses.com/listen-now. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">127daca0-6bdc-59d4-a466-4cbab032610b</guid>
+<pubDate>Mon, 07 Dec 2026 20:36:00 GMT</pubDate>
+<enclosure url="https://sphinx.acast.com/p/open/s/5fec690f8211cf453a1b89e2/e/603bf9edbb8eb7719b2a7022/media.mp3" length="89468406" type="audio/mpeg" />
+<itunes:episode>25</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: STORY. Listening focus: Further performed dark fantasy and social horror. Source: 088 - STORY - The Silt Verses - Chapter 5: My Song Is Long And Twisted. Source link: https://www.thesiltverses.com/listen-now. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>026 • ACTUAL PLAY • Venture Forth - Ep 3 - Jumping at Shadows</title>
+<link>https://www.buzzsprout.com/1694983/episodes/8205499-ep-3-jumping-at-shadows.mp3</link>
+<description>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: Thematic shadow encounter; no exact Sorrowsworn identification claimed. Source: 087 - ACTUAL PLAY - Venture Forth - Ep 3 - Jumping at Shadows. Source link: https://www.buzzsprout.com/1694983/episodes/8205499-ep-3-jumping-at-shadows.mp3. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">872982bc-eb1d-5344-9d26-56264f191400</guid>
+<pubDate>Mon, 07 Dec 2026 20:35:00 GMT</pubDate>
+<enclosure url="https://www.buzzsprout.com/1694983/episodes/8205499-ep-3-jumping-at-shadows.mp3" length="166866115" type="audio/mpeg" />
+<itunes:episode>26</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: Thematic shadow encounter; no exact Sorrowsworn identification claimed. Source: 087 - ACTUAL PLAY - Venture Forth - Ep 3 - Jumping at Shadows. Source link: https://www.buzzsprout.com/1694983/episodes/8205499-ep-3-jumping-at-shadows.mp3. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>027 • STORY • Counterbalance - 03 | Ascending Deity</title>
+<link>https://trilunis.com/counterbalance-episode-03</link>
+<description>Original publisher recording. Theme: STORY. Listening focus: Continue the existing three-part Counterbalance excerpt. Source: 084 - STORY - Counterbalance - 03 | Ascending Deity. Source link: https://trilunis.com/counterbalance-episode-03. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">f780ab57-0725-523c-9f55-05297f2f1794</guid>
+<pubDate>Mon, 07 Dec 2026 20:34:00 GMT</pubDate>
+<enclosure url="https://sphinx.acast.com/p/open/s/6ab68b65fb182c6fb5dc9171/e/fd4a242c39414b39976124f634a5e241/media.mp3" length="17122533" type="audio/mpeg" />
+<itunes:episode>27</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: STORY. Listening focus: Continue the existing three-part Counterbalance excerpt. Source: 084 - STORY - Counterbalance - 03 | Ascending Deity. Source link: https://trilunis.com/counterbalance-episode-03. Curated order date is not the original release date.</itunes:summary>
+</item>
+<item>
+<title>028 • ACTUAL PLAY • The Broadswords - S1E1: Voice in the Mist</title>
+<link>https://traffic.megaphone.fm/FAFO8790358550.mp3?updated=1631752221</link>
+<description>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: A new table’s opening, with mystery, companions and an uncertain threat. Source: 055 - ACTUAL PLAY - The Broadswords - S1E1: Voice in the Mist. Source link: https://traffic.megaphone.fm/FAFO8790358550.mp3?updated=1631752221. Curated order date is not the original release date.</description>
+<guid isPermaLink="false">05e94212-b65f-5134-b299-051bb76c1afd</guid>
+<pubDate>Mon, 07 Dec 2026 20:33:00 GMT</pubDate>
+<enclosure url="https://traffic.megaphone.fm/FAFO8790358550.mp3?updated=1631752221" length="37583785" type="audio/mpeg" />
+<itunes:episode>28</itunes:episode>
+<itunes:summary>Original publisher recording. Theme: ACTUAL PLAY. Listening focus: A new table’s opening, with mystery, companions and an uncertain threat. Source: 055 - ACTUAL PLAY - The Broadswords - S1E1: Voice in the Mist. Source link: https://traffic.megaphone.fm/FAFO8790358550.mp3?updated=1631752221. Curated order date is not the original release date.</itunes:summary>
+</item>
+</channel></rss>
