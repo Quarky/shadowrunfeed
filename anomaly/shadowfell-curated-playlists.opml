@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Anomaly — Shadowfell Curated Listening Playlists</title>
+    <dateCreated>Mon, 07 Dec 2026 21:00:00 GMT</dateCreated>
+  </head>
+  <body>
+    <outline text="Anomaly — Shadowfell Curated Playlists" title="Anomaly — Shadowfell Curated Playlists">
+      <outline type="rss" text="Anomaly — Shadowfell: GM Monster Lore" title="Anomaly — Shadowfell: GM Monster Lore" xmlUrl="https://raw.githubusercontent.com/Quarky/shadowrunfeed/main/anomaly/shadowfell-session-prep/feed.xml" htmlUrl="https://github.com/Quarky/shadowrunfeed/tree/main/anomaly/shadowfell-session-prep" />
+      <outline type="rss" text="Anomaly — Shadowfell: Stories &amp; Actual Play" title="Anomaly — Shadowfell: Stories &amp; Actual Play" xmlUrl="https://raw.githubusercontent.com/Quarky/shadowrunfeed/main/anomaly/shadowfell-stories-actual-play/feed.xml" htmlUrl="https://github.com/Quarky/shadowrunfeed/tree/main/anomaly/shadowfell-stories-actual-play" />
+    </outline>
+  </body>
+</opml>
