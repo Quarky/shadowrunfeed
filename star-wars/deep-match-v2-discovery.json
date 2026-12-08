@@ -4,7 +4,7 @@
     "shard_moon",
     "moraband"
   ],
-  "generated_at": "2026-12-02T05:01:50.067475+00:00",
+  "generated_at": "2026-12-08T19:48:13.360985+00:00",
   "existing_published_feed_preserved": true,
   "discovery_is_not_automated_rss_promotion": true,
   "searched_source_feeds": 7,
@@ -19,7 +19,7 @@
     "laboratory containment science fiction audio drama"
   ],
   "apple_search_errors": [],
-  "candidate_count": 63,
+  "candidate_count": 62,
   "publisher_transcript_samples": 0,
   "method": "Multiple-constraint scenario prefilter; metadata scores are not transcript review. Human scene-level audit and exact episode/publisher enclosure checks required before adding.",
   "candidates": [
@@ -1116,25 +1116,6 @@
       "original_guid": "1000467950558",
       "episode_link": "https://podcasts.apple.com/us/podcast/episode-209-tales-of-tales-of-the-jedi/id1072656897?i=1000467950558&uo=4",
       "publisher": "Blast Points - Star Wars Podcast",
-      "theme": "MORABAND",
-      "metadata_relevance": 21,
-      "triggered_scene_mechanisms": [
-        "ancient Force mystery"
-      ],
-      "confidence": "directory_metadata",
-      "full_transcript_examined": false,
-      "audio_reachability_verified": false,
-      "publisher_enclosure_verified": false,
-      "release_state": "discovery_only_requires_publisher_rss_matching"
-    },
-    {
-      "source": "apple-podcast-episode-search",
-      "search_query": "alien archaeology lost civilization podcast",
-      "title": "TSFU Ep. 186 - MYSTERIOUS: Comet Catastrophes & Consciousness Chaos - The Graham Hancock Saga (Part II)",
-      "publisher_synopsis": "Ash and Kristen continue their dive into the wildly controversial world of Graham Hancock and his hotly debated speculations! In part two, the gals dig into Hancock’s Ancient Apocalypse era- breaking down his theory that a catastrophic comet wiped out an advanced civilization at the end of the last Ice Age, whose survivors may have spread knowledge of agriculture, astronomy, and architecture across the world. They explore mysterious Indonesian mountaintop ruins, buried structures, global mythology connections, archaeological pushback, debate-stage drama, and Hancock’s ventures into altered consciousness, psychedelics, and the eternal question: suppressed truth, misunderstood evidence… or just a really fascinating speculative rabbit hole? STUFF TO CHEER YOU UP: Ash's list of \"Comfort Shows\" (and where to watch them for freeeee)Ash learned a dance and actually filmed it... aka Ash dancing alone in …her yard aka \"How Ash Likes to Party\" Be",
-      "original_guid": "1000751898234",
-      "episode_link": "https://podcasts.apple.com/us/podcast/tsfu-ep-186-mysterious-comet-catastrophes-consciousness/id1508752329?i=1000751898234&uo=4",
-      "publisher": "That's So Fcked Up",
       "theme": "MORABAND",
       "metadata_relevance": 21,
       "triggered_scene_mechanisms": [
