@@ -1,6 +1,6 @@
 {
   "result": "generated_and_xml_validated",
-  "total_playable_episodes": 194,
+  "total_playable_episodes": 195,
   "source_counts": {
     "rppr": {
       "publisher_title": "Lancer – RPPR Actual Play",
@@ -11,8 +11,8 @@
     },
     "ccrpg": {
       "publisher_title": "CCRPG",
-      "found": 154,
-      "included": 154,
+      "found": 155,
+      "included": 155,
       "excluded_reasons": [],
       "source_url": "https://feeds.captivate.fm/ccrpg/"
     },
@@ -350,7 +350,7 @@
       }
     ]
   },
-  "sha256": "6bafaa1a519ab2f65ac1b5afe19d972c8fa1c0d76a55e378efe5df4507f55e13",
+  "sha256": "4d56c2016a175ece430b3d9d858af86e8e23a006f2f723e1c95c3a1965ea96bd",
   "feed_url": "https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@main/lancer/feed.xml",
   "fresh_subscription_alias": "https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@main/lancer/gameplay-first.xml",
   "note": "Source enclosures (not audio bytes) verified in RSS. Podcast-app import and individual playback are separate checks."
