@@ -137,7 +137,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</itunes:summary>
       <itunes:duration>4448</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
       <guid isPermaLink="false">urn:quarky:starwars:3ad7dafa9a42ac2dfa5d86968d1b2525e1a6c17716e15319168985e9db5e7ef1</guid>
-      <enclosure url="https://dcs-cached.megaphone.fm/PODERATIONLTD8056140252.mp3?key=a0b9d0d3f249e736dd26c73e4b0fa0b4&amp;request_event_id=c8e5c502-3714-4be3-9d72-8cd55ff0aeec&amp;session_id=c8e5c502-3714-4be3-9d72-8cd55ff0aeec&amp;timetoken=1796669958_A1B3C85C8FD47E6AB387A6D238AA6BEE" length="106563305" type="audio/mpeg" />
+      <enclosure url="https://dcs-cached.megaphone.fm/PODERATIONLTD8056140252.mp3?key=5e604bc1cb494899b74eed32259eaf6b&amp;request_event_id=92662c2b-dbd4-4691-b80b-9cb110785958&amp;session_id=92662c2b-dbd4-4691-b80b-9cb110785958&amp;timetoken=1797295078_BDF5E627DC0AD1596241CA800C3CEF6F" length="106335098" type="audio/mpeg" />
     </item>
     <item>
       <title>Respect the Crit — Empire's Edge — Empire's Edge - Ep. 46: What You Take With You Pt. 1</title>
@@ -200,7 +200,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</itunes:summary>
       <itunes:duration>4518</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <guid isPermaLink="false">urn:quarky:starwars:7a15e7af81a67a9d2516cca5437441fbbb6fc5fccb2e7e977978771a6be6134d</guid>
-      <enclosure url="https://dcs-cached.megaphone.fm/PODERATIONLTD7697081025.mp3?key=bfcf25e72285e0aa8673782e82c87377&amp;request_event_id=b259ea7c-fe2a-4b83-9295-14bf15096588&amp;session_id=b259ea7c-fe2a-4b83-9295-14bf15096588&amp;timetoken=1796669957_D85586C05162857E981114C2CCCA0A66" length="108582296" type="audio/mpeg" />
+      <enclosure url="https://dcs-cached.megaphone.fm/PODERATIONLTD7697081025.mp3?key=fa262f111d9cc73ad64fb2ba305e5e95&amp;request_event_id=6465ec23-e545-4779-8123-44765efdffeb&amp;session_id=6465ec23-e545-4779-8123-44765efdffeb&amp;timetoken=1797295077_0C1930AE7DEC93A2F0D7EA56DA83BC73" length="108423053" type="audio/mpeg" />
     </item>
     <item>
       <title>Nastygram — Star Wars D6 (Empire's End &amp; Dreamscapes) — Empire's End 25: For the Empire (Star Wars)</title>
@@ -317,7 +317,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</itunes:summary>
       <itunes:duration>2679</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <guid isPermaLink="false">urn:quarky:starwars:7eff835be8f70f381fcba326b19398fef38fed66f967e24e39798995d090a0d2</guid>
-      <enclosure url="https://dcs-cached.megaphone.fm/PODERATIONLTD1251028918.mp3?key=cd5a2b04d758c5ae096e3bef932f828a&amp;request_event_id=137a20dc-b742-4580-92bb-9d77a4ac8e82&amp;session_id=137a20dc-b742-4580-92bb-9d77a4ac8e82&amp;timetoken=1796669956_537D4782E0B3E44478C34EB95D1DE25C" length="64736889" type="audio/mpeg" />
+      <enclosure url="https://dcs-cached.megaphone.fm/PODERATIONLTD1251028918.mp3?key=756c8ea016348220a1a3ad14b577ea32&amp;request_event_id=3f25e7c1-56af-416a-af08-ec099ccd082d&amp;session_id=3f25e7c1-56af-416a-af08-ec099ccd082d&amp;timetoken=1797295075_E15A4FFF0821BD9C53E173F780C4AB3C" length="64553823" type="audio/mpeg" />
     </item>
     <item>
       <title>Force Majeure — Coldfire Chronicles S01 E08 - A Daring Escape!</title>
@@ -444,7 +444,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:title>Campaign — The Mynock — Episode Two</itunes:title>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/34c34aec-3e8a-11ed-a6e0-3717c7e1fedb/image/1450721062artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/34c34aec-3e8a-11ed-a6e0-3717c7e1fedb/image/1450721062artwork.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Last episode painted Myrkr as a sylvan bastion of relaxation and profusely poured potables. This week, the claws come out as local wildlife closes in around the crew of the Mynock. Will the boys be able to resist the Vornskr's venom? Will force-sensitive monsters make off with little Tamlin? Roll for initiative!</itunes:subtitle>
       <itunes:summary>Last episode painted Myrkr as a sylvan bastion of relaxation and profusely poured potables. This week, the claws come out as local wildlife closes in around the crew of the Mynock. Will the boys be able to resist the Vornskr's venom? Will force-sensitive monsters make off with little Tamlin? Roll for initiative!
 
@@ -456,7 +456,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</itunes:summary>
       <itunes:duration>3861</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
       <guid isPermaLink="false">urn:quarky:starwars:43fc2c4bb932643fc7816abce945c7a6e8b3da1ef9a3cc4e1cf03e687d0347ed</guid>
-      <enclosure url="https://dcs-cached.megaphone.fm/OSPN1631445863.mp3?key=3a7b352f2b15d670d31cda50f403e393&amp;request_event_id=1cef1a64-2f5d-4a0e-8a49-2215b5efa4e1&amp;session_id=1cef1a64-2f5d-4a0e-8a49-2215b5efa4e1&amp;timetoken=1796669955_E470C21674A99A386EE20C94481E144F" length="46410545" type="audio/mpeg" />
+      <enclosure url="https://dcs-cached.megaphone.fm/OSPN1631445863.mp3?key=3a7b352f2b15d670d31cda50f403e393&amp;request_event_id=1b4cda54-9f84-42f9-ad97-a12360ef8a1a&amp;session_id=1b4cda54-9f84-42f9-ad97-a12360ef8a1a&amp;timetoken=1797295074_DE037562E167A3E5E2D4E4604E28349D" length="46410545" type="audio/mpeg" />
     </item>
     <item>
       <title>Campaign — The Mynock — Episode One</title>
@@ -468,7 +468,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:title>Campaign — The Mynock — Episode One</itunes:title>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:author>James D'Amato</itunes:author>
-      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/351ed77c-3e8a-11ed-a6e0-dbbdcceb9eb0/image/1450721046artwork.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/351ed77c-3e8a-11ed-a6e0-dbbdcceb9eb0/image/1450721046artwork.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Fleeing their misadventure aboard the unfinished Death Star, the crew of the Mynock find themselves low on fuel in an unfamiliar system. Worse yet, this strange world may be a hideout for smugglers and bounty hunters who have ties to the Empire. New to the Trsy, Leenik, and Bacta's escapades? Check out their earlier adventures under the banner of the ONE SHOT podcast: [Episode 1](http://peachesandhotsauce.com/podcasts/22-star-wars-3-5-part-1) [Episode 2](http://peachesandhotsauce.com/podcasts/23-star-wars-3-5-part-2) [Episode 3](http://peachesandhotsauce.com/podcasts/24-star-wars-3-5-part-3) [Episode 4](http://peachesandhotsauce.com/podcasts/25-star-wars-edge-empire) [Episode 5](http://peachesandhotsauce.com/podcasts/27-star-ward-edge-empire-part-2) [Episode 6](http://peachesandhotsauce.com/podcasts/one-shot/28-star-wars-edge-empire-part-3)</itunes:subtitle>
       <itunes:summary>Fleeing their misadventure aboard the unfinished Death Star, the crew of the Mynock find themselves low on fuel in an unfamiliar system. Worse yet, this strange world may be a hideout for smugglers and bounty hunters who have ties to the Empire. New to the Trsy, Leenik, and Bacta's escapades? Check out their earlier adventures under the banner of the ONE SHOT podcast: Episode 1 Episode 2 Episode 3 Episode 4 Episode 5 Episode 6
 
@@ -480,7 +480,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</itunes:summary>
       <itunes:duration>5500</itunes:duration>
       <itunes:explicit>yes</itunes:explicit>
       <guid isPermaLink="false">urn:quarky:starwars:72f245eb293f45c494dd0d3c346ec780ce25f6ee4ec355a492accf7b3ceb94ce</guid>
-      <enclosure url="https://dcs-cached.megaphone.fm/OSPN8187310956.mp3?key=57f8d72c0fd19929e433c9945693da56&amp;request_event_id=a580e93d-c181-4ed0-81d6-1f002b7d57d1&amp;session_id=a580e93d-c181-4ed0-81d6-1f002b7d57d1&amp;timetoken=1796669955_E470C21674A99A386EE20C94481E144F" length="66083664" type="audio/mpeg" />
+      <enclosure url="https://dcs-cached.megaphone.fm/OSPN8187310956.mp3?key=57f8d72c0fd19929e433c9945693da56&amp;request_event_id=41a380d4-a38d-494b-ac1c-193009f9debe&amp;session_id=41a380d4-a38d-494b-ac1c-193009f9debe&amp;timetoken=1797295074_DE037562E167A3E5E2D4E4604E28349D" length="66083664" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
