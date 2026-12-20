@@ -27,6 +27,10 @@ jobs:
         run: python3 star-wars/charlie-moraband-deep/validate_feed.py --json-report /tmp/charlie-moraband-local.json
       - name: Verify close-match episodes against original publisher RSS
         run: python3 star-wars/charlie-moraband-deep/research_candidates.py /tmp/charlie-moraband-candidates.json
+      - name: Refresh 46-item jsDelivr branch-alias RSS caches
+        run: |
+          curl --fail --silent --show-error --max-time 20 \
+            "https://purge.jsdelivr.net/gh/Quarky/shadowrunfeed@main/star-wars/charlie-moraband-deep/feed.xml"
       - name: Public RSS URL and bounded publisher media tests (read-only)
         run: python3 star-wars/charlie-moraband-deep/validate_feed.py --check-cdn --probe-media --json-report /tmp/charlie-moraband-live.json
       - name: Preserve test results for inspection
