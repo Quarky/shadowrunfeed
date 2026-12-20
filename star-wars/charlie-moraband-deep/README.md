@@ -5,7 +5,7 @@
 
 **Alternative CDN URL:** https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@main/star-wars/charlie-moraband-deep/feed.xml
 
-**Selection:** 30 source-linked audio episodes: **6 lore, 20 actual plays (including 11 episodes from a direct *Chronicles of the Gatekeeper* Moraband playthrough), 3 scripted stories, and 1 Shard Moon bridge**. All source audio remains hosted by the named original publishers, not copied here.
+**Selection:** 30 source-linked audio episodes: **6 lore, 21 actual plays (including 11 episodes from a direct *Chronicles of the Gatekeeper* Moraband playthrough), 2 scripted stories, and 1 Shard Moon bridge**. All source audio remains hosted by the named original publishers, not copied here.
 
 **Campaign context:** curated for the upcoming Moraband/Korriban portion of **Charlie's separate Star Wars: Chronicles of the Gatekeeper campaign** after the Shard Moon material. Moraband is **future session material, NOT Charlie's completed/play-recap history**. Any named heroes, plot actions, endings and NPC dialogue from another actual-play recording are explicitly **that other party's choices**, never the expected/recorded choices of Charlie's party. Avoid conflating this campaign with the independent Gatekeeper group.
 
@@ -14,7 +14,7 @@
 ### Editorial arrangement
 
 1. **Highest information density first**: two long-form Korriban/KOTOR analyses, an Old Republic folklore/rituals examination and concentrated era/ancient Sith lore. The first six entries address the location, tomb and Academy context rather than being miscellaneous Star Wars episodes.
-2. **Direct Moraband audio story** from Redemption Productions, then the **same published FFG adventure** as independently played by *Heroes of the Hydian Way*, with all 11 linked entries in their original episode 10–20 order. The independent published-adventure performance is the strongest actual-play analogue, but it contains major spoilers.
+2. **Direct Moraband FFG actual-play episode** from Redemption Productions (edited in an audio-drama style), then the **same published FFG adventure** as independently played by *Heroes of the Hydian Way*, with all 11 linked entries in their original episode 10–20 order. The independent published-adventure performance is the strongest actual-play analogue, but it contains major spoilers.
 3. **Additional focused actual-play comparisons**: temples, Sith relic hunts, forgotten religious traditions and Force-sensitive investigative decisions. The narrative order of every multi-episode mini-arc is preserved. These are not all set on Moraband, and differing rules systems are not mislabeled FFG.
 4. **Scripted Old Republic dramatic fiction**, as character/moral-consequence inspiration only.
 5. **One small Shard Moon transition item**, a cross-genre facility/AI scenario analogue at the very bottom, **1/30 episodes (3.3%)**. No generic horror backlog or large moon section.
@@ -31,7 +31,7 @@ Editorial fit figures in RSS descriptions are **relative qualitative metadata-ba
 | 004 | [LORE · Old Republic Era Overview / Canon Timeline](https://thelorehounds.com) |
 | 005 | [LORE · Sith of the Old Republic / Canon Timeline Era II Episode 2](https://thelorehounds.com) |
 | 006 | [LORE · Knights of the Old Republic Games / Canon Timeline Era II Episode 3](https://thelorehounds.com) |
-| 007 | [STORY · Showdown on Korriban / Redemption Productions 214](https://podcasters.spotify.com/pod/show/redemptionpod/episodes/Episode-214--Showdown-on-Korriban-e184dmk) |
+| 007 | [ACTUAL PLAY · Showdown on Korriban / Redemption Productions 214](https://podcasters.spotify.com/pod/show/redemptionpod/episodes/Episode-214--Showdown-on-Korriban-e184dmk) |
 | 008 | [ACTUAL PLAY · Chronicles of the Gatekeeper Act III 10 — Asking Kheshtions](https://thehydianway.com/2022/01/05/chronicles-of-the-gatekeeper-act-3-episode-10-asking-kheshtions/) |
 | 009 | [ACTUAL PLAY · Chronicles of the Gatekeeper Act III 11 — Whispers on the Wind](https://thehydianway.com/2022/01/12/chronicles-of-the-gatekeeper-act-3-episode-11-whispers-on-the-wind/) |
 | 010 | [ACTUAL PLAY · Chronicles of the Gatekeeper Act III 12 — Going, Going…](https://thehydianway.com/2022/01/19/chronicles-of-the-gatekeeper-act-3-episode-12-going-going/) |
