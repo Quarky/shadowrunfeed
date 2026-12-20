@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>Charlie Campaign — Moraband Deep Research | Lore, Stories &amp; Actual Play</title>
+<link>https://github.com/Quarky/shadowrunfeed/tree/main/star-wars/charlie-moraband-deep</link>
+<description>Independent curated listener feed for the coming Moraband/Korriban phase of a Star Wars: Chronicles of the Gatekeeper tabletop campaign. Information-dense Sith planet lore and archaeology first, followed by direct published-adventure actual play, thematic games and fiction, and just one Shard Moon bridge. Published-adventure spoilers. Other groups and fiction are NOT Charlie party history. Publisher audio is not rehosted. Episode pubDates are FIXED RANK SORT MARKERS, NOT original release dates; originals are cited per item.</description>
+<language>en</language>
+<itunes:author>Unofficial Charlie Moraband source curation (original recordings by named publishers)</itunes:author>
+<itunes:summary>High-density Korriban/Moraband lore, Sith ruins, Chronicles of the Gatekeeper Moraband third act as played elsewhere, select fan drama and one tiny Shard Moon transition.</itunes:summary>
+<itunes:type>serial</itunes:type>
+<itunes:explicit>no</itunes:explicit>
+<itunes:category text="Leisure"><itunes:category text="Games"/></itunes:category>
+<itunes:image href="https://raw.githubusercontent.com/Quarky/shadowrunfeed/main/star-wars/cover.png" />
+<atom:link href="https://raw.githubusercontent.com/Quarky/shadowrunfeed/main/star-wars/charlie-moraband-deep/feed.xml" rel="self" type="application/rss+xml" />
+<lastBuildDate>Sun, 20 Dec 2026 22:30:00 GMT</lastBuildDate>
+<item>
+<title>001 · audio/mpeg · Korriban: Sith Academy and Tombs | A More Civilized Age 78</title>
+<link>https://amorecivilizedage.net/78-korriban-knights-of-the-old-republic-09</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:deep:012</guid>
+<description>Extremely direct: multi-hour exploration of Korriban&apos;s Sith Academy, rival students, tombs, Sith traditions and moral choices. Long-format KOTOR game commentary; Legends game setting, not Charlie&apos;s campaign canon. Editorial specificity: 95/100, a metadata-based fit index, NOT measured listening percentage. Original source: 12 · MORABAND · A More Civilized Age — 78: Korriban (Knights of the Old Republic 09). Publisher date: Wed, 24 Jan 2024 07:15:57 +0000. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Sat, 19 Dec 2026 20:00:00 GMT</pubDate>
+<itunes:episode>1</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://traffic.libsyn.com/secure/amorecivilizedage/AMCA_78_mixdown.mp3?dest-id=2530463" length="223021032" type="audio/mpeg" />
+</item>
+<item>
+<title>002 · audio/mpeg · Korriban &amp; the Jedi Enclave | A More Civilized Age 121</title>
+<link>https://amorecivilizedage.net/121-korriban-the-jedi-enclave-kotor-ii-12</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:new121:000</guid>
+<description>Deep KOTOR II analysis of Korriban after Revan and the tension around Kreia and the Exile; latter portion changes location to Dantooine. Compare the planet&apos;s changing relationship with Force-sensitive visitors. Editorial specificity: 91/100, a metadata-based fit index, NOT measured listening percentage. Original source: 121: Korriban &amp; the Jedi Enclave (KOTOR II 12). Publisher date: Wed, 29 Oct 2025 19:21:35 GMT. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Fri, 18 Dec 2026 20:00:00 GMT</pubDate>
+<itunes:episode>2</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://traffic.libsyn.com/secure/amorecivilizedage/AMCA_121_mixdown.mp3?dest-id=2530463" length="319157303" type="audio/mpeg" />
+</item>
+<item>
+<title>003 · audio/mpeg · Sith Folklore and Ancient Rituals | Canon Timeline Era II Episode 4</title>
+<link>https://thelorehounds.com</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:general:011</guid>
+<description>Old Republic folklore, dark-side stories and ancient Sith traditions. Pay attention to supernatural rules, Sith myth-making and the Korriban/Moraband naming distinction; separate Legends from canon. Editorial specificity: 91/100, a metadata-based fit index, NOT measured listening percentage. Original source: 11 • LORE · [The Star Wars Canon Timeline Podcast] EII: ep 4 – Canon Folklore of the Old Republic, pt. 1. Publisher date: Fri, 17 May 2024 21:50:43 +0000. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Thu, 17 Dec 2026 20:00:00 GMT</pubDate>
+<itunes:episode>3</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://pdst.fm/e/audio4.redcircle.com/episodes/870ae05f-f178-4878-b071-dee19c79b71d/stream.mp3" length="122227983" type="audio/mpeg" />
+</item>
+<item>
+<title>004 · audio/mpeg · Old Republic Era Overview | Canon Timeline</title>
+<link>https://thelorehounds.com</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:deep:021</guid>
+<description>High-density background on Old Republic chronology, Sith society and why ancient ruins retain layered political and spiritual meanings. Broad context, not specifically the current party. Editorial specificity: 83/100, a metadata-based fit index, NOT measured listening percentage. Original source: 21 · MORABAND · The Star Wars Canon Timeline Podcast — Era II: THE OLD REPUBLIC – overview. Publisher date: See original publisher episode page. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Wed, 16 Dec 2026 20:00:00 GMT</pubDate>
+<itunes:episode>4</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://pdst.fm/e/audio4.redcircle.com/episodes/dcb7a842-b769-45e4-ad6a-0a45e6e623cf/stream.mp3" length="70437407" type="audio/mpeg" />
+</item>
+<item>
+<title>005 · audio/mpeg · Sith of the Old Republic | Canon Timeline Era II Episode 2</title>
+<link>https://thelorehounds.com</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:deep:015</guid>
+<description>Focused history and myth about early Sith through Visions and Legends. Especially useful for Force traditions and how ancient Sith are depicted; distinguish creative interpretation from established chronology. Editorial specificity: 81/100, a metadata-based fit index, NOT measured listening percentage. Original source: 15 · MORABAND · The Star Wars Canon Timeline Podcast — EII: ep 2 – Visions S2-e5,1,2 – Sith of the Old Republic (LEGENDS). Publisher date: See original publisher episode page. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Tue, 15 Dec 2026 20:00:00 GMT</pubDate>
+<itunes:episode>5</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://pdst.fm/e/audio4.redcircle.com/episodes/cda01eda-c6f2-42dd-85bd-98da03cfc93c/stream.mp3" length="77120156" type="audio/mpeg" />
+</item>
+<item>
+<title>006 · audio/mpeg · Knights of the Old Republic Games | Canon Timeline Era II Episode 3</title>
+<link>https://thelorehounds.com</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:deep:018</guid>
+<description>Companion context to the academy, tombs and relics in the KOTOR games. Less planet-specific, but fills out the historical and philosophical background. Editorial specificity: 77/100, a metadata-based fit index, NOT measured listening percentage. Original source: 18 · MORABAND · The Star Wars Canon Timeline Podcast — EII: ep 3 – The (Knights of the) Old Republic games – (LEGENDS). Publisher date: See original publisher episode page. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
+<itunes:episode>6</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://pdst.fm/e/audio4.redcircle.com/episodes/df010e58-49af-4e92-96bd-f04b1b1b5873/stream.mp3" length="76513280" type="audio/mpeg" />
+</item>
+<item>
+<title>007 · audio/x-m4a · Showdown on Korriban | Redemption Productions 214</title>
+<link>https://podcasters.spotify.com/pod/show/redemptionpod/episodes/Episode-214--Showdown-on-Korriban-e184dmk</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:redemption:174</guid>
+<description>Directly set on Moraband/Korriban: refugees, violent skies, buried enemies and homecoming. Scripted in-universe audio story. Begins at episode 214 of an ongoing serial; expect substantial missing backstory. Editorial specificity: 91/100, a metadata-based fit index, NOT measured listening percentage. Original source: Episode 214 – Showdown on Korriban. Publisher date: Mon, 19 Dec 2016 05:00:16 GMT. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Sun, 13 Dec 2026 20:00:00 GMT</pubDate>
+<itunes:episode>7</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://anchor.fm/s/6dbced10/podcast/play/41088148/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-8-30%2F221573904-32000-2-c80dbe205d2068ad.m4a" length="34821329" type="audio/x-m4a" />
+</item>
+<item>
+<title>008 · audio/mpeg · Chronicles of the Gatekeeper Act III 10 — Asking Kheshtions</title>
+<link>https://thehydianway.com/2022/01/05/chronicles-of-the-gatekeeper-act-3-episode-10-asking-kheshtions/</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:hydian:001</guid>
+<description>Direct published-adventure inspiration: another party approaches Moraband and questions Warde and Karl&apos;s intentions. Begin this separate group&apos;s Moraband run here and follow episodes 11–20 in order. Campaign spoilers. Editorial specificity: 93/100, a metadata-based fit index, NOT measured listening percentage. Original source: Chronicles of the Gatekeeper — Act 3 Episode 10 — Asking Kheshtions. Publisher date: 2022-01-05. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Sat, 12 Dec 2026 20:00:00 GMT</pubDate>
+<itunes:episode>8</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://archive.org/download/heroes-s-3-a-3-e-10/HeroesS3A3E10.mp3" length="51119645" type="audio/mpeg" />
+</item>
+<item>
+<title>009 · audio/mpeg · Chronicles of the Gatekeeper Act III 11 — Whispers on the Wind</title>
+<link>https://thehydianway.com/2022/01/12/chronicles-of-the-gatekeeper-act-3-episode-11-whispers-on-the-wind/</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:hydian:002</guid>
+<description>Direct Moraband expedition: search for Warde amid an old haunted Sith world. Listen for action pacing, environmental pressure and how NPCs handle uncertainty. Independent party, not Charlie history; spoilers. Editorial specificity: 92/100, a metadata-based fit index, NOT measured listening percentage. Original source: Chronicles of the Gatekeeper — Act 3 Episode 11 — Whispers on the Wind. Publisher date: 2022-01-12. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Fri, 11 Dec 2026 20:00:00 GMT</pubDate>
+<itunes:episode>9</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://archive.org/download/heroes-s-3-a-3-e-11/HeroesS3A3E11.mp3" length="64052977" type="audio/mpeg" />
+</item>
+<item>
+<title>010 · audio/mpeg · Chronicles of the Gatekeeper Act III 12 — Going, Going…</title>
+<link>https://thehydianway.com/2022/01/19/chronicles-of-the-gatekeeper-act-3-episode-12-going-going/</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:hydian:003</guid>
+<description>Same-adventure Sith citadel approach under sandstorms and dangerous creatures. Practical examples of survival obstacles and escalating threat. Listen in storyline sequence; spoilers. Editorial specificity: 92/100, a metadata-based fit index, NOT measured listening percentage. Original source: Chronicles of the Gatekeeper — Act 3 Episode 12 — Going, Going…. Publisher date: 2022-01-19. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Thu, 10 Dec 2026 20:00:00 GMT</pubDate>
+<itunes:episode>10</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://archive.org/download/heroes-s-3-a-3-e-12/HeroesS3A3E12.mp3" length="56396796" type="audio/mpeg" />
+</item>
+<item>
+<title>011 · audio/mpeg · Chronicles of the Gatekeeper Act III 13 — Not Qui Gon</title>
+<link>https://thehydianway.com/2022/01/26/chronicles-of-the-gatekeeper-act-3-episode-13-not-qui-gon/</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:hydian:004</guid>
+<description>Same-adventure split-party pressure after a companion vanishes in Moraband&apos;s winds. Use as independent actual-play pacing and stakes reference only; spoilers. Editorial specificity: 90/100, a metadata-based fit index, NOT measured listening percentage. Original source: Chronicles of the Gatekeeper — Act 3 Episode 13 — Not Qui Gon. Publisher date: 2022-01-26. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Wed, 09 Dec 2026 20:00:00 GMT</pubDate>
+<itunes:episode>11</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://archive.org/download/heroes-s-3-a-3-e-13/HeroesS3A3E13.mp3" length="37288534" type="audio/mpeg" />
+</item>
+<item>
+<title>012 · audio/mpeg · Chronicles of the Gatekeeper Act III 14 — A Dramatic Entrance</title>
+<link>https://thehydianway.com/2022/02/02/chronicles-of-the-gatekeeper-act-3-episode-14-a-dramatic-entrance/</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:hydian:005</guid>
+<description>Exploration and search for a separated party member in the citadel. Relevant to ruins as active locations, clues, internal movement and Force-sensitive encounters; spoilers. Editorial specificity: 92/100, a metadata-based fit index, NOT measured listening percentage. Original source: Chronicles of the Gatekeeper — Act 3 Episode 14 — A Dramatic Entrance. Publisher date: 2022-02-02. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Tue, 08 Dec 2026 20:00:00 GMT</pubDate>
+<itunes:episode>12</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://archive.org/download/heroes-s-3-a-3-e-14/HeroesS3A3E14.mp3" length="61815223" type="audio/mpeg" />
+</item>
+<item>
+<title>013 · audio/mpeg · Chronicles of the Gatekeeper Act III 15 — Man of the Hour</title>
+<link>https://thehydianway.com/2022/02/09/chronicles-of-the-gatekeeper-act-3-episode-15-man-of-the-hour/</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:hydian:006</guid>
+<description>A direct third-act confrontation in the published adventure. The specific NPCs and decisions belong to Heroes of the Hydian Way&apos;s characters, not Charlie&apos;s played chronology. Major spoilers. Editorial specificity: 93/100, a metadata-based fit index, NOT measured listening percentage. Original source: Chronicles of the Gatekeeper — Act 3 Episode 15 — Man of the Hour. Publisher date: 2022-02-09. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Mon, 07 Dec 2026 20:00:00 GMT</pubDate>
+<itunes:episode>13</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://archive.org/download/heroes-s-3-a-3-e-15/HeroesS3A3E15.mp3" length="60560505" type="audio/mpeg" />
+</item>
+<item>
+<title>014 · audio/mpeg · Chronicles of the Gatekeeper Act III 16 — A More Dramatic Entrance</title>
+<link>https://thehydianway.com/2022/02/16/chronicles-of-the-gatekeeper-act-3-episode-16-a-more-dramatic-entrance/</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:hydian:007</guid>
+<description>Direct continuation of the published Moraband climax, including escalating opposing interests. Strong GM comparison for simultaneous agendas. Major spoilers. Editorial specificity: 90/100, a metadata-based fit index, NOT measured listening percentage. Original source: Chronicles of the Gatekeeper — Act 3 Episode 16 — A More Dramatic Entrance. Publisher date: 2022-02-16. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Sun, 06 Dec 2026 20:00:00 GMT</pubDate>
+<itunes:episode>14</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://archive.org/download/heroes-s-3-a-3-e-16/HeroesS3A3E16.mp3" length="73542327" type="audio/mpeg" />
+</item>
+<item>
+<title>015 · audio/mpeg · Chronicles of the Gatekeeper Act III 17 — Ebbs and Flows</title>
+<link>https://thehydianway.com/2022/02/23/chronicles-of-the-gatekeeper-act-3-episode-17-ebbs-and-flows/</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:hydian:008</guid>
+<description>The other party deals with an active confrontation on two fronts. Listen for split attention, tactical pressure and consequences rather than treating events as prescribed for Charlie. Major spoilers. Editorial specificity: 88/100, a metadata-based fit index, NOT measured listening percentage. Original source: Chronicles of the Gatekeeper — Act 3 Episode 17 — Ebbs and Flows. Publisher date: 2022-02-23. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Sat, 05 Dec 2026 20:00:00 GMT</pubDate>
+<itunes:episode>15</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://archive.org/download/heroes-s-3-a-3-e-17/HeroesS3A3E17.mp3" length="62631492" type="audio/mpeg" />
+</item>
+<item>
+<title>016 · audio/mpeg · Chronicles of the Gatekeeper Act III 18 — Divide to Conquer</title>
+<link>https://thehydianway.com/2022/03/02/chronicles-of-the-gatekeeper-act-3-episode-18-divide-to-conquer/</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:hydian:009</guid>
+<description>Continuation of the published third-act conflict. Strong example of coordinating character choices through a complex finale. Major spoilers. Editorial specificity: 87/100, a metadata-based fit index, NOT measured listening percentage. Original source: Chronicles of the Gatekeeper — Act 3 Episode 18 — Divide to Conquer. Publisher date: 2022-03-02. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Fri, 04 Dec 2026 20:00:00 GMT</pubDate>
+<itunes:episode>16</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://archive.org/download/heroes-s-3-a-3-e-18/HeroesS3A3E18.mp3" length="60232411" type="audio/mpeg" />
+</item>
+<item>
+<title>017 · audio/mpeg · Chronicles of the Gatekeeper Act III 19 — Triumph or Despair</title>
+<link>https://thehydianway.com/2022/03/09/chronicles-of-the-gatekeeper-act-3-episode-19-triumph-or-despair/</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:hydian:010</guid>
+<description>Published module third-act climactic resolution as played by another group. This is one possible outcome, never the guaranteed Charlie outcome. Major spoilers. Editorial specificity: 90/100, a metadata-based fit index, NOT measured listening percentage. Original source: Chronicles of the Gatekeeper — Act 3 Episode 19 — Triumph or Despair. Publisher date: 2022-03-09. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Thu, 03 Dec 2026 20:00:00 GMT</pubDate>
+<itunes:episode>17</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://archive.org/download/heroes-s-3-a-3-e-19/HeroesS3A3E19.mp3" length="47242657" type="audio/mpeg" />
+</item>
+<item>
+<title>018 · audio/mpeg · Chronicles of the Gatekeeper Act III 20 — Moving On</title>
+<link>https://thehydianway.com/2022/03/16/chronicles-of-the-gatekeeper-act-3-episode-20-moving-on/</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:hydian:011</guid>
+<description>Independent-party aftermath and consequences after Moraband; useful for planning how choices carry forward. Published campaign spoilers; no claim about Charlie&apos;s future. Editorial specificity: 84/100, a metadata-based fit index, NOT measured listening percentage. Original source: Chronicles of the Gatekeeper — Act 3 Episode 20 — Moving On. Publisher date: 2022-03-16. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Wed, 02 Dec 2026 20:00:00 GMT</pubDate>
+<itunes:episode>18</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://archive.org/download/heroes-s-3-a-3-e-20/HeroesS3A3E20.mp3" length="51638325" type="audio/mpeg" />
+</item>
+<item>
+<title>019 · audio/mpeg · Ancient Temple Secrets | SoloShot Force and Destiny 4×20</title>
+<link>https://fandible.com/soloshot-star-wars-force-and-destiny-episode-4x20/</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:general:095</guid>
+<description>FFG Force and Destiny actual play: investigation at an ancient temple with forgotten dangers. Midseason episode; useful for the feel of tactical exploration, not a Moraband visit. Editorial specificity: 81/100, a metadata-based fit index, NOT measured listening percentage. Original source: 25 · STAR WARS ACTUAL PLAY · [Fandible: SoloShot] SoloShot: Star Wars Force and Destiny, Episode 4×20. Publisher date: Thu, 23 Sep 2021 14:00:00 +0000. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Tue, 01 Dec 2026 20:00:00 GMT</pubDate>
+<itunes:episode>19</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://www.fandible.com/wp-content/uploads/PodcastMp3/Soloshot/Soloshot_084_SWFAD_S4_Ep20.mp3" length="109428916" type="audio/mpeg" />
+</item>
+<item>
+<title>020 · audio/mpeg · Darkness in the Temple | SoloShot Force and Destiny 4×21</title>
+<link>https://fandible.com/soloshot-star-wars-force-and-destiny-episode-4x21/</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:general:096</guid>
+<description>Follow-on FFG Force and Destiny play through an ancient temple and increasingly consequential choices. Listen after 4×20; set apart from canon. Editorial specificity: 81/100, a metadata-based fit index, NOT measured listening percentage. Original source: 26 · STAR WARS ACTUAL PLAY · [Fandible: SoloShot] SoloShot: Star Wars Force and Destiny, Episode 4×21. Publisher date: Thu, 07 Oct 2021 14:00:00 +0000. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Mon, 30 Nov 2026 20:00:00 GMT</pubDate>
+<itunes:episode>20</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://www.fandible.com/wp-content/uploads/PodcastMp3/Soloshot/Soloshot_085_SWFAD_S4_Ep21.mp3" length="90877975" type="audio/mpeg" />
+</item>
+<item>
+<title>021 · audio/mpeg · Ancient Religions Part 1 | Star Wars Path of Shadows</title>
+<link>https://creators.podcasts.com/podcast/star-wars-path-of-shadows-episode-000-c36349f03/episode/210694082</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:deep:016</guid>
+<description>FFG Star Wars actual play involving forgotten cults and religious traditions. Relevant to mystery and relic interpretation but episode 10 assumes preceding characters and story. Editorial specificity: 78/100, a metadata-based fit index, NOT measured listening percentage. Original source: 16 · MORABAND · Star Wars — Path of Shadows — Episode 10 Ancient Religions - Part 1. Publisher date: See original publisher episode page. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Sun, 29 Nov 2026 20:00:00 GMT</pubDate>
+<itunes:episode>21</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://awscdn.podcasts.com/Episode-10-Ancient-Religions-Part-1-354b.mp3" length="99562723" type="audio/mpeg" />
+</item>
+<item>
+<title>022 · audio/mpeg · Sith Artifact Hunt | 8bit Saga Old Republic 52</title>
+<link>https://audioboom.com/posts/7881782</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:general:091</guid>
+<description>Sith-aligned deception, regrouping and the approach to a forbidden artifact. Star Wars adventure with non-FFG mechanics and a long previous storyline. Editorial specificity: 75/100, a metadata-based fit index, NOT measured listening percentage. Original source: 21 · STAR WARS ACTUAL PLAY · [8bit Saga] Shadow of the Old Republic - Episode 52. Publisher date: Mon, 07 Jun 2021 03:00:00 +0000. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Sat, 28 Nov 2026 20:00:00 GMT</pubDate>
+<itunes:episode>22</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://audioboom.com/posts/7881782.mp3?modified=1623032111&amp;sid=4855872&amp;source=rss" length="44789047" type="audio/mpeg" />
+</item>
+<item>
+<title>023 · audio/mpeg · Forgotten Moon Temple | 8bit Saga Old Republic 53</title>
+<link>https://audioboom.com/posts/7907596</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:general:092</guid>
+<description>Direct temple-adventure analogue: searching for a Sith Gauntlet in an abandoned shrine on a forgotten moon. Sequel to episode 52; older lore motifs are inspiration, not Charlie events. Editorial specificity: 80/100, a metadata-based fit index, NOT measured listening percentage. Original source: 22 · STAR WARS ACTUAL PLAY · [8bit Saga] Shadow of the Old Republic - Episode 53. Publisher date: Mon, 19 Jul 2021 04:00:00 +0000. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Fri, 27 Nov 2026 20:00:00 GMT</pubDate>
+<itunes:episode>23</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://audioboom.com/posts/7907596.mp3?modified=1626666633&amp;sid=4855872&amp;source=rss" length="37895170" type="audio/mpeg" />
+</item>
+<item>
+<title>024 · audio/mpeg · Sith Empire Rivalries | Flight Risk Ghosts of the Past 14</title>
+<link>https://podcasters.spotify.com/pod/show/flight-risk-podcast/episodes/Ghosts-of-the-Past-Episode-14-e2dujcs</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:general:093</guid>
+<description>Jedi summons, betrayal and early Sith Empire politics. Useful for the motivations of Force-sensitive rivals; mid-arc actual play, not a new listener starting point. Editorial specificity: 73/100, a metadata-based fit index, NOT measured listening percentage. Original source: 23 · STAR WARS ACTUAL PLAY · [Flight Risk — Star Wars Actual Play] Ghosts of the Past Episode 14. Publisher date: Wed, 03 Jan 2024 17:38:00 GMT. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Thu, 26 Nov 2026 20:00:00 GMT</pubDate>
+<itunes:episode>24</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://anchor.fm/s/8ecae96c/podcast/play/80743260/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-3%2Fbd66d5cc-9860-ba37-ebe7-68804b4e32d5.mp3" length="33417507" type="audio/mpeg" />
+</item>
+<item>
+<title>025 · audio/mpeg · Sith Empire Secrets | Flight Risk Ghosts of the Past 15</title>
+<link>https://podcasters.spotify.com/pod/show/flight-risk-podcast/episodes/Ghosts-of-the-Past-Episode-15-e2e4org</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:general:094</guid>
+<description>Continuation of the Sith-era political mystery from the same actual-play party. Listen after episode 14, not as evidence of Charlie&apos;s campaign. Editorial specificity: 71/100, a metadata-based fit index, NOT measured listening percentage. Original source: 24 · STAR WARS ACTUAL PLAY · [Flight Risk — Star Wars Actual Play] Ghosts of the Past Episode 15. Publisher date: Mon, 08 Jan 2024 00:28:09 GMT. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Wed, 25 Nov 2026 20:00:00 GMT</pubDate>
+<itunes:episode>25</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://anchor.fm/s/8ecae96c/podcast/play/80945456/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-8%2F63090199-010f-94d8-8bf0-b7e63a48edc7.mp3" length="37045393" type="audio/mpeg" />
+</item>
+<item>
+<title>026 · audio/mpeg · Impossible Jedi Investigation | Nastygram Dreamscapes 1</title>
+<link>https://nastygram.libsyn.com/star-wars-dreamscapes-ep-1-field-of-view-star-wars-d6</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:general:002</guid>
+<description>Star Wars D6 actual play from the beginning of a mystery arc with disappearances and unreliable evidence. Useful example of reveal cadence and player investigation, not specifically Moraband. Editorial specificity: 73/100, a metadata-based fit index, NOT measured listening percentage. Original source: 02 • ACTUAL_PLAY · [Nastygram — Dreamscapes] Star Wars: Dreamscapes - Ep 1. Field of View (Star Wars d6). Publisher date: Tue, 28 Oct 2025 05:00:00 +0000. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Tue, 24 Nov 2026 20:00:00 GMT</pubDate>
+<itunes:episode>26</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://traffic.libsyn.com/secure/nastygram/Star_Wars_Dreamscapes_-_Field_of_View.mp3?dest-id=2773544" length="80591677" type="audio/mpeg" />
+</item>
+<item>
+<title>027 · audio/mpeg · The Impossible | Nastygram Dreamscapes 2</title>
+<link>https://nastygram.libsyn.com/star-wars-dreamscapes-the-impossible-star-wars-d6</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:general:046</guid>
+<description>The follow-on D6 Force mystery adds murder and disappearances. Better with episode 1 for continuity; good alternative when actual-player investigative technique matters. Editorial specificity: 71/100, a metadata-based fit index, NOT measured listening percentage. Original source: 46 • STORY • [Nastygram — Dreamscapes] Star Wars: Dreamscapes - Ep 2. The Impossible (Star Wars d6). Publisher date: Tue, 11 Nov 2025 06:00:00 +0000. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Mon, 23 Nov 2026 20:00:00 GMT</pubDate>
+<itunes:episode>27</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://traffic.libsyn.com/secure/nastygram/Star_Wars_Dreamscapes_-_The_Impossible_v3.mp3?dest-id=2773544" length="75802021" type="audio/mpeg" />
+</item>
+<item>
+<title>028 · audio/mpeg · Old Republic Loyalties | Legacy Audio Drama 1 — Family</title>
+<link>https://talesoftheforgotten.com/</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:deep:019</guid>
+<description>Short scripted Star Wars fiction about Jedi traditions, loyalties and relationships. Atmospheric and character-focused; fictional fan-drama, not a tabletop recording or established canon. Editorial specificity: 68/100, a metadata-based fit index, NOT measured listening percentage. Original source: 19 · MORABAND · Legacy: A Star Wars Audio Drama — Episode One: Family. Publisher date: See original publisher episode page. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Sun, 22 Nov 2026 20:00:00 GMT</pubDate>
+<itunes:episode>28</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://audio3.redcircle.com/episodes/6a238657-7953-4865-9ca7-a277de039ac8/stream.mp3" length="26309694" type="audio/mpeg" />
+</item>
+<item>
+<title>029 · audio/mpeg · The Fall | Legacy Audio Drama 2</title>
+<link>https://talesoftheforgotten.com/</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:deep:020</guid>
+<description>Scripted sequel about the consequences of forbidden power and difficult relationships. Follow chapter 1; thematic but not directly located on Moraband. Editorial specificity: 67/100, a metadata-based fit index, NOT measured listening percentage. Original source: 20 · MORABAND · Legacy: A Star Wars Audio Drama — Episode Two: The Fall. Publisher date: See original publisher episode page. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Sat, 21 Nov 2026 20:00:00 GMT</pubDate>
+<itunes:episode>29</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://audio3.redcircle.com/episodes/4c9963db-e706-4b03-a9b6-559dd6b6fbc6/stream.mp3" length="26005002" type="audio/mpeg" />
+</item>
+<item>
+<title>030 · audio/mpeg · Gradient Descent 01 | Abandoned AI Facility</title>
+<link>https://podcasters.spotify.com/pod/show/3d6dtl/episodes/Mothership-Gradient-Descent-Ep-01---Sci-Fi-Horror-RPG--Thalassophobia-e370vvh</link>
+<guid isPermaLink="false">urn:charlie-moraband:20261220:deep:001</guid>
+<description>One deliberately small Shard Moon-to-Moraband transition: Mothership actual play about a facility managed by an AI and humans navigating a compromised installation. Cross-genre mood/scene reference, not Star Wars lore or events in Charlie&apos;s campaign. Editorial specificity: 64/100, a metadata-based fit index, NOT measured listening percentage. Original source: 01 · SHARD MOON · 3d6 Down The Line — Mothership: Gradient Descent Ep 01 - Sci-Fi Horror RPG | Thalassophobia. Publisher date: See original publisher episode page. This is an unofficial curated index: audio remains copyright of its original creator and is served directly from the original enclosure. Ranks and date markers reflect listening order, not original release dates.</description>
+<pubDate>Fri, 20 Nov 2026 20:00:00 GMT</pubDate>
+<itunes:episode>30</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<enclosure url="https://traffic.megaphone.fm/APO9299250123.mp3" length="130343915" type="audio/mpeg" />
+</item>
+</channel></rss>
