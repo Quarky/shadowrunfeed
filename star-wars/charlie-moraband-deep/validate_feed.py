@@ -162,12 +162,13 @@ def request(url, method, timeout):
 def media_probe(index, item, timeout):
     url = item.find("enclosure").get("url")
     errs = []
-    for method in ("HEAD", "GET"):
+    # Actually open bounded media bytes first; HEAD-only is a lower-confidence fallback.
+    for method in ("GET", "HEAD"):
         try:
             r = request(url, method, timeout)
             if r["status"] in (200, 206) and ("audio/" in r["content_type"] or
                                               "application/octet-stream" in r["content_type"]):
-                return {"index": index, "ok": True, **r}
+                return {"index": index, "ok": True, **r, "media_bytes_probed": method == "GET", "declared_partial_range": method == "GET" and r["status"] == 206}
             errs.append(f"{method}: suspicious status/content-type {r}")
         except Exception as exc:
             errs.append(f"{method}: {type(exc).__name__} {str(exc)[:160]}")
@@ -183,6 +184,9 @@ def run_live(do_media, do_cdn, timeout):
                                    enumerate(rows, 1)))
         out["media"] = {"ok_count": sum(p["ok"] for p in probes),
                         "failed_count": sum(not p["ok"] for p in probes),
+                        "byte_get_count": sum(p.get("media_bytes_probed", False) for p in probes),
+                        "byte_range_206_count": sum(p.get("declared_partial_range", False) for p in probes),
+                        "header_only_count": sum(p["ok"] and not p.get("media_bytes_probed", False) for p in probes),
                         "results": probes}
     if do_cdn:
         mirrors = [SELF, CDN, CDN.replace("cdn.jsdelivr.net", "fastly.jsdelivr.net"),
