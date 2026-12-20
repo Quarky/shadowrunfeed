@@ -26,7 +26,7 @@ DISCOVERY = REPO / "star-wars" / "deep-match-v2-discovery.json"
 NEW_SOURCE_EVIDENCE = HERE / "source-evidence.json"
 OPML = HERE / "subscribe.opml"
 SELF = "https://raw.githubusercontent.com/Quarky/shadowrunfeed/main/star-wars/charlie-moraband-deep/feed.xml"
-CDN = "https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@main/star-wars/charlie-moraband-deep/feed.xml"
+CDN = "https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@13544b5a5e708f14ec7225d59c01838a1867c7a1/star-wars/charlie-moraband-deep/feed.xml"
 ITUNES = "{http://www.itunes.com/dtds/podcast-1.0.dtd}"
 ATOM = "{http://www.w3.org/2005/Atom}"
 
