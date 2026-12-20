@@ -97,7 +97,7 @@ def check_local():
         for key in ("url", "length", "type"):
             assert new_attrs[key] == old.attrib[key], f"original Hydian {key} modified"
     assert "Korriban" in episodes[0].findtext("title")
-    assert episodes[-1].findtext("title").startswith("030 · SHARD MOON TRANSITION")
+    assert episodes[-1].findtext("title").startswith("042 · SHARD MOON TRANSITION")
     entry = next(x for x in json.loads(DISCOVERY.read_text())["candidates"]
                  if x["title"] == "121: Korriban & the Jedi Enclave (KOTOR II 12)")
     assert episodes[4].find("enclosure").get("url") == entry["publisher_enclosure_url"]
