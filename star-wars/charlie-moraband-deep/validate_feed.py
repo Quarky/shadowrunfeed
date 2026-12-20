@@ -23,6 +23,7 @@ REPO = HERE.parents[1]
 RSS = HERE / "feed.xml"
 PUBLISHERS = REPO / "moraband" / "feed.xml"
 DISCOVERY = REPO / "star-wars" / "deep-match-v2-discovery.json"
+NEW_SOURCE_EVIDENCE = HERE / "source-evidence.json"
 SELF = "https://raw.githubusercontent.com/Quarky/shadowrunfeed/main/star-wars/charlie-moraband-deep/feed.xml"
 CDN = "https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@main/star-wars/charlie-moraband-deep/feed.xml"
 ITUNES = "{http://www.itunes.com/dtds/podcast-1.0.dtd}"
@@ -98,6 +99,28 @@ def check_local():
             assert new_attrs[key] == old.attrib[key], f"original Hydian {key} modified"
     assert "Korriban" in episodes[0].findtext("title")
     assert episodes[-1].findtext("title").startswith("042 · SHARD MOON TRANSITION")
+    # Publisher-origin GUIDs remain separately recorded in the source-evidence ledger
+    # even though this independent listening feed uses stable curation GUIDs.
+    evidence = json.loads(NEW_SOURCE_EVIDENCE.read_text())
+    assert evidence["newly_included_original_source_episodes"] == 16
+    assert evidence["original_source_rss_records_matched"] == 18
+    assert evidence["original_source_catalog_sources"] == 10
+    assert len(evidence["selected"]) == 16
+    assert len(evidence["excluded"]) == 2
+    included = {row["selected_rank"]: row for row in evidence["selected"]}
+    assert len(included) == 16
+    assert all(1 <= i <= len(episodes) for i in included)
+    assert all(row["source_original_guid"] and row["original_title"]
+               and row["source_rss"].startswith("https://")
+               and row["publisher_date"] for row in included.values())
+    for rank, record in included.items():
+        rss_item = episodes[rank - 1]
+        source_enc = rss_item.find("enclosure")
+        assert source_enc.get("url") == record["enclosure_url"], f"source URL changed at rank {rank}"
+        assert int(source_enc.get("length")) == record["enclosure_bytes"], f"source bytes changed at rank {rank}"
+        assert source_enc.get("type") == record["mime_type"], f"source MIME changed at rank {rank}"
+        assert record["original_title"] in rss_item.findtext("description", ""), f"source original title missing at rank {rank}"
+        assert record["publisher_date"] in rss_item.findtext("description", ""), f"source original date missing at rank {rank}"
     entry = next(x for x in json.loads(DISCOVERY.read_text())["candidates"]
                  if x["title"] == "121: Korriban & the Jedi Enclave (KOTOR II 12)")
     assert episodes[4].find("enclosure").get("url") == entry["publisher_enclosure_url"]
