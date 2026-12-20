@@ -1,0 +1,36 @@
+name: Verify Charlie Moraband Deep Listening RSS
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "star-wars/charlie-moraband-deep/**"
+      - ".github/workflows/verify-charlie-moraband.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-charlie-moraband-rss
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install lightweight podcast parser
+        run: python3 -m pip install --disable-pip-version-check --quiet feedparser
+      - name: Strict offline check: identities, story order, original archive parity
+        run: python3 star-wars/charlie-moraband-deep/validate_feed.py --json-report /tmp/charlie-moraband-local.json
+      - name: Public RSS URL and bounded publisher media tests (read-only)
+        run: python3 star-wars/charlie-moraband-deep/validate_feed.py --check-cdn --probe-media --json-report /tmp/charlie-moraband-live.json
+      - name: Preserve test results for inspection
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: charlie-moraband-feed-validation
+          path: /tmp/charlie-moraband-*.json
+          if-no-files-found: warn
