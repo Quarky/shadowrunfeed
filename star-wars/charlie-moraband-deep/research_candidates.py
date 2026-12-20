@@ -28,11 +28,13 @@ TARGETS = [
     (1470660666, ["The Clone Wars S6E13 - Sacrifice"]),
     (1676984506, ["Korriban, Lehon, and the Star Forge"]),
     (1484270010, ["Episode 1061 - Darth Bane", "Episode 1052 - Darth Bane", "Episode 1091 - Darth Bane"]),
+    (1497155655, ["Sith Purebloods: Ethnogenesis and Genocide", "The Horrors of a Sith Tomb", "Tales of the Jedi: Fall of the Sith Empire"]),
 ]
 MANUAL_RSS = {
     701522934: "https://feeds.soundcloud.com/users/soundcloud:users:34669874/sounds.rss",
     1585529651: "https://feeds.buzzsprout.com/1908431.rss",
     1484270010: "https://podcaststardust.libsyn.com/rss",
+    1497155655: "https://anchor.fm/s/130ff394/podcast/rss",
 }
 AGENT = "AppleCoreMedia/1.0.0 (Compatible; podcast episode source verification)"
 
