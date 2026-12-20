@@ -42,7 +42,7 @@ def itemlist(payload):
 def check_local():
     source = RSS.read_bytes()
     ch, episodes = itemlist(source)
-    assert len(episodes) == 42, f"expected 42, got {len(episodes)}"
+    assert len(episodes) == 46, f"expected 46, got {len(episodes)}"
     assert ch.find(ITUNES + "image") is not None, "missing podcast cover"
     link = ch.find(ATOM + "link")
     assert link is not None and link.attrib.get("href") == SELF, "wrong feed self link"
@@ -80,22 +80,22 @@ def check_local():
         dates.append(pd.astimezone(timezone.utc))
         if "Chronicles of the Gatekeeper Act III" in title:
             hydian.append((index, enc.attrib))
-    assert roles == {"LORE": 13, "ACTUAL PLAY": 25, "STORY": 3, "SHARD MOON TRANSITION": 1}, roles
+    assert roles == {"LORE": 17, "ACTUAL PLAY": 25, "STORY": 3, "SHARD MOON TRANSITION": 1}, roles
     assert ch.find(ITUNES + "explicit").text == "yes", "source podcast includes explicit content; never advertise as clean"
     podcatcher_import = ET.fromstring(OPML.read_bytes())
     assert podcatcher_import.tag == "opml" and podcatcher_import.get("version") == "2.0"
     outlines = podcatcher_import.findall("./body/outline")
     assert len(outlines) == 1, "OPML must add exactly one new campaign feed"
     assert outlines[0].get("type") == "rss" and outlines[0].get("xmlUrl") == SELF
-    assert all(episodes[i].findtext("title", "").startswith(str(i+1).zfill(3)+" · LORE · ") for i in range(13)), "dense lore must occupy first 13 positions"
-    assert "Artifact of Vengeance" in episodes[13].findtext("title", ""), "Moraband holocron audio drama not featured"
-    assert "Tombstone Blues" in episodes[14].findtext("title", ""), "Sith graveyard and clone bridge actual play not featured"
-    assert [i for i, e in enumerate(episodes, 1) if "Skeleton Crew" in e.findtext("title", "")] == list(range(28, 35)), "Seven Skeleton Crew Korriban episodes must remain contiguous"
+    assert all(episodes[i].findtext("title", "").startswith(str(i+1).zfill(3)+" · LORE · ") for i in range(17)), "dense lore must occupy first 17 positions"
+    assert "Artifact of Vengeance" in episodes[17].findtext("title", ""), "Moraband holocron audio drama not featured"
+    assert "Tombstone Blues" in episodes[18].findtext("title", ""), "Sith graveyard and clone bridge actual play not featured"
+    assert [i for i, e in enumerate(episodes, 1) if "Skeleton Crew" in e.findtext("title", "")] == list(range(32, 39)), "Seven Skeleton Crew Korriban episodes must remain contiguous"
     assert len({e.find("enclosure").get("url") for e in episodes}) == len(episodes), "source duplicates"
     assert len([e for e in episodes if " SHARD MOON TRANSITION · " in e.findtext("title", "")]) == 1, "too much Shard Moon"
     assert dates == sorted(dates, reverse=True), "rank dates not descending"
     assert len(hydian) == 11, f"Hydian arc count {len(hydian)}"
-    assert [i for i, _ in hydian] == list(range(17, 28)), "Hydian arc broken/in wrong order"
+    assert [i for i, _ in hydian] == list(range(21, 32)), "Hydian arc broken/in wrong order"
     _, original = itemlist(PUBLISHERS.read_bytes())
     assert len(original) == 11
     for source_episode, (_, new_attrs) in zip(original, hydian):
@@ -104,17 +104,17 @@ def check_local():
         for key in ("url", "length", "type"):
             assert new_attrs[key] == old.attrib[key], f"original Hydian {key} modified"
     assert "Korriban" in episodes[0].findtext("title")
-    assert episodes[-1].findtext("title").startswith("042 · SHARD MOON TRANSITION")
+    assert episodes[-1].findtext("title").startswith("046 · SHARD MOON TRANSITION")
     # Publisher-origin GUIDs remain separately recorded in the source-evidence ledger
     # even though this independent listening feed uses stable curation GUIDs.
     evidence = json.loads(NEW_SOURCE_EVIDENCE.read_text())
-    assert evidence["newly_included_original_source_episodes"] == 16
-    assert evidence["original_source_rss_records_matched"] == 18
-    assert evidence["original_source_catalog_sources"] == 10
-    assert len(evidence["selected"]) == 16
-    assert len(evidence["excluded"]) == 2
+    assert evidence["newly_included_original_source_episodes"] == 20
+    assert evidence["original_source_rss_records_matched"] == 24
+    assert evidence["original_source_catalog_sources"] == 12
+    assert len(evidence["selected"]) == 20
+    assert len(evidence["excluded"]) == 4
     included = {row["selected_rank"]: row for row in evidence["selected"]}
-    assert len(included) == 16
+    assert len(included) == 20
     assert all(1 <= i <= len(episodes) for i in included)
     assert all(row["source_original_guid"] and row["original_title"]
                and row["source_rss"].startswith("https://")
@@ -129,8 +129,8 @@ def check_local():
         assert record["publisher_date"] in rss_item.findtext("description", ""), f"source original date missing at rank {rank}"
     entry = next(x for x in json.loads(DISCOVERY.read_text())["candidates"]
                  if x["title"] == "121: Korriban & the Jedi Enclave (KOTOR II 12)")
-    assert episodes[4].find("enclosure").get("url") == entry["publisher_enclosure_url"]
-    assert episodes[4].find("enclosure").get("length") == str(entry["declared_bytes"])
+    assert episodes[8].find("enclosure").get("url") == entry["publisher_enclosure_url"]
+    assert episodes[8].find("enclosure").get("length") == str(entry["declared_bytes"])
     try:
         import feedparser
     except ImportError:
@@ -138,7 +138,7 @@ def check_local():
     else:
         f = feedparser.parse(source)
         assert not f.bozo, f.bozo_exception
-        assert len(f.entries) == 42
+        assert len(f.entries) == 46
     return {"offline": "PASS", "rss_bytes": len(source), "episode_count": len(episodes),
             "roles": dict(roles), "hydian_exact_original_media_count": len(hydian),
             "original_feed_changed": False,
