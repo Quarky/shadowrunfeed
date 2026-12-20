@@ -40,7 +40,7 @@ def itemlist(payload):
 def check_local():
     source = RSS.read_bytes()
     ch, episodes = itemlist(source)
-    assert len(episodes) == 30, f"expected 30, got {len(episodes)}"
+    assert len(episodes) == 42, f"expected 42, got {len(episodes)}"
     assert ch.find(ITUNES + "image") is not None, "missing podcast cover"
     link = ch.find(ATOM + "link")
     assert link is not None and link.attrib.get("href") == SELF, "wrong feed self link"
@@ -78,10 +78,17 @@ def check_local():
         dates.append(pd.astimezone(timezone.utc))
         if "Chronicles of the Gatekeeper Act III" in title:
             hydian.append((index, enc.attrib))
-    assert roles == {"LORE": 6, "ACTUAL PLAY": 21, "STORY": 2, "SHARD MOON TRANSITION": 1}, roles
+    assert roles == {"LORE": 13, "ACTUAL PLAY": 25, "STORY": 3, "SHARD MOON TRANSITION": 1}, roles
+    assert ch.find(ITUNES + "explicit").text == "yes", "source podcast includes explicit content; never advertise as clean"
+    assert all(episodes[i].findtext("title", "").startswith(str(i+1).padStart(3, "0")+" · LORE · ") for i in range(13)), "dense lore must occupy first 13 positions"
+    assert "Artifact of Vengeance" in episodes[13].findtext("title", ""), "Moraband holocron audio drama not featured"
+    assert "Tombstone Blues" in episodes[14].findtext("title", ""), "Sith graveyard and clone bridge actual play not featured"
+    assert [i for i, e in enumerate(episodes, 1) if "Skeleton Crew" in e.findtext("title", "")] == list(range(28, 35)), "Seven Skeleton Crew Korriban episodes must remain contiguous"
+    assert len({e.find("enclosure").get("url") for e in episodes}) == len(episodes), "source duplicates"
+    assert len([e for e in episodes if " SHARD MOON TRANSITION · " in e.findtext("title", "")]) == 1, "too much Shard Moon"
     assert dates == sorted(dates, reverse=True), "rank dates not descending"
     assert len(hydian) == 11, f"Hydian arc count {len(hydian)}"
-    assert [i for i, _ in hydian] == list(range(8, 19)), "Hydian arc broken/in wrong order"
+    assert [i for i, _ in hydian] == list(range(17, 28)), "Hydian arc broken/in wrong order"
     _, original = itemlist(PUBLISHERS.read_bytes())
     assert len(original) == 11
     for source_episode, (_, new_attrs) in zip(original, hydian):
@@ -93,8 +100,8 @@ def check_local():
     assert episodes[-1].findtext("title").startswith("030 · SHARD MOON TRANSITION")
     entry = next(x for x in json.loads(DISCOVERY.read_text())["candidates"]
                  if x["title"] == "121: Korriban & the Jedi Enclave (KOTOR II 12)")
-    assert episodes[1].find("enclosure").get("url") == entry["publisher_enclosure_url"]
-    assert episodes[1].find("enclosure").get("length") == str(entry["declared_bytes"])
+    assert episodes[4].find("enclosure").get("url") == entry["publisher_enclosure_url"]
+    assert episodes[4].find("enclosure").get("length") == str(entry["declared_bytes"])
     try:
         import feedparser
     except ImportError:
@@ -102,7 +109,7 @@ def check_local():
     else:
         f = feedparser.parse(source)
         assert not f.bozo, f.bozo_exception
-        assert len(f.entries) == 30
+        assert len(f.entries) == 42
     return {"offline": "PASS", "rss_bytes": len(source), "episode_count": len(episodes),
             "roles": dict(roles), "hydian_exact_original_media_count": len(hydian),
             "original_feed_changed": False,
