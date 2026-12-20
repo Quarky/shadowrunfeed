@@ -26,6 +26,22 @@
 
 Every entry has a unique curation GUID and the publisher's actual original audio enclosure, media length, source title, episode link, publication date in description and clear role. RSS item `pubDate` fields are **artificial descending rank markers** so podcast apps that sort newest first present the most relevant information first. `pubDate` is never an assertion of the true recorded/release date; real original publisher dates are in item descriptions.
 
+### Charlie-specific listening map: most useful episodes by need
+
+The source adventure's Moraband chapter revolves around the Sith homeworld, ancient relics and tombs, a dark-side environment, a holocron-linked search for Suljo Warde, and the moral risk of drawing on forbidden knowledge. **That published outline is a reference for relevance, not a prediction of Charlie's future character actions.** The top-ranked lore avoids extensive unrelated season-long story material.
+
+| Relevant need | Best source ranks | Why |
+|---|---|---|
+| **Immediate planetary briefing** | **001, 002, 003** | Original planet history, physical landscape, Sith Academy and tomb environment; start here for the densest background. |
+| **Dark-side setting, Sith hauntings, temptation** | **004, 005, 006, 008, 010** | Early Sith origins, ancient archives, Bane and Valley of the Dark Lords, tomb spirits, Sith folklore. |
+| **Official on-screen Moraband / Darth Bane** | **007** | Discussion of Yoda's pilgrimage, Sith magick, the Rule of Two and dark-side Force encounters; canonical TV inspiration as distinct from Legends. |
+| **Ancient tomb layouts, travel hazards, player tactics** | **032–038**, especially **035–038** | Seven *Skeleton Crew* sessions on Korriban progress from Dreshdae into the Valley and Ajunta Pall's tomb. |
+| **How another FFG group handled the same module** | **021–031** | Direct *Chronicles of the Gatekeeper* Moraband third act; **major module spoilers**, one group's choices only. |
+| **Holocron and Sith-palace mood** | **018, 020** | Moraband holocron fiction plus on-world FFG actual-play dramatic material, not Charlie history. |
+| **The smallest Shard Moon bridge** | **019, 046** | #019 is primarily a Korriban actual play with cloning context; #046 is the **only** deliberately Shard Moon-adjacent cross-genre facility episode, last in feed. |
+
+**Fastest listening path for information density:** **001 → 002 → 003 → 004 → 006 → 007 → 008 → 018**. To avoid published-adventure spoilers, skip **021–031** until the group reaches Moraband. To study encounter pacing and narrative possibilities instead, follow the direct actual-play arc in its original consecutive order.
+
 ### Complete ranked source episodes
 
 | Rank | Publisher episode and role |
