@@ -24,6 +24,7 @@ RSS = HERE / "feed.xml"
 PUBLISHERS = REPO / "moraband" / "feed.xml"
 DISCOVERY = REPO / "star-wars" / "deep-match-v2-discovery.json"
 NEW_SOURCE_EVIDENCE = HERE / "source-evidence.json"
+OPML = HERE / "subscribe.opml"
 SELF = "https://raw.githubusercontent.com/Quarky/shadowrunfeed/main/star-wars/charlie-moraband-deep/feed.xml"
 CDN = "https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@main/star-wars/charlie-moraband-deep/feed.xml"
 ITUNES = "{http://www.itunes.com/dtds/podcast-1.0.dtd}"
@@ -81,6 +82,11 @@ def check_local():
             hydian.append((index, enc.attrib))
     assert roles == {"LORE": 13, "ACTUAL PLAY": 25, "STORY": 3, "SHARD MOON TRANSITION": 1}, roles
     assert ch.find(ITUNES + "explicit").text == "yes", "source podcast includes explicit content; never advertise as clean"
+    podcatcher_import = ET.fromstring(OPML.read_bytes())
+    assert podcatcher_import.tag == "opml" and podcatcher_import.get("version") == "2.0"
+    outlines = podcatcher_import.findall("./body/outline")
+    assert len(outlines) == 1, "OPML must add exactly one new campaign feed"
+    assert outlines[0].get("type") == "rss" and outlines[0].get("xmlUrl") == SELF
     assert all(episodes[i].findtext("title", "").startswith(str(i+1).zfill(3)+" · LORE · ") for i in range(13)), "dense lore must occupy first 13 positions"
     assert "Artifact of Vengeance" in episodes[13].findtext("title", ""), "Moraband holocron audio drama not featured"
     assert "Tombstone Blues" in episodes[14].findtext("title", ""), "Sith graveyard and clone bridge actual play not featured"
