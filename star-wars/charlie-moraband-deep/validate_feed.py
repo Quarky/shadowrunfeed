@@ -218,5 +218,6 @@ if __name__ == "__main__":
     print(json.dumps(report, ensure_ascii=False, indent=2))
     if args.json_report:
         Path(args.json_report).write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
-    if args.check_cdn and not any(x.get("guid_list_matches") for x in report["cdn"]):
-        sys.exit("WARNING: none of the public URLs validated; see report; check CDN/cache before claiming public playback")
+    if args.check_cdn and not all(x.get("guid_list_matches") for x in report["cdn"]):
+        bad = [x.get("url") for x in report["cdn"] if not x.get("guid_list_matches")]
+        sys.exit(f"FAIL: stale or inaccessible public RSS mirrors: {bad}; primary alone is not sufficient")
