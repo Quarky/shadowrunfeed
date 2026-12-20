@@ -1,9 +1,9 @@
 {
   "edition": "2026-12-20-charlie-moraband-deep",
-  "original_source_catalog_sources": 10,
-  "original_source_rss_records_matched": 18,
-  "newly_included_original_source_episodes": 16,
-  "metadata_provenance": "Exact original publisher RSS episode title, GUID, pubDate, source enclosure URL, MIME type and declared byte size collected by read-only research_candidates.py on 2026-12-20; no original audio rehosted. Separate HTTPS HEAD/Range player accessibility tested via verify-charlie-moraband.yml.",
+  "original_source_catalog_sources": 12,
+  "original_source_rss_records_matched": 24,
+  "newly_included_original_source_episodes": 20,
+  "metadata_provenance": "Original publisher RSS title/GUID/date/source enclosure/MIME/declared byte length. Retrieved read-only by research_candidates.py on 2026-12-20. Exact unique enclosure identities match independently published 46-episode RSS.",
   "full_transcript_coverage": "not_asserted",
   "publisher_media_full_playback": "not_asserted",
   "evidence_level": "publisher_original_rss_metadata_plus_independent_partial_http_probe",
@@ -33,6 +33,42 @@
       "selected_rank": 2
     },
     {
+      "source_name": "Unlock the Knowledge",
+      "source_rss": "https://anchor.fm/s/130ff394/podcast/rss",
+      "source_original_guid": "f36d01fa-af48-4e94-b44f-38bef2f66f4d",
+      "original_title": "Sith Purebloods: Ethnogenesis and Genocide",
+      "publisher_link": "https://podcasters.spotify.com/pod/show/lorddagovere/episodes/Sith-Purebloods-Ethnogenesis-and-Genocide-e2vjfua",
+      "publisher_date": "Mon, 03 Mar 2025 01:00:00 GMT",
+      "enclosure_url": "https://anchor.fm/s/130ff394/podcast/play/99253642/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-2%2Fa2ad2f81-f3b1-4937-57c7-48074facaa25.mp3",
+      "enclosure_bytes": 55321529,
+      "mime_type": "audio/mpeg",
+      "selected_rank": 4
+    },
+    {
+      "source_name": "Podcast Stardust",
+      "source_rss": "https://podcaststardust.libsyn.com/rss",
+      "source_original_guid": "276b6792-ee20-4846-97bf-a7f00dfa07fc",
+      "original_title": "Episode 1052 - Darth Bane: Path of Destruction - Chapters 16-17",
+      "publisher_link": "https://podcaststardust.libsyn.com/episode-1052-darth-bane-path-of-destruction-chapters-16-17",
+      "publisher_date": "Wed, 01 Jul 2026 11:00:00 +0000",
+      "enclosure_url": "https://traffic.libsyn.com/secure/podcaststardust/PS_1052_Darth_Bane_Part_6.mp3?dest-id=1632293",
+      "enclosure_bytes": 51178852,
+      "mime_type": "audio/mpeg",
+      "selected_rank": 5
+    },
+    {
+      "source_name": "Podcast Stardust",
+      "source_rss": "https://podcaststardust.libsyn.com/rss",
+      "source_original_guid": "c8998447-cd1d-4be2-af26-e5e7d7839d2a",
+      "original_title": "Episode 1061 - Darth Bane: Path of Destruction - Chapters 18-19",
+      "publisher_link": "https://podcaststardust.libsyn.com/episode-1061-darth-bane-path-of-destruction-chapters-18-19",
+      "publisher_date": "Wed, 22 Jul 2026 11:00:00 +0000",
+      "enclosure_url": "https://traffic.libsyn.com/secure/podcaststardust/PS_1061_Darth_Bane_Chapters_18-19.mp3?dest-id=1632293",
+      "enclosure_bytes": 42023807,
+      "mime_type": "audio/mpeg",
+      "selected_rank": 6
+    },
+    {
       "source_name": "Genuine Chit-Chat",
       "source_rss": "https://feed.podbean.com/genuinechitchat/feed.xml",
       "source_original_guid": "genuinechitchat.podbean.com/e26aa80b-7421-3188-bda4-c93978940534",
@@ -42,7 +78,19 @@
       "enclosure_url": "https://mcdn.podbean.com/mf/web/nu5pretx2dmfcqss/CWC_S6P4_Finishedb35p4.mp3",
       "enclosure_bytes": 109061652,
       "mime_type": "audio/mpeg",
-      "selected_rank": 4
+      "selected_rank": 7
+    },
+    {
+      "source_name": "Unlock the Knowledge",
+      "source_rss": "https://anchor.fm/s/130ff394/podcast/rss",
+      "source_original_guid": "224cfe9f-1636-4426-9e7a-f4c9e5af1a6c",
+      "original_title": "Unlock The Knowledge: The Horrors of a Sith Tomb",
+      "publisher_link": "https://podcasters.spotify.com/pod/show/lorddagovere/episodes/Unlock-The-Knowledge-The-Horrors-of-a-Sith-Tomb-e18u2bb",
+      "publisher_date": "Mon, 18 Oct 2021 00:00:00 GMT",
+      "enclosure_url": "https://anchor.fm/s/130ff394/podcast/play/41928491/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-9-17%2F402ce126-4027-db6b-6969-cd56951fce3f.mp3",
+      "enclosure_bytes": 70013068,
+      "mime_type": "audio/mpeg",
+      "selected_rank": 8
     },
     {
       "source_name": "Star Wars Galactic Archive’s",
@@ -54,7 +102,7 @@
       "enclosure_url": "https://anchor.fm/s/e86ecf24/podcast/play/80777409/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-0-3%2Fdbdd5352-d9dc-d516-dbdc-e140fb49217c.mp3",
       "enclosure_bytes": 59477390,
       "mime_type": "audio/mpeg",
-      "selected_rank": 7
+      "selected_rank": 11
     },
     {
       "source_name": "Talk about Tatooine",
@@ -66,7 +114,7 @@
       "enclosure_url": "https://anchor.fm/s/baf8b154/podcast/play/110923785/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-9%2F412138270-44100-2-fbde68d88f19e.mp3",
       "enclosure_bytes": 50480273,
       "mime_type": "audio/mpeg",
-      "selected_rank": 8
+      "selected_rank": 12
     },
     {
       "source_name": "Can Mayonnaise Kill a Jedi?",
@@ -78,7 +126,7 @@
       "enclosure_url": "https://content.rss.com/episodes/78757/1866452/9249d095f56243d7a13ea8ef366c714f/2025_01_27_01_34_34_319b7571-e7cd-4334-a47b-72012fdf2a23.mp3",
       "enclosure_bytes": 84775686,
       "mime_type": "audio/mpeg",
-      "selected_rank": 9
+      "selected_rank": 13
     },
     {
       "source_name": "Ahch-To Radio: A Star Wars Podcast",
@@ -90,7 +138,7 @@
       "enclosure_url": "https://anchor.fm/s/98745e8/podcast/play/21557988/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-9-23%2F121484666-44100-2-3bc3f7148f7ba.m4a",
       "enclosure_bytes": 49411951,
       "mime_type": "audio/x-m4a",
-      "selected_rank": 13
+      "selected_rank": 17
     },
     {
       "source_name": "HoloNet Audio",
@@ -102,7 +150,7 @@
       "enclosure_url": "https://feeds.soundcloud.com/stream/2148725004-the-brutal-one-artifact-of-vengeance.mp3",
       "enclosure_bytes": 35971648,
       "mime_type": "audio/mpeg",
-      "selected_rank": 14
+      "selected_rank": 18
     },
     {
       "source_name": "Empire Wreckers",
@@ -114,7 +162,7 @@
       "enclosure_url": "https://www.buzzsprout.com/141856/episodes/1017235-s03e07-tombstone-blues.mp3",
       "enclosure_bytes": 42090347,
       "mime_type": "audio/mpeg",
-      "selected_rank": 15
+      "selected_rank": 19
     },
     {
       "source_name": "The Skeleton Crew",
@@ -126,7 +174,7 @@
       "enclosure_url": "https://anchor.fm/s/d879fd78/podcast/play/62885448/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-30%2F305383306-44100-2-3aa6a6aaec1af4b7.mp3",
       "enclosure_bytes": 32188885,
       "mime_type": "audio/mpeg",
-      "selected_rank": 28
+      "selected_rank": 32
     },
     {
       "source_name": "The Skeleton Crew",
@@ -138,7 +186,7 @@
       "enclosure_url": "https://anchor.fm/s/d879fd78/podcast/play/62885476/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-30%2F305383380-44100-2-e305f21ab08f13b9.mp3",
       "enclosure_bytes": 34197574,
       "mime_type": "audio/mpeg",
-      "selected_rank": 29
+      "selected_rank": 33
     },
     {
       "source_name": "The Skeleton Crew",
@@ -150,7 +198,7 @@
       "enclosure_url": "https://anchor.fm/s/d879fd78/podcast/play/62885528/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-30%2F305383444-44100-2-2d182b2137bbc13d.mp3",
       "enclosure_bytes": 42860405,
       "mime_type": "audio/mpeg",
-      "selected_rank": 30
+      "selected_rank": 34
     },
     {
       "source_name": "The Skeleton Crew",
@@ -162,7 +210,7 @@
       "enclosure_url": "https://anchor.fm/s/d879fd78/podcast/play/62885455/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-30%2F305383319-44100-2-51b162075270fdb2.mp3",
       "enclosure_bytes": 44547246,
       "mime_type": "audio/mpeg",
-      "selected_rank": 31
+      "selected_rank": 35
     },
     {
       "source_name": "The Skeleton Crew",
@@ -174,7 +222,7 @@
       "enclosure_url": "https://anchor.fm/s/d879fd78/podcast/play/62885546/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-30%2F305383469-44100-2-8f9408fe332ab5c9.mp3",
       "enclosure_bytes": 42540656,
       "mime_type": "audio/mpeg",
-      "selected_rank": 32
+      "selected_rank": 36
     },
     {
       "source_name": "The Skeleton Crew",
@@ -186,7 +234,7 @@
       "enclosure_url": "https://anchor.fm/s/d879fd78/podcast/play/62885472/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-30%2F305383375-44100-2-96e4befa3b0bd930.mp3",
       "enclosure_bytes": 33169708,
       "mime_type": "audio/mpeg",
-      "selected_rank": 33
+      "selected_rank": 37
     },
     {
       "source_name": "The Skeleton Crew",
@@ -198,7 +246,7 @@
       "enclosure_url": "https://anchor.fm/s/d879fd78/podcast/play/62885493/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-11-30%2F305383396-44100-2-a2d3ea536a4c10b7.mp3",
       "enclosure_bytes": 42693349,
       "mime_type": "audio/mpeg",
-      "selected_rank": 34
+      "selected_rank": 38
     }
   ],
   "excluded": [
@@ -213,7 +261,7 @@
       "enclosure_bytes": 55059044,
       "mime_type": "audio/x-m4a",
       "selected_rank": null,
-      "reason": "Excluded from ranked deep source feed because broader planet coverage or lighthearted rewatch gives less scenario-specific information density than selected episodes."
+      "reason": "Lower planet-specific information density, broader chronology or commentary; excluded from the high-specificity listening shortlist."
     },
     {
       "source_name": "Star Wars Total Rewatch",
@@ -226,7 +274,33 @@
       "enclosure_bytes": 22556937,
       "mime_type": "audio/x-m4a",
       "selected_rank": null,
-      "reason": "Excluded from ranked deep source feed because broader planet coverage or lighthearted rewatch gives less scenario-specific information density than selected episodes."
+      "reason": "Lower planet-specific information density, broader chronology or commentary; excluded from the high-specificity listening shortlist."
+    },
+    {
+      "source_name": "Podcast Stardust",
+      "source_rss": "https://podcaststardust.libsyn.com/rss",
+      "source_original_guid": "7ccd743e-032f-4050-95fd-2e12313cf71f",
+      "original_title": "Episode 1091 - Darth Bane: Path of Destruction - Chapters 22-23",
+      "publisher_link": "https://podcaststardust.libsyn.com/episode-1091-darth-bane-path-of-destruction-chapters-22-23",
+      "publisher_date": "Wed, 30 Sep 2026 11:00:00 +0000",
+      "enclosure_url": "https://traffic.libsyn.com/secure/podcaststardust/PS_1091_Darth_Bane_Part_9.mp3?dest-id=1632293",
+      "enclosure_bytes": 34270317,
+      "mime_type": "audio/mpeg",
+      "selected_rank": null,
+      "reason": "Lower planet-specific information density, broader chronology or commentary; excluded from the high-specificity listening shortlist."
+    },
+    {
+      "source_name": "Unlock the Knowledge",
+      "source_rss": "https://anchor.fm/s/130ff394/podcast/rss",
+      "source_original_guid": "b3b12655-288f-4f5e-a681-6717acec5033",
+      "original_title": "Tales of the Jedi: Fall of the Sith Empire",
+      "publisher_link": "https://podcasters.spotify.com/pod/show/lorddagovere/episodes/Tales-of-the-Jedi-Fall-of-the-Sith-Empire-e30hue5",
+      "publisher_date": "Mon, 24 Mar 2025 00:00:00 GMT",
+      "enclosure_url": "https://anchor.fm/s/130ff394/podcast/play/100251525/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-23%2F3e31251c-142a-0a4b-0aa7-f6bee4c893b3.mp3",
+      "enclosure_bytes": 76523592,
+      "mime_type": "audio/mpeg",
+      "selected_rank": null,
+      "reason": "Lower planet-specific information density, broader chronology or commentary; excluded from the high-specificity listening shortlist."
     }
   ]
 }
