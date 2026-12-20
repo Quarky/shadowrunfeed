@@ -27,10 +27,12 @@ TARGETS = [
     (1459562434, ["Cursed Star Wars Temples"]),
     (1470660666, ["The Clone Wars S6E13 - Sacrifice"]),
     (1676984506, ["Korriban, Lehon, and the Star Forge"]),
+    (1484270010, ["Episode 1061 - Darth Bane", "Episode 1052 - Darth Bane", "Episode 1091 - Darth Bane"]),
 ]
 MANUAL_RSS = {
     701522934: "https://feeds.soundcloud.com/users/soundcloud:users:34669874/sounds.rss",
     1585529651: "https://feeds.buzzsprout.com/1908431.rss",
+    1484270010: "https://podcaststardust.libsyn.com/rss",
 }
 AGENT = "AppleCoreMedia/1.0.0 (Compatible; podcast episode source verification)"
 
