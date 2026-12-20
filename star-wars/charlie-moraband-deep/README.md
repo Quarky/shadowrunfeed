@@ -111,6 +111,23 @@ The most direct new research items are:
 
 **Additional setting cross-references:** StarWars.com [Moraband Databank](https://www.starwars.com/databank/moraband) is official *The Clone Wars* canon; the SWTOR/KOTOR Korriban Academy and tomb material is **Legends**, not Charlie's transcript. The canon and Legends perspectives can be blended deliberately for GM inspiration but should not be mislabeled equivalent.
 
+### Last independent playback-delivery audit
+
+**Automated audit:** [GitHub Actions success, run 50692063433](https://github.com/Quarky/shadowrunfeed/actions/runs/50692063433), 20 December 2026 UTC. This is a source and delivery test, **not a podcast-player import or full listening test**.
+
+| Check | Measured result |
+|---|---|
+| XML/feedparser, 46 unique episode GUIDs, explicit flag and ranked item order | **PASS** |
+| 46 HTTPS publisher audio enclosures, two actual bytes requested from each | **46 / 46 HTTP 206 partial-content responses; 0 failures, 0 HEAD fallbacks** |
+| 11 Hydian actual-play MP3 enclosures unchanged from original Moraband RSS | **11 / 11 exact source metadata matches** |
+| 7 *Skeleton Crew* Korriban episodes in original I–VII sequence | **7 / 7 in order** |
+| Original publisher evidence for 20 newly curated episodes | **20 / 20 with exact source title, GUID, date, MIME, HTTPS URL and declared length** |
+| Four served public RSS URLs (GitHub Raw + three SHA-pinned jsDelivr regional mirrors) | **4 / 4 complete, each with matching 46-item GUID list** |
+| Shard Moon bridge share | **1 / 46 (2.17%)** |
+| Actual app subscription and uninterrupted full-episode decoding | **Not tested; no claim of completion** |
+
+**Cache note:** jsDelivr's old `@main` branch-alias paths briefly continued serving the previous 30-item version despite a purge. Backup URLs here are deliberately pinned to the immutable 46-item feed commit `13544b5a5e708f14ec7225d59c01838a1867c7a1`; these verified CDN snapshots **will not update if a later episode is added**. Use the main GitHub Raw URL in the OPML and at the top of this page for the updatable feed. RSS and OPML publication is separate from subscribing a physical device.
+
 ### Validation, original protection and limitations
 
 - [Independent machine validation](validate_feed.py) checks strict XML+feedparser, `46` unique episodes, positive publisher-declared bytes, HTTPS enclosure, stable GUID uniqueness, correct media MIME (MP3/M4A), explicit-content declaration, 17 opening lore episodes, all 11 Hydian recordings identical to [the pre-existing Moraband-only original](../../moraband/feed.xml) and 7 Skeleton Crew Korriban episodes in correct story order. Optional live probes HEAD then GET Range 0–1 bytes of all 42 publisher media and check GitHub raw + three jsDelivr regional public RSS endpoints.
