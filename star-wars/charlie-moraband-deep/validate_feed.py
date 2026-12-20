@@ -80,7 +80,7 @@ def check_local():
             hydian.append((index, enc.attrib))
     assert roles == {"LORE": 13, "ACTUAL PLAY": 25, "STORY": 3, "SHARD MOON TRANSITION": 1}, roles
     assert ch.find(ITUNES + "explicit").text == "yes", "source podcast includes explicit content; never advertise as clean"
-    assert all(episodes[i].findtext("title", "").startswith(str(i+1).padStart(3, "0")+" · LORE · ") for i in range(13)), "dense lore must occupy first 13 positions"
+    assert all(episodes[i].findtext("title", "").startswith(str(i+1).zfill(3)+" · LORE · ") for i in range(13)), "dense lore must occupy first 13 positions"
     assert "Artifact of Vengeance" in episodes[13].findtext("title", ""), "Moraband holocron audio drama not featured"
     assert "Tombstone Blues" in episodes[14].findtext("title", ""), "Sith graveyard and clone bridge actual play not featured"
     assert [i for i, e in enumerate(episodes, 1) if "Skeleton Crew" in e.findtext("title", "")] == list(range(28, 35)), "Seven Skeleton Crew Korriban episodes must remain contiguous"
