@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Charlie Campaign — Moraband Deep Research — one-feed subscription</title>
+    <dateCreated>Sun, 20 Dec 2026 22:57:00 GMT</dateCreated>
+    <ownerName>Independent Charlie Star Wars research curation</ownerName>
+  </head>
+  <body>
+    <outline text="Charlie Campaign — Moraband Deep Research" title="Charlie Campaign — Moraband Deep Research" type="rss"
+      xmlUrl="https://raw.githubusercontent.com/Quarky/shadowrunfeed/main/star-wars/charlie-moraband-deep/feed.xml"
+      htmlUrl="https://github.com/Quarky/shadowrunfeed/blob/main/star-wars/charlie-moraband-deep/README.md" />
+  </body>
+</opml>
