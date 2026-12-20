@@ -3,7 +3,7 @@
 
 **Subscribe:** https://raw.githubusercontent.com/Quarky/shadowrunfeed/main/star-wars/charlie-moraband-deep/feed.xml
 
-**CDN mirror:** https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@main/star-wars/charlie-moraband-deep/feed.xml
+**Immutable 46-episode CDN snapshot:** https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@13544b5a5e708f14ec7225d59c01838a1867c7a1/star-wars/charlie-moraband-deep/feed.xml (fixed 20 December 2026 edition, **not automatically updated**; subscribe using the GitHub Raw URL above to receive future changes).
 
 **One-feed OPML importer:** [subscribe.opml](subscribe.opml) — import this single subscription with an OPML-capable podcast app.
 
