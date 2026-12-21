@@ -12,11 +12,11 @@
     <itunes:category text="Leisure" />
     <atom:link href="https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@main/star-wars/respect-the-crit.xml" rel="self" type="application/rss+xml" />
     <image>
-      <url>https://megaphone.imgix.net/podcasts/0a8118dc-a5d4-11ef-9194-0393d1e9fecb/image/1ef9f541d0ed6d3ea00707834d6b1800.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</url>
+      <url>https://megaphone-images.spotifycdn.com/podcasts/0a8118dc-a5d4-11ef-9194-0393d1e9fecb/image/1ef9f541d0ed6d3ea00707834d6b1800.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress</url>
       <title>Respect the Crit — Empire's Edge — curated Star Wars actual play</title>
       <link>https://github.com/Quarky/shadowrunfeed/tree/main/star-wars</link>
     </image>
-    <itunes:image href="https://megaphone.imgix.net/podcasts/0a8118dc-a5d4-11ef-9194-0393d1e9fecb/image/1ef9f541d0ed6d3ea00707834d6b1800.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+    <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/0a8118dc-a5d4-11ef-9194-0393d1e9fecb/image/1ef9f541d0ed6d3ea00707834d6b1800.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
     <item>
       <title>Empire's Edge - Ep. 79: Back to Black Spire</title>
       <link>https://respectthecrit.libsyn.com/empires-edge-ep-79-back-to-blackspire</link>
@@ -56,7 +56,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>105</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/12c147c4-a5d4-11ef-a2a8-7b7aed015593/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/12c147c4-a5d4-11ef-a2a8-7b7aed015593/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>At the edge of the galaxy so far away.  Black was the Spire that called me to stay.    Show social &amp; schedule -  Beegax Botano - Alex Herrera  Elo - Jamie Lee-Bonés  Xelora - Susan Spenader  K'Ruliss - Xavier Trudeau-Deschênes ...</itunes:subtitle>
       <itunes:summary>At the edge of the galaxy so far away.  Black was the Spire that called me to stay.
   
@@ -139,7 +139,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>104</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/131416ca-a5d4-11ef-a2a8-279699a1de0e/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/131416ca-a5d4-11ef-a2a8-279699a1de0e/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Elo learns the truth about their strange experiences.    Show social &amp; schedule -  Beegax Botano - Alex Herrera  Elo - Jamie Lee-Bonés  Xelora - Susan Spenader  K'Ruliss - Xavier Trudeau-Deschênes  Host &amp; GM - Ian Duncan ...</itunes:subtitle>
       <itunes:summary>Elo learns the truth about their strange experiences.
   
@@ -216,7 +216,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>103</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/13697b42-a5d4-11ef-a2a8-2fa8b64eff0d/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/13697b42-a5d4-11ef-a2a8-2fa8b64eff0d/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Come chill in the call with us behind the scenes of our Star Wars campaign as we level up, spend a little XP, and chat!    Show social &amp; schedule -  Beegax Botano - Alex Herrera  Elo - Jamie Lee-Bonés  Xelora - Susan Spenader  K'Ruliss...</itunes:subtitle>
       <itunes:summary>Come chill in the call with us behind the scenes of our Star Wars campaign as we level up, spend a little XP, and chat!
   
@@ -305,7 +305,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>102</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/13bde75e-a5d4-11ef-a2a8-7749bc4f08c7/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/13bde75e-a5d4-11ef-a2a8-7749bc4f08c7/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Celebrate your favorite Wookie holiday with us, a long time ago in a galaxy far, far away.    Show social &amp; schedule -  Beegax Botano - Alex Herrera  Elo - Jamie Lee-Bonés  Xelora - Susan Spenader  K'Ruliss - Xavier Trudeau-Deschênes ...</itunes:subtitle>
       <itunes:summary>Celebrate your favorite Wookie holiday with us, a long time ago in a galaxy far, far away.
   
@@ -411,7 +411,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>101</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/14111456-a5d4-11ef-a2a8-e3e153ea3c0c/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/14111456-a5d4-11ef-a2a8-e3e153ea3c0c/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>It's the set up for the joke, and also the punchline.    Show social &amp; schedule -  Beegax Botano - Alex Herrera  Elo - Jamie Lee-Bonés  Xelora - Susan Spenader  K'Ruliss - Xavier Trudeau-Deschênes  Host &amp; GM - Ian Duncan ...</itunes:subtitle>
       <itunes:summary>It's the set up for the joke, and also the punchline.
   
@@ -502,7 +502,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>100</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1463c9f8-a5d4-11ef-a2a8-af330d0f4fdf/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1463c9f8-a5d4-11ef-a2a8-af330d0f4fdf/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Making their way downtown.  Flying fast, Black Sun pass and Batuu bound.    Show social &amp; schedule -  Beegax Botano - Alex Herrera  Elo - Jamie Lee-Bonés  Xelora - Susan Spenader  K'Ruliss - Xavier Trudeau-Deschênes  Host &amp; GM...</itunes:subtitle>
       <itunes:summary>Making their way downtown.  Flying fast, Black Sun pass and Batuu bound.
   
@@ -592,7 +592,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>99</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/14b5aa66-a5d4-11ef-a2a8-6320f344cdef/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/14b5aa66-a5d4-11ef-a2a8-6320f344cdef/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The fearless fringers simultaneously battle their way into and out of a criminal fortress.    Show social &amp; schedule -  Beegax Botano - Alex Herrera  Elo - Jamie Lee-Bonés  Xelora - Susan Spenader  K'Ruliss - Xavier Trudeau-Deschênes ...</itunes:subtitle>
       <itunes:summary>The fearless fringers simultaneously battle their way into and out of a criminal fortress.
   
@@ -684,7 +684,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>98</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/15062b3a-a5d4-11ef-a2a8-738674056e3d/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/15062b3a-a5d4-11ef-a2a8-738674056e3d/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Sister Elo, oh, the time has come.    Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Xelora - Susan Spenader  Host &amp; GM - Ian Duncan    Whatever the system, whether it's a miss or a hit, you always...</itunes:subtitle>
       <itunes:summary>Sister Elo, oh, the time has come.
   
@@ -758,7 +758,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>97</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/15565362-a5d4-11ef-a2a8-3f81712c7e66/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/15565362-a5d4-11ef-a2a8-3f81712c7e66/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The best bois of Respect The Crit play an impromptu game of "For The Queen" by Alex Roberts, published by     Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Xelora - Susan Spenader  Xavier Trudeau-Deschênes ...</itunes:subtitle>
       <itunes:summary>The best bois of Respect The Crit play an impromptu game of "For The Queen" by Alex Roberts, published by Evil Hat Productions
   
@@ -837,7 +837,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>96</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/15aa9274-a5d4-11ef-a2a8-7b8efe496dda/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/15aa9274-a5d4-11ef-a2a8-7b8efe496dda/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Splitting the party, classic Star Wars stuff babeee!    Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Xelora - Susan Spenader  Host &amp; GM - Ian Duncan    Whatever the system, whether it's a miss or a...</itunes:subtitle>
       <itunes:summary>Splitting the party, classic Star Wars stuff babeee!
   
@@ -928,7 +928,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>95</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/16027944-a5d4-11ef-a2a8-d7668f6d9ee3/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/16027944-a5d4-11ef-a2a8-d7668f6d9ee3/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Can't get rid of 'ole Bonny, he's just too handsome.    Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Xelora - Susan Spenader  Host &amp; GM - Ian Duncan    Whatever the system, whether it's a miss or a...</itunes:subtitle>
       <itunes:summary>Can't get rid of 'ole Bonny, he's just too handsome.
   
@@ -1019,7 +1019,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>94</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1653844c-a5d4-11ef-a2a8-c718940bcdaf/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1653844c-a5d4-11ef-a2a8-c718940bcdaf/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The fearless fringers must choose to make a final stand or hold out for one last hope.  Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Xelora - Susan Spenader  Host &amp; GM - Ian Duncan    Whatever the...</itunes:subtitle>
       <itunes:summary>The fearless fringers must choose to make a final stand or hold out for one last hope.
   Show social &amp; schedule - @RespectTheCrit
@@ -1110,7 +1110,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>93</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/16a6bf36-a5d4-11ef-a2a8-0320b8cbfedf/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/16a6bf36-a5d4-11ef-a2a8-0320b8cbfedf/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The fearless fringers fight off more foes, and make a risky gamble to stay alive.  Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Xelora - Susan Spenader  Host &amp; GM - Ian Duncan    Whatever the system,...</itunes:subtitle>
       <itunes:summary>The fearless fringers fight off more foes, and make a risky gamble to stay alive.
   Show social &amp; schedule - @RespectTheCrit
@@ -1195,7 +1195,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>92</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/16fc1698-a5d4-11ef-a2a8-df5a8be89c86/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/16fc1698-a5d4-11ef-a2a8-df5a8be89c86/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Xelora, Beegax, and Elo find cover and try to survive the scraplands.  Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Xelora - Susan Spenader  Host &amp; GM - Ian Duncan    Whatever the system, whether it's a...</itunes:subtitle>
       <itunes:summary>Xelora, Beegax, and Elo find cover and try to survive the scraplands.
   Show social &amp; schedule - @RespectTheCrit
@@ -1281,7 +1281,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>91</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1750aa64-a5d4-11ef-a2a8-07fae031f94d/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1750aa64-a5d4-11ef-a2a8-07fae031f94d/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Execute episode 66!  Sides are chosen and the skirmish in the Mantellian scraplands begins!  Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Xelora - Susan Spenader  Host &amp; GM - Ian Duncan    Whatever...</itunes:subtitle>
       <itunes:summary>Execute episode 66!  Sides are chosen and the skirmish in the Mantellian scraplands begins!
   Show social &amp; schedule - @RespectTheCrit
@@ -1356,7 +1356,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>90</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/17a822d0-a5d4-11ef-a2a8-7ff8fcf1dc51/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/17a822d0-a5d4-11ef-a2a8-7ff8fcf1dc51/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Jamie, Alex, Susan and Ian draw a map, raise the stakes, and collaboratively build the encounter between two waring factions for the crew of The Way.  Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Xelora - Susan...</itunes:subtitle>
       <itunes:summary>Jamie, Alex, Susan and Ian draw a map, raise the stakes, and collaboratively build the encounter between two waring factions for the crew of The Way.
   Show social &amp; schedule - @RespectTheCrit
@@ -1419,7 +1419,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>89</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/17f5cada-a5d4-11ef-a2a8-171318885529/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/17f5cada-a5d4-11ef-a2a8-171318885529/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The fearless fringers meet other inhabitants of the Mantellian Scraplands.  Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Xelora - Susan Spenader  Host &amp; GM - Ian Duncan    Whatever the system, whether...</itunes:subtitle>
       <itunes:summary>The fearless fringers meet other inhabitants of the Mantellian Scraplands.
   Show social &amp; schedule - @RespectTheCrit
@@ -1489,7 +1489,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>81</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1a8bea22-a5d4-11ef-a2a8-c7edb57d2ac1/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1a8bea22-a5d4-11ef-a2a8-c7edb57d2ac1/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The fearless fringers are reunited with a friend before fleeing for their lives!  Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Xelora - Susan Spenader  Host &amp; GM - Ian Duncan    Whatever the system,...</itunes:subtitle>
       <itunes:summary>The fearless fringers are reunited with a friend before fleeing for their lives!
   Show social &amp; schedule - @RespectTheCrit
@@ -1564,7 +1564,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>80</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1adfdb00-a5d4-11ef-a2a8-d7a9ca556c69/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1adfdb00-a5d4-11ef-a2a8-d7a9ca556c69/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The fearless fringers emerge from a crashed transport in the dangerous Mantillian Scraplands.  Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Xelora - Susan Spenader  Host &amp; GM - Ian Duncan    Whatever the...</itunes:subtitle>
       <itunes:summary>The fearless fringers emerge from a crashed transport in the dangerous Mantillian Scraplands.
   Show social &amp; schedule - @RespectTheCrit
@@ -1643,7 +1643,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>79</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1b36cbcc-a5d4-11ef-a2a8-13cbe6d89e6b/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1b36cbcc-a5d4-11ef-a2a8-13cbe6d89e6b/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Beegax, Elo, and Xelora are ambushed on a speeding train!  Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Xelora - Susan Spenader  Host &amp; GM - Ian Duncan    Whatever the system, whether it's a miss or a...</itunes:subtitle>
       <itunes:summary>Beegax, Elo, and Xelora are ambushed on a speeding train!
   Show social &amp; schedule - @RespectTheCrit
@@ -1727,7 +1727,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>78</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1b89be04-a5d4-11ef-a2a8-57e81080382c/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1b89be04-a5d4-11ef-a2a8-57e81080382c/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The race is over, the dust has settled, and the fearless fringers continue their business on Ord Mantell.  Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Xelora - Susan Spenader  Host &amp; GM - Ian Duncan   ...</itunes:subtitle>
       <itunes:summary>The race is over, the dust has settled, and the fearless fringers continue their business on Ord Mantell.
   Show social &amp; schedule - @RespectTheCrit
@@ -1813,7 +1813,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>77</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1bd9fbb2-a5d4-11ef-a2a8-b7ff4c41e1e4/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1bd9fbb2-a5d4-11ef-a2a8-b7ff4c41e1e4/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>This is it, the home stretch!  Whoever crosses the finish line first is the winner and everyone after that is just some variation of last.  Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Xelora - Susan...</itunes:subtitle>
       <itunes:summary>This is it, the home stretch!  Whoever crosses the finish line first is the winner and everyone after that is just some variation of last.
   Show social &amp; schedule - @RespectTheCrit
@@ -1911,7 +1911,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>76</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1c2f1566-a5d4-11ef-a2a8-638d0a9e1d59/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1c2f1566-a5d4-11ef-a2a8-638d0a9e1d59/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Xelora and Beegax are in the lead as the fearless fringers drift into the hardest part of the podrace course!  Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Xelora - Susan Spenader  Host &amp; GM - Ian Duncan ...</itunes:subtitle>
       <itunes:summary>Xelora and Beegax are in the lead as the fearless fringers drift into the hardest part of the podrace course!
   Show social &amp; schedule - @RespectTheCrit
@@ -2010,7 +2010,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>75</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1c85caa0-a5d4-11ef-a2a8-e795517dcb03/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1c85caa0-a5d4-11ef-a2a8-e795517dcb03/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>And they're off!  The Akina Downhill podrace begins and the fearless fringers risk their lives to win it big.  Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Xelora - Susan Spenader  Host &amp; GM - Ian Duncan...</itunes:subtitle>
       <itunes:summary>And they're off!  The Akina Downhill podrace begins and the fearless fringers risk their lives to win it big.
   Show social &amp; schedule - @RespectTheCrit
@@ -2097,7 +2097,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>74</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1cd7b144-a5d4-11ef-a2a8-2f52f0f485cd/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1cd7b144-a5d4-11ef-a2a8-2f52f0f485cd/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Elo, Beegax and Xelora arrive at the Akina Downhill podrace and put it all on the line.  Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Xelora - Susan Spenader  Host &amp; GM - Ian Duncan    Whatever the...</itunes:subtitle>
       <itunes:summary>Elo, Beegax and Xelora arrive at the Akina Downhill podrace and put it all on the line.
   Show social &amp; schedule - @RespectTheCrit
@@ -2178,7 +2178,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>73</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1d2b900c-a5d4-11ef-a2a8-67b7770498a2/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1d2b900c-a5d4-11ef-a2a8-67b7770498a2/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Elo and Beegax meet an old friend of Xelora's to try and secure a sponsor for the Akina Downhill podrace.  Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Xelora - Susan Spenader  Host &amp; GM - Ian Duncan   ...</itunes:subtitle>
       <itunes:summary>Elo and Beegax meet an old friend of Xelora's to try and secure a sponsor for the Akina Downhill podrace.
   Show social &amp; schedule - @RespectTheCrit
@@ -2254,7 +2254,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>72</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1d7c3d54-a5d4-11ef-a2a8-f7238658a3ce/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1d7c3d54-a5d4-11ef-a2a8-f7238658a3ce/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Elo and Beegax meet Gir's unknown contact on the destination planet Ord Mantell  Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Xelora - Susan Spenader  Host &amp; GM - Ian Duncan    Whatever the system,...</itunes:subtitle>
       <itunes:summary>Elo and Beegax meet Gir's unknown contact on the destination planet Ord Mantell
   Show social &amp; schedule - @RespectTheCrit
@@ -2322,7 +2322,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>71</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1dcce920-a5d4-11ef-a2a8-6ffe3930b094/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1dcce920-a5d4-11ef-a2a8-6ffe3930b094/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The conclusion of the Lolth-beast heist of the most delicious treasure in the galaxy! A one shot, Star Wars Themed game of Honey Heist by Grant Howitt.  You can get the game here:   Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax...</itunes:subtitle>
       <itunes:summary>The conclusion of the Lolth-beast heist of the most delicious treasure in the galaxy!
  A one shot, Star Wars Themed game of Honey Heist by Grant Howitt.  You can get the game here: https://gshowitt.itch.io/honey-heist
@@ -2383,7 +2383,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>70</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1e25d9cc-a5d4-11ef-a2a8-3f9f503513ec/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1e25d9cc-a5d4-11ef-a2a8-3f9f503513ec/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>A highly specialized team of Lolth-beasts organize the greatest heist in the galaxy! A one shot, Star Wars Themed game of Honey Heist by Grant Howitt.  You can get the game here:   Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax...</itunes:subtitle>
       <itunes:summary>A highly specialized team of Lolth-beasts organize the greatest heist in the galaxy!
  A one shot, Star Wars Themed game of Honey Heist by Grant Howitt.  You can get the game here: https://gshowitt.itch.io/honey-heist
@@ -2452,7 +2452,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>69</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1ea0c056-a5d4-11ef-a2a8-23d84a365ec1/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1ea0c056-a5d4-11ef-a2a8-23d84a365ec1/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>New paths and new potential for the crew of The Way, but first escape!  Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Xelora - Susan Spenader  Host &amp; GM - Ian Duncan    Whatever the system, whether it's a...</itunes:subtitle>
       <itunes:summary>New paths and new potential for the crew of The Way, but first escape!
   Show social &amp; schedule - @RespectTheCrit
@@ -2523,7 +2523,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>68</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1ef3821e-a5d4-11ef-a2a8-c32c427fed41/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1ef3821e-a5d4-11ef-a2a8-c32c427fed41/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Beegax and Elo encounter an Inquisitor deep below the ocean.  Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Host &amp; GM - Ian Duncan    Whatever the system, whether it's a miss or a hit, you always gotta...</itunes:subtitle>
       <itunes:summary>Beegax and Elo encounter an Inquisitor deep below the ocean.
   Show social &amp; schedule - @RespectTheCrit
@@ -2588,7 +2588,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>67</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1f45ca56-a5d4-11ef-a2a8-b72e4a54b46c/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1f45ca56-a5d4-11ef-a2a8-b72e4a54b46c/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The crew of The Way discover the location revealed by the Rakatan beacons.  Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Host &amp; GM - Ian Duncan    Whatever the system, whether it's a miss or a hit, you...</itunes:subtitle>
       <itunes:summary>The crew of The Way discover the location revealed by the Rakatan beacons.
   Show social &amp; schedule - @RespectTheCrit
@@ -2660,7 +2660,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>66</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1f99626a-a5d4-11ef-a2a8-d773ee31f4b4/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1f99626a-a5d4-11ef-a2a8-d773ee31f4b4/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The crew of The Way attempt to repair what the temple has broken.  Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Host &amp; GM - Ian Duncan    Whatever the system, whether it's a miss or a hit, you always...</itunes:subtitle>
       <itunes:summary>The crew of The Way attempt to repair what the temple has broken.
   Show social &amp; schedule - @RespectTheCrit
@@ -2751,7 +2751,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>65</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/1ff1c6c6-a5d4-11ef-a2a8-4ff700ed2ffb/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/1ff1c6c6-a5d4-11ef-a2a8-4ff700ed2ffb/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Elo and Beegax continue to navigate the strange, shifting forces within an ancient, dark side temple.  Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Host &amp; GM - Ian Duncan    Whatever the system, whether...</itunes:subtitle>
       <itunes:summary>Elo and Beegax continue to navigate the strange, shifting forces within an ancient, dark side temple.
   Show social &amp; schedule - @RespectTheCrit
@@ -2835,7 +2835,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>65</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/209c029e-a5d4-11ef-a2a8-e7ec5c6773ca/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/209c029e-a5d4-11ef-a2a8-e7ec5c6773ca/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Exploration of the second Rakatan temple lead Elo and Beegax into a malevolent maze of their own making.  Show social &amp; schedule -  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Host &amp; GM - Ian Duncan    Whatever the system,...</itunes:subtitle>
       <itunes:summary>Exploration of the second Rakatan temple lead Elo and Beegax into a malevolent maze of their own making.
   Show social &amp; schedule - @RespectTheCrit
@@ -2904,7 +2904,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>64</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/20ed4258-a5d4-11ef-a2a8-d72566349625/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/20ed4258-a5d4-11ef-a2a8-d72566349625/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The fearless fringers uncover a second temple location and once again delve deep into the planet.  Social and scheduling -  Host &amp; GM - Ian Duncan  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera    Whatever the system, whether it's a...</itunes:subtitle>
       <itunes:summary>The fearless fringers uncover a second temple location and once again delve deep into the planet.
   Social and scheduling - @RespectTheCrit
@@ -2971,7 +2971,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>63</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/213f0e44-a5d4-11ef-a2a8-7fe4045fcbeb/image/661d619fb8df99d4f275af0d00076439.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/213f0e44-a5d4-11ef-a2a8-7fe4045fcbeb/image/661d619fb8df99d4f275af0d00076439.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The fearless fringers explore an ancient temple of an extinct, dark side using civilization on the planet of Lehon.    Social and scheduling -  Host &amp; GM - Ian Duncan  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera    Whatever the...</itunes:subtitle>
       <itunes:summary>The fearless fringers explore an ancient temple of an extinct, dark side using civilization on the planet of Lehon.
   
@@ -3043,7 +3043,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>43</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/27dc4b0e-a5d4-11ef-a2a8-237e53a9bb85/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/27dc4b0e-a5d4-11ef-a2a8-237e53a9bb85/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>‼️IMPORTANT LINKS‼️ Enter to win official Fallout RPG prizes in our Fallout Episode 1 giveaway -  Also, check out our custom URL and visit Modiphius -  The crew of The Way continue their trek through the jungles of Lehon.  Having survived...</itunes:subtitle>
       <itunes:summary>‼️IMPORTANT LINKS‼️
  Enter to win official Fallout RPG prizes in our Fallout Episode 1 giveaway - Enter To Win Here!
@@ -3122,7 +3122,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>42</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/282ef548-a5d4-11ef-a2a8-3baf44d3fa28/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/282ef548-a5d4-11ef-a2a8-3baf44d3fa28/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>‼️IMPORTANT LINKS‼️ Red Cross Blood Donation -    It’s been a long journey for our fearless fringers as they explore an ancient and uncharted region of Wild Space. They’ve learned very quickly that even though the planet Lehon no...</itunes:subtitle>
       <itunes:summary>‼️IMPORTANT LINKS‼️
  Red Cross Blood Donation - redcrossblood.org
@@ -3196,7 +3196,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>41</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2886c7f0-a5d4-11ef-a2a8-c3136dd6f625/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2886c7f0-a5d4-11ef-a2a8-c3136dd6f625/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The crew of The Way find themselves above the planet of Lehon,  an ancient world full of forgotten knowledge and strange secrets in the unmapped  regions of wild space.   This is the last known location of Beegax’s lost friend Chai...</itunes:subtitle>
       <itunes:summary>The crew of The Way find themselves above the planet of Lehon,  an ancient world full of forgotten knowledge and strange secrets in the unmapped  regions of wild space.   This is the last known location of Beegax’s lost friend Chai Chai, a Chandra fan slicer on the run for stealing classified Imperial information.
  After sharing a dream of childhood memories, Beegax and Elo are convinced the Force is involved in their unexplainable experiences, and decide to keep this information a secret from the rest of the crew.  But are they the only ones holding something back?  Will their trust be challenged out here in the unknown?  The crew of The Way may need a beacon to guide them through this strange, uncharted world.
@@ -3276,7 +3276,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>40</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/28dea916-a5d4-11ef-a2a8-df460e5e8d7b/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/28dea916-a5d4-11ef-a2a8-df460e5e8d7b/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The crew of the way return from a dangerous detour codenamed the "Dollhouse," a derelict Imperial research vessel whose inhabitants stalked our fearless fringers as they tried to loot the abandoned ship.  Barely escaping with their lives, they...</itunes:subtitle>
       <itunes:summary>The crew of the way return from a dangerous detour codenamed the "Dollhouse," a derelict Imperial research vessel whose inhabitants stalked our fearless fringers as they tried to loot the abandoned ship.  Barely escaping with their lives, they return with a haul of scavenged supplies to trade for credits and information on a safe route into the uncharted Lehon system.
  However, Elo also returns with a haunting souvenir, a mask belonging to one of the abhorrent experiments aboard the derelict ship, a strange reminder of some elusive element of Elo’s program, buried deep beneath their circuits and memory.  The crew returns to the Ring of Kafrene to sell off their goods, get some well earned R&amp;R, and begin their next journey into the unknown regions of Wild Space.
@@ -3363,7 +3363,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>39</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2931f77e-a5d4-11ef-a2a8-7f66901f0381/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2931f77e-a5d4-11ef-a2a8-7f66901f0381/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Still aboard a derelict ship, Elo and Beegax attempt to escape and reconvene with the rest of their crew aboard The Way, gone silent since it unexpectedly separated from the Imperial research vessel.  But time is running out!  With life...</itunes:subtitle>
       <itunes:summary>Still aboard a derelict ship, Elo and Beegax attempt to escape and reconvene with the rest of their crew aboard The Way, gone silent since it unexpectedly separated from the Imperial research vessel. 
  But time is running out!  With life support on limited supply, the fearless fringers and their associates attempt to leave out an airlock with their scavenged loot, but a terrifying new type of trooper stands in the way of their survival.
@@ -3437,7 +3437,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>38</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2980c2c8-a5d4-11ef-a2a8-83b15072bb39/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2980c2c8-a5d4-11ef-a2a8-83b15072bb39/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The Crew of The Way learned they are not the only beings alive aboard the Dollhouse.  They discovered the ship’s crew mangled and massacred, and a gruesome lab of human and clone experiments being done aboard the Imperial research vessel....</itunes:subtitle>
       <itunes:summary>The Crew of The Way learned they are not the only beings alive aboard the Dollhouse.  They discovered the ship’s crew mangled and massacred, and a gruesome lab of human and clone experiments being done aboard the Imperial research vessel.  
  After surviving a surprise attack by a terrifying new kind of trooper, Elo’s reality disrupting glitches compelled them to violently remove the mask from their shadowy advisory.  Elo, Beegax, and their crew may not be alone in the darkness of this ship, but the promise of credits and salvage entices them further into it’s depths.
@@ -3507,7 +3507,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>37</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/29d289e6-a5d4-11ef-a2a8-0fdd2c362f8d/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/29d289e6-a5d4-11ef-a2a8-0fdd2c362f8d/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Elo, Beegax and their crew find themselves aboard a derelict Imperial research vessel, codenamed "The Dollhouse".  Looking for loot they found the violent aftermath of some secret experiment gone horribly wrong! With no survivors the...</itunes:subtitle>
       <itunes:summary>Elo, Beegax and their crew find themselves aboard a derelict Imperial research vessel, codenamed "The Dollhouse".  Looking for loot they found the violent aftermath of some secret experiment gone horribly wrong!
  With no survivors the abandoned ship drifted into unmarked routes through the Expanse Region of the galaxy, and yet "The Dollhouse" may not be as empty as originally thought.  Now the fringers hope their scavenging will be worth the danger of whoever or whatever stalks them from the shadows.
@@ -3581,7 +3581,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>36</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2a258d9e-a5d4-11ef-a2a8-e3d988c8fae5/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2a258d9e-a5d4-11ef-a2a8-e3d988c8fae5/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>In search of repairs for their ship, The Crew of the Way find themselves on the ring of Kafrene, a failed mining operation and busy trading hub occupied by the Empire.  Needing to earn a few extra credits and learn a safe route through wild...</itunes:subtitle>
       <itunes:summary>In search of repairs for their ship, The Crew of the Way find themselves on the ring of Kafrene, a failed mining operation and busy trading hub occupied by the Empire.  Needing to earn a few extra credits and learn a safe route through wild space, Elo and Beegax agree to take on a job, locating and looting a derelict Imperial ship rumored to be floating unprotected somewhere in the Expansion region.
  After probing for more information and a few more credits at a backroom sabacc game, the way crew is ready to once again jump into the unknown and potential dangers found abundantly at the Empire’s Edge.
@@ -3666,7 +3666,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>35</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2a7ae1d6-a5d4-11ef-a2a8-ebe60cca163d/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2a7ae1d6-a5d4-11ef-a2a8-ebe60cca163d/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>‼️IMPORTANT LINKS AND TOOLS‼️  A straight forward and informative info graph about reimagining public safety.  Easy to understand and easy to send to others.  An entertaining and concise video about dismantling, defunding and abolishing...</itunes:subtitle>
       <itunes:summary>‼️IMPORTANT LINKS AND TOOLS‼️
   A Police Free Future - An FAQ
@@ -3801,7 +3801,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>34</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2acd78ba-a5d4-11ef-a2a8-97a919ab58e7/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2acd78ba-a5d4-11ef-a2a8-97a919ab58e7/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>‼️IMPORTANT LINKS AND TOOLS‼️ DONATE Go Fund Me:  AAPI community fund and verified fundraisers of the victims and their families. Asian Americans Advancing Justice - Atlanta  Fundraising support for victims and their families Stop AAPI Hate ...</itunes:subtitle>
       <itunes:summary>‼️IMPORTANT LINKS AND TOOLS‼️
  DONATE
@@ -3989,7 +3989,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>33</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2b246062-a5d4-11ef-a2a8-9788d913442a/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2b246062-a5d4-11ef-a2a8-9788d913442a/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>‼️IMPORTANT LINKS AND TOOLS‼️ DONATE Go Fund Me:  AAPI community fund and verified fundraisers of the victims and their families. Asian Americans Advancing Justice - Atlanta  Fundraising support for victims and their families Stop AAPI Hate ...</itunes:subtitle>
       <itunes:summary>‼️IMPORTANT LINKS AND TOOLS‼️
  DONATE
@@ -4130,7 +4130,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>32</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2b7db108-a5d4-11ef-a2a8-cb66d660549b/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2b7db108-a5d4-11ef-a2a8-cb66d660549b/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The plan is in motion.  Beegax, Elo, and the crew of The Way have done all they can to prepare for the ambitious take over of two sets of artillery.  And with the sudden death of criminal Zalto the Hutt, they race against time in order to...</itunes:subtitle>
       <itunes:summary>The plan is in motion.  Beegax, Elo, and the crew of The Way have done all they can to prepare for the ambitious take over of two sets of artillery.  And with the sudden death of criminal Zalto the Hutt, they race against time in order to raise chaos amongst the factions in and around the planet Socorro, in order to escape the frontier system.
  Equal parts cunning, subterfuge, bravery, and luck are required to pull off their difficult scheme, balanced upon a razor thin margin for error.  With the odds stacked against them, and the potential for it all to fall apart, Elo and Beegax submit themselves and their crew to two different dangerous deployments.
@@ -4200,7 +4200,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>31</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2bd15ccc-a5d4-11ef-a2a8-f7c630a8ef5c/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2bd15ccc-a5d4-11ef-a2a8-f7c630a8ef5c/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Zalto the Hutt is dead.  His grip on Socorro severed, much to the elation of the criminal Triumvirate that governs the planet.  But before his corpulent corpse can cool, the fearless fringers Elo and Beegax must enact the rest of their plan...</itunes:subtitle>
       <itunes:summary>Zalto the Hutt is dead.  His grip on Socorro severed, much to the elation of the criminal Triumvirate that governs the planet.  But before his corpulent corpse can cool, the fearless fringers Elo and Beegax must enact the rest of their plan to throw Socorro into chaos in order to escape the system.
  Their troubles far from over, Beegax and Elo scramble to keep their element of surprise as The Empire’s shadow looms in its search for the surly dug slicer and his stolen Imperial intelligence.  Will the crime lord Triumvirate keep their end of a bitter bargain?  Will a swift retaliation come from the Hutt home world?  Will the Empire crack down on this frontier town?  Freedom hangs in the balance for our star weary wanderers.
@@ -4280,7 +4280,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>30</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2d26fc6c-a5d4-11ef-a2a8-9beaf233d55a/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2d26fc6c-a5d4-11ef-a2a8-9beaf233d55a/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Put on your Jawa jammies and snuggle into your Tauntauns, it's a Respect The Crit Star Wars Holiday Special!   For more info and scheduling follow  Host &amp; GM - Ian Duncan  Elo - Jamie Lee-Bonés  Beegax Botano - Alex Herrera  Whatever the...</itunes:subtitle>
       <itunes:summary>Put on your Jawa jammies and snuggle into your Tauntauns, it's a Respect The Crit Star Wars Holiday Special!
   
@@ -4376,7 +4376,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>29</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2d7bc5e4-a5d4-11ef-a2a8-1b6ef8eefa42/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2d7bc5e4-a5d4-11ef-a2a8-1b6ef8eefa42/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The cards are dealt, all bets are off, and the crew of The Way have made a plan to deal with not only their blackmail blues, but the criminal leaders on the dusty frontier of Socorro.  Elo and Beegax once again head to the unfinished casino of...</itunes:subtitle>
       <itunes:summary>The cards are dealt, all bets are off, and the crew of The Way have made a plan to deal with not only their blackmail blues, but the criminal leaders on the dusty frontier of Socorro.  Elo and Beegax once again head to the unfinished casino of Zalto the Hutt to enact the first step of their clever but dangerous ploy.
  Will they manage to play both sides and beat the House?  Or Will their numbers come up 86?  The stakes and the aces have never been higher, and when the chips are down the fringers may need to push their luck.
@@ -4467,7 +4467,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>28</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2dd2c18c-a5d4-11ef-a2a8-23959fbdb485/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2dd2c18c-a5d4-11ef-a2a8-23959fbdb485/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Once again the fringers Elo and Beegax made a climatic escape from Socorro’s walled city.  Only this time they have joined with Bothan spy, Gir Tu'Tey, the elusive son of Elo’s former master.  With their search for Gir finally over,...</itunes:subtitle>
       <itunes:summary>Once again the fringers Elo and Beegax made a climatic escape from Socorro’s walled city.  Only this time they have joined with Bothan spy, Gir Tu'Tey, the elusive son of Elo’s former master.  With their search for Gir finally over, Beegax and Elo can now focus on escaping Socorro alive.
  Extorted by the Triumvirate, in deep with Zalto the Hutt, hounded by Imperials, and still pursued by assailants, the fringers mouths have talked them into corners their feet might have trouble walking out of.  The duo may be facing down more enemies than they ever have before, but for the first time they may also have more allies at their backs.
@@ -4555,7 +4555,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>27</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2e244eee-a5d4-11ef-a2a8-9798dd059e4c/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2e244eee-a5d4-11ef-a2a8-9798dd059e4c/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Outer Rim fringers, Elo and Beegax, have once again traveled to the walled city of Cjallysce'i in hopes of finding the son of Elo’s former Bothan master.  Trying to keep their movements untracked, they journeyed through underground volcanic...</itunes:subtitle>
       <itunes:summary>Outer Rim fringers, Elo and Beegax, have once again traveled to the walled city of Cjallysce'i in hopes of finding the son of Elo’s former Bothan master.  Trying to keep their movements untracked, they journeyed through underground volcanic tunnels to reach their destination in secret.  But after finding their mark within a discreet safe house, the fringers were ambushed by an unknown IG assassin unit and Beegax was shot by blaster bolt.
  Who is hunting our hapless heroes?  Will they make it out of the walled city alive once more?  Will Elo be forced to choose between their duty or their alliance?  Life hangs in the balance in this Socorran shootout.
@@ -4634,7 +4634,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>26</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2e787a6e-a5d4-11ef-a2a8-5fcc1274e5c6/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2e787a6e-a5d4-11ef-a2a8-5fcc1274e5c6/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>After an exhaustive search, Elo and Beegax have finally found the son of Elo’s former master, a Bothan spy named Gir Tu'Tey, hiding out in the isolated city of Cjallysce'i.  Spending time and resources to track him down has embroiled the...</itunes:subtitle>
       <itunes:summary>After an exhaustive search, Elo and Beegax have finally found the son of Elo’s former master, a Bothan spy named Gir Tu'Tey, hiding out in the isolated city of Cjallysce'i.  Spending time and resources to track him down has embroiled the fringers in several criminal enterprises and deals have been made with all types of unsavory citizens of Socorro.
  Can this reunion bring the closure Elo is looking for?  What other agreements will our fringers make or break just to survive?  Life and loyalty tips in the balance out here at the Emipre’s Edge.
@@ -4705,7 +4705,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>25</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2ef5203c-a5d4-11ef-a2a8-33b69d19e436/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2ef5203c-a5d4-11ef-a2a8-33b69d19e436/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>After a harrowing battle with Socorran fauna, Beegax and Elo continue their journey to the walled city of Cjaalysce'i via a network of tunnels below the surface of the planet.  However, human crew for hire, Verse, is less than thrilled about the...</itunes:subtitle>
       <itunes:summary>After a harrowing battle with Socorran fauna, Beegax and Elo continue their journey to the walled city of Cjaalysce'i via a network of tunnels below the surface of the planet.  However, human crew for hire, Verse, is less than thrilled about the fringers plans to help a Hutt fool the local crime lords and instigate an open conflict between Socorro and the Hutt homeworld.
  But will her objections endanger Elo and Beegax’s plans?  Will they be forced to hide another body?  Survival and obligation pull in two directions as our fringers navigate the subterranean labyrinth.
@@ -4775,7 +4775,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>24</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2f481706-a5d4-11ef-a2a8-07e122004538/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2f481706-a5d4-11ef-a2a8-07e122004538/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Back on Socorro, The fringers, Beegax and Elo have struck a deal with the off world gangster, Zalto the Hutt.  In exchange for faking the Hutt’s death, giving him an excuse to go to war with the local Socorran crime lords, Elo and Beegax have...</itunes:subtitle>
       <itunes:summary>Back on Socorro, The fringers, Beegax and Elo have struck a deal with the off world gangster, Zalto the Hutt.  In exchange for faking the Hutt’s death, giving him an excuse to go to war with the local Socorran crime lords, Elo and Beegax have been given access to secret, underground tunnels running form the Hutt casino under the walled city, Cjallysce'i.
  Once again traversing below the surface of the planet, our fringers tread cautiously into the darkest depths, in hopes of finding Elo’s elusive Bothan beneficiary.
@@ -4838,7 +4838,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>23</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2f9d18f0-a5d4-11ef-a2a8-9f2f1a7f0b12/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2f9d18f0-a5d4-11ef-a2a8-9f2f1a7f0b12/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>On the return trip couriering from the Imperial base on Scarif, the crew of The Way panicked after plowing into a pod of pesky purrgils, knocking their ship out of light speed.  Elo believed they were on the verge of understanding their strange...</itunes:subtitle>
       <itunes:summary>On the return trip couriering from the Imperial base on Scarif, the crew of The Way panicked after plowing into a pod of pesky purrgils, knocking their ship out of light speed.  Elo believed they were on the verge of understanding their strange glitches and once again recruited Beegax’s help to slice into they’re own mind.  However the delve into the droid’s depths went much deeper than they expected, pulling  Beegax and Elo into a strange miasma.
  Pushing for answers Elo found themselves on the planet Dathomir among the mysterious Nightsisters, during a surprise attack by Separatist forces.  Both fringers made it back firmly aboard their ship but with unanswered questions, unexplainable experiences, and unfinished business.
@@ -4905,7 +4905,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>22</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/2fef4292-a5d4-11ef-a2a8-f73de8f47892/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/2fef4292-a5d4-11ef-a2a8-f73de8f47892/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>CONTENT WARNING: dismemberment, loud W.A.P. in the episode tag Heading back to the planet Socorro, Elo interfaced with their ship, The Way, in an attempt to scan for pirate threats when entering the system. But Elo was unexpectedly drawn into some...</itunes:subtitle>
       <itunes:summary>CONTENT WARNING: dismemberment, loud W.A.P. in the episode tag
  Heading back to the planet Socorro, Elo interfaced with their ship, The Way, in an attempt to scan for pirate threats when entering the system. But Elo was unexpectedly drawn into some mysterious part of their program, and found themselves on the surface of Dathomir, a remote world shrouded in mystery.
@@ -4998,7 +4998,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>21</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/3044b682-a5d4-11ef-a2a8-8fc943edbbd0/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/3044b682-a5d4-11ef-a2a8-8fc943edbbd0/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>DONATE: Bond funds to support Wisconsin protesters:  Directory of community bail funds by state:  Donate to help with Jacob Blake's medical bills and recovery:  Donate to these national civil liberty organizations:   Visit  to donate and find the...</itunes:subtitle>
       <itunes:summary>DONATE:
  Bond funds to support Wisconsin protesters:
@@ -5093,7 +5093,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>20</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/30982092-a5d4-11ef-a2a8-4fd604414376/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/30982092-a5d4-11ef-a2a8-4fd604414376/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Against Beegax’s own advice, the fringers have taken a job for Zalto the Hutt, who has hired them to make an exchange on the Imperial outpost of Scarif. Now they are caught in the middle of a dangerous power struggle between the corpulent criminal...</itunes:subtitle>
       <itunes:summary>Against Beegax’s own advice, the fringers have taken a job for Zalto the Hutt, who has hired them to make an exchange on the Imperial outpost of Scarif.
  Now they are caught in the middle of a dangerous power struggle between the corpulent criminal and the machiavellian malefactors of Socorro.  On which side will their loyalties fall, who is worth more to betray, and will they be able to come away unscathed or be buried among the shallow graves of those that stood against these crime lords of the Outer Rim?
@@ -5189,7 +5189,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>19</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/30eb488a-a5d4-11ef-a2a8-639b84f90450/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/30eb488a-a5d4-11ef-a2a8-639b84f90450/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Beegax and Elo have accepted a job from gregarious gangster, Zalto the Hutt.  Transporting cargo and materials between the Outer Rim world of Socorro, and the Imperial occupied paradise of Scarif.  In exchange they learned of a Bothan...</itunes:subtitle>
       <itunes:summary>Beegax and Elo have accepted a job from gregarious gangster, Zalto the Hutt.  Transporting cargo and materials between the Outer Rim world of Socorro, and the Imperial occupied paradise of Scarif.  In exchange they learned of a Bothan residing behind the clandestine walls of  Cjaalysce'i, identified as Sno Ba’all.  A possible lead in their search for the Bothan Spy Gir Tu’Tey.  But Elo and Beegax are caught between sides, pressured to assassinate Zalto for the crime lords of Socorro, or to turn the tables and ally with the hubristic Hutt.
  All while the Empire moves in to suppress insurgent activity in the region and continue their search for stolen slicing equipment.  The fearless fingers are anxious to leave the desert world as tensions and occupying forces mount around this dusty frontier.
@@ -5287,7 +5287,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>18</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/313cc55c-a5d4-11ef-a2a8-3b5238959366/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/313cc55c-a5d4-11ef-a2a8-3b5238959366/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>While avoiding the Empire presence on Socorro, Elo and Beegax took the opportunity to re-equip and rearm themselves, and came away with a rare Jedi weapon from a less than reputable source.  After recouping their losses, the fringers make their...</itunes:subtitle>
       <itunes:summary>While avoiding the Empire presence on Socorro, Elo and Beegax took the opportunity to re-equip and rearm themselves, and came away with a rare Jedi weapon from a less than reputable source.  After recouping their losses, the fringers make their way to the extravagant casino at the edge of the city, its construction rising to rival the towers of Soco-Jaal spaceport.
  It is there they are to meet Zalto the Hutt, a notorious gangster and target of an assassination plot engineered by the crime lords of Socorro.  Elo and Beegax must weigh their option carefully, which side of this rivalry will they fall on, what are they willing to risk, and how will they escape the system alive?
@@ -5358,7 +5358,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>17</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/318e5f2a-a5d4-11ef-a2a8-77de42bf8251/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/318e5f2a-a5d4-11ef-a2a8-77de42bf8251/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>IT'S A SHOPPING EPISODE! The Empire is on Socorro!  Imperial forces arrive after a clash with Saw Gerrera's Partisans on the Outer Rim frontier.  Looking to put down any rebellious uprising, storm troopers patrol the cities, continuing...</itunes:subtitle>
       <itunes:summary>IT'S A SHOPPING EPISODE!
  The Empire is on Socorro!  Imperial forces arrive after a clash with Saw Gerrera's Partisans on the Outer Rim frontier.  Looking to put down any rebellious uprising, storm troopers patrol the cities, continuing their search for sensitive stolen data. 
@@ -5424,7 +5424,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>16</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/31e11cc4-a5d4-11ef-a2a8-cba9de6fd1b0/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/31e11cc4-a5d4-11ef-a2a8-cba9de6fd1b0/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>The renegade slicer, Beegax Botano, and the modified medical droid, Elo, attempted a high speed escape from Imperial troopers, targeting Beegax’s specialized slicing computer. With Elo’s glitches getting worse, and their contacts unable to help...</itunes:subtitle>
       <itunes:summary>The renegade slicer, Beegax Botano, and the modified medical droid, Elo, attempted a high speed escape from Imperial troopers, targeting Beegax’s specialized slicing computer.
  With Elo’s glitches getting worse, and their contacts unable to help them, the fearless fingers took a risky gambit and engaged their attackers head on.  With the assist of some mysterious yet timely strangers, the fringers brought down the stormtrooper shuttle.  But just when they thought they’d escape danger, Beegax and Elo were abducted by the unknown vigilantes and taken without explanation to a location unknown.
@@ -5508,7 +5508,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>15</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/3235f8b6-a5d4-11ef-a2a8-eb1fea7d1312/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/3235f8b6-a5d4-11ef-a2a8-eb1fea7d1312/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>!!IMPORTANT LINKS AND TOOLS!!! Use  to identify your state and federal reps AND use their scripts to make phone calls to the offices of your representatives.  They also have an app. Use  to identify and contact the offices of many of your...</itunes:subtitle>
       <itunes:summary>!!IMPORTANT LINKS AND TOOLS!!!
  Use FiveCalls.Org to identify your state and federal reps AND use their scripts to make phone calls to the offices of your representatives.  They also have an app.
@@ -5595,7 +5595,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>14</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/328a0da2-a5d4-11ef-a2a8-c34c810bfb87/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/328a0da2-a5d4-11ef-a2a8-c34c810bfb87/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Beegax &amp; Ello, along with their new allies, Verse &amp; Kreed, planned a risky mission to rescue Verse's comrade, hiding out on an Imperial outpost in an occupied, war torn system.  While infiltrating the Empire’s marshaling station near...</itunes:subtitle>
       <itunes:summary>Beegax &amp; Ello, along with their new allies, Verse &amp; Kreed, planned a risky mission to rescue Verse's comrade, hiding out on an Imperial outpost in an occupied, war torn system.  While infiltrating the Empire’s marshaling station near the planet Geoniss, the crew made contact with Verse’s desperate friend, a pregnant Culisetto anxious to get her children smuggled to safety.
  With Beegax’s swift slicing &amp; Ello’s medical expertise the crew were able to implant the young Culisetto eggs in Beegax’s own body &amp; transport them safely to the frontier planet of Tatooine.  Now having made good on their bargain with Verse, the enterprising adventurers hope to enlist the helpful human and gregarious gran as full fledged members of the crew of The Way.
@@ -5654,7 +5654,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:episodeType>bonus</itunes:episodeType>
       <itunes:season>1</itunes:season>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/32dd0070-a5d4-11ef-a2a8-3f9c6597c9ee/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/32dd0070-a5d4-11ef-a2a8-3f9c6597c9ee/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>This self quarantine record peaks beneath the Jedi robe &amp; answers listener questions about the campaign, the characters, and the nerdy people behind it all!   For more info and scheduling  GM - Ian Duncan  Elo - Jamie Lee-Bonés  Beegax...</itunes:subtitle>
       <itunes:summary>This self quarantine record peaks beneath the Jedi robe &amp; answers listener questions about the campaign, the characters, and the nerdy people behind it all!
   
@@ -5717,7 +5717,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>13</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/33338e72-a5d4-11ef-a2a8-1f5d9e7d68ec/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/33338e72-a5d4-11ef-a2a8-1f5d9e7d68ec/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Having successfully recovered a ship from the dunes of the Socorran Badlands, Ello, Beegax and the crew begin the journey to Geonosis, a battleground of the Clone Wars and a system completely occupied by the Galactic Empire.  Elo and Beegax have...</itunes:subtitle>
       <itunes:summary>Having successfully recovered a ship from the dunes of the Socorran Badlands, Ello, Beegax and the crew begin the journey to Geonosis, a battleground of the Clone Wars and a system completely occupied by the Galactic Empire.  Elo and Beegax have promised to help rescue Verse’s friend trapped on a nearby space station locked down by the Imperial military.  With little time and less information, The intrepid crew discuss their options and formulate a plan.
   
@@ -5795,7 +5795,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>12</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/3385203e-a5d4-11ef-a2a8-8397d4887391/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/3385203e-a5d4-11ef-a2a8-8397d4887391/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Dragging themselves out of the Socorran Badlands, Beegax, Elo and Verse returned to their ship, only to find the fractured freighter grounded with gravity locks.  More complications arose when they discover the body of the Black Sun bounty hunter...</itunes:subtitle>
       <itunes:summary>Dragging themselves out of the Socorran Badlands, Beegax, Elo and Verse returned to their ship, only to find the fractured freighter grounded with gravity locks.  More complications arose when they discover the body of the Black Sun bounty hunter was also missing, stolen by the crime lords of Socorro, who hope to extort the fringers into assassinating a Hutt rival.  While the intrepid crew try to negotiate for favor in Socorro’s criminal underworld, the clock ticks down on Verse’s rescue mission to the war zone of Geonosis.  Tensions run high, with questions unanswered, and danger begins to surround Elo and Beegax, leaving little room to escape.
   
@@ -5867,7 +5867,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>11</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/33d88148-a5d4-11ef-a2a8-c7c48cc5b5c3/image/dad1c9e23c3927398a8533c92184572f.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/33d88148-a5d4-11ef-a2a8-c7c48cc5b5c3/image/dad1c9e23c3927398a8533c92184572f.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>After stealing from a group of Nikto gangsters Elo, Beegax and Verse fled into the night, only to be chased across the sands.  Their plans of escape where further flurried by one of Socorro’s harrowing hazards, a deadly sandstorm! ...</itunes:subtitle>
       <itunes:summary>After stealing from a group of Nikto gangsters Elo, Beegax and Verse fled into the night, only to be chased across the sands.  Their plans of escape where further flurried by one of Socorro’s harrowing hazards, a deadly sandstorm!  Outgunned and soon to be overrun, Beegax steered directly into the wind and sand, in an attempt to lose their pursuers, only to have the gangster’s starship join the chase.  A rebooted but severally injured Elo rushed to assist in their evasion, but Socorro’s storm devoured all and our fleeing fringers were sucked down through the swift sands into the darkness below.
   
@@ -5935,7 +5935,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>10</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/342b91f8-a5d4-11ef-a2a8-db11d8e7bb23/image/69f5146f743ca36b41623bf08555a5e4.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/342b91f8-a5d4-11ef-a2a8-db11d8e7bb23/image/69f5146f743ca36b41623bf08555a5e4.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Deep in the Socorran Badlands, Elo, Beegax, and their new partner in crime, Verse, successfully steal several crates of contraband, and race back to civilization.  They are pursued by a group of Nikto gangsters, looking to reclaim their purloined...</itunes:subtitle>
       <itunes:summary>Deep in the Socorran Badlands, Elo, Beegax, and their new partner in crime, Verse, successfully steal several crates of contraband, and race back to civilization.  They are pursued by a group of Nikto gangsters, looking to reclaim their purloined property.  Overrun and outgunned, Elo was critically injured in the escape, just as a terrifying sand storm began to make its way across the planet’s surface.
   
@@ -6004,7 +6004,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>9</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/348149fe-a5d4-11ef-a2a8-83d25ff4f062/image/69f5146f743ca36b41623bf08555a5e4.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/348149fe-a5d4-11ef-a2a8-83d25ff4f062/image/69f5146f743ca36b41623bf08555a5e4.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>After a tense meeting with the human Socorron, Vers, Elo and Beegax agree to help her rescue a friend from the nearby system of Geonosis.  In exchange, their new ally agrees to assist them with a dubious deed for the Rodian, Placeebo, whose...</itunes:subtitle>
       <itunes:summary>After a tense meeting with the human Socorron, Vers, Elo and Beegax agree to help her rescue a friend from the nearby system of Geonosis.  In exchange, their new ally agrees to assist them with a dubious deed for the Rodian, Placeebo, whose connections to Socorro’s underworld offers the promise of credits and commission.
  However these opportunities come with strings, tied to the fat fingers of a fearsome Hutt gangster, Zalto.  But can Beegax and Elo afford to pass up the chance to impress the influential?  The aforementioned appointment far on the outskirts of the city, could be more than the fringers bargained for, and Elo and Beegax may learn the full price of a favor on the black sands of Socorro.
@@ -6073,7 +6073,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>8</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/35129b7a-a5d4-11ef-a2a8-b78b3ba72b8b/image/69f5146f743ca36b41623bf08555a5e4.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/35129b7a-a5d4-11ef-a2a8-b78b3ba72b8b/image/69f5146f743ca36b41623bf08555a5e4.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Elo and Beegax land on the planet Socorro, an Outer Rim world far from the concerns or control of the ever expanding Empire.  Only hours after arriving and already in debt, the fearless fringers look for a means to make repairs to their badly...</itunes:subtitle>
       <itunes:summary>Elo and Beegax land on the planet Socorro, an Outer Rim world far from the concerns or control of the ever expanding Empire.  Only hours after arriving and already in debt, the fearless fringers look for a means to make repairs to their badly damaged ship.  Venturing out from the spaceport into the planet’s capital city, Vakeyya, Beegax and Elo make their way to the Umbra Vale tavern, following up on a furtive lead  and hoping to learn more about the Bothan agent, Gir Tu’Tey hiding somewhere on the scorched surface of Socorro.
   
@@ -6137,7 +6137,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>7</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/3561de56-a5d4-11ef-a2a8-4b37363fef46/image/69f5146f743ca36b41623bf08555a5e4.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/3561de56-a5d4-11ef-a2a8-4b37363fef46/image/69f5146f743ca36b41623bf08555a5e4.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Elo and Beegax limp into Socorro after narrowly escaping a pirate attack within the asteroid belt surrounding the planet.  The crew of the Crooked Horn, led by captain D’Vreq Nemenox left the intrepid spacer’s ship broken and damaged,...</itunes:subtitle>
       <itunes:summary>Elo and Beegax limp into Socorro after narrowly escaping a pirate attack within the asteroid belt surrounding the planet.  The crew of the Crooked Horn, led by captain D’Vreq Nemenox left the intrepid spacer’s ship broken and damaged, but ultimately un-plundered.
  With their spirits tested, their bodies pushed to their limits and their ship in bad need of repair, Elo and Beegax brave a new and possibly dangerous world, hoping for a warmer welcome upon the black sands of this Outer Rim frontier.
@@ -6200,7 +6200,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>6</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/35b5a27a-a5d4-11ef-a2a8-578b521049f3/image/69f5146f743ca36b41623bf08555a5e4.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/35b5a27a-a5d4-11ef-a2a8-578b521049f3/image/69f5146f743ca36b41623bf08555a5e4.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Leaving Bothawui behind, Beegax and Elo have finally arrived at their destination, the remote world of Socorro in the Outer Rim.  A system at the edge of the empire and the boundaries of uncharted, wild space. The intrepid fringers plot their...</itunes:subtitle>
       <itunes:summary>Leaving Bothawui behind, Beegax and Elo have finally arrived at their destination, the remote world of Socorro in the Outer Rim.  A system at the edge of the empire and the boundaries of uncharted, wild space. The intrepid fringers plot their next move now that the seemingly unstoppable bounty hunter is finally defeated…or is he?  Just kidding, he’s definitely dead!
  Approaching the system’s perilous asteroid belt, Beegax and Elo consider the treacherous astral terrain between them and the planet Socorro.
@@ -6261,7 +6261,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>5</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/360a5ba8-a5d4-11ef-a2a8-3329e57f1817/image/69f5146f743ca36b41623bf08555a5e4.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/360a5ba8-a5d4-11ef-a2a8-3329e57f1817/image/69f5146f743ca36b41623bf08555a5e4.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>After discovering the possible last known location of Gir Tu’Tey, newly allied Elo and Beegax Botano are anxious to leave Bothawui for the Socorro system.  But before they could set out, the two tangled with a tough and treacherous...</itunes:subtitle>
       <itunes:summary>After discovering the possible last known location of Gir Tu’Tey, newly allied Elo and Beegax Botano are anxious to leave Bothawui for the Socorro system.  But before they could set out, the two tangled with a tough and treacherous Trandoshan.  Their gallant gambles to overcome the relentless bounty hunter paid off in tenuous victory, but left brave Beegax benumbed and the disparate droid in disrepair.
  Have they finally put down their persistent pursuer?  Can they make it to the Outer Rim before their pasts catch up to them?  Nothing is certain at the edges of the empire and answers are as elusive as missing memories.
@@ -6324,7 +6324,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>4</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/3659c90e-a5d4-11ef-a2a8-3336393db727/image/69f5146f743ca36b41623bf08555a5e4.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/3659c90e-a5d4-11ef-a2a8-3336393db727/image/69f5146f743ca36b41623bf08555a5e4.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Returning to Bothawui, the droid Elo and renegade slicer Beegax Botano smuggled their way onto a doonium ore facility down on the planet. Disguising themselves as common transporters, they attempted to access a Bothan Spy Net intelligence drop, hidden...</itunes:subtitle>
       <itunes:summary>Returning to Bothawui, the droid Elo and renegade slicer Beegax Botano smuggled their way onto a doonium ore facility down on the planet. Disguising themselves as common transporters, they attempted to access a Bothan Spy Net intelligence drop, hidden in plain sight.
  After creating a convincing distraction, Beegax had seconds to slice his way into the network and uncover the whereabouts of Gir Tu’Tey, a young Bothan spy and son of Elo’s former master.
@@ -6388,7 +6388,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>3</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/36aa9c12-a5d4-11ef-a2a8-ffe384ae6b29/image/69f5146f743ca36b41623bf08555a5e4.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/36aa9c12-a5d4-11ef-a2a8-ffe384ae6b29/image/69f5146f743ca36b41623bf08555a5e4.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>Floating above the Bothan homeworld, the droid Elo and the renegade slicer, Beegax Botano, recuperate from their skirmish down on the planet. Both are anxious to leave Bothan space after escaping a terrifying Trandoshan bounty hunter set on capturing...</itunes:subtitle>
       <itunes:summary>Floating above the Bothan homeworld, the droid Elo and the renegade slicer, Beegax Botano, recuperate from their skirmish down on the planet.
  Both are anxious to leave Bothan space after escaping a terrifying Trandoshan bounty hunter set on capturing Beegax and his customized slicing deck. However, Elo must learn the secret location of Gir Tu’Tey, to fulfill a final request given to them by their deceased Bothan master.
@@ -6451,7 +6451,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>2</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/36fd3aa8-a5d4-11ef-a2a8-9b538ee8954c/image/69f5146f743ca36b41623bf08555a5e4.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/36fd3aa8-a5d4-11ef-a2a8-9b538ee8954c/image/69f5146f743ca36b41623bf08555a5e4.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>It is a time of celebration on Bothawui. Fugitive slicer, Beegax Botano, avoids the crowds and consequences of the bounty on his head, but a sinister assailant stalks him from the shadows. Meanwhile, the masterless droid, Elo makes their way through...</itunes:subtitle>
       <itunes:summary>It is a time of celebration on Bothawui.
  Fugitive slicer, Beegax Botano, avoids the crowds and consequences of the bounty on his head, but a sinister assailant stalks him from the shadows.
@@ -6515,7 +6515,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:season>1</itunes:season>
       <itunes:episode>1</itunes:episode>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/374f7188-a5d4-11ef-a2a8-ff6d17e7553c/image/69f5146f743ca36b41623bf08555a5e4.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/374f7188-a5d4-11ef-a2a8-ff6d17e7553c/image/69f5146f743ca36b41623bf08555a5e4.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>It is a period of uncertainty and fear. The Clone Wars are over, the Jedi are destroyed, and the newly formed GALACTIC EMPIRE controls the galaxy through oppression and tyranny. In this dark era, the lone droid LO-RNA returns with their recently...</itunes:subtitle>
       <itunes:summary>It is a period of uncertainty and fear. The Clone Wars are over, the Jedi are destroyed, and the newly formed GALACTIC EMPIRE controls the galaxy through oppression and tyranny.
  In this dark era, the lone droid LO-RNA returns with their recently deceased master to the planet Bothawui, home world of the Bothan species and their infamous espionage network.  Bound by a sombre duty to their late owner, the droid Elo is compelled to take on one final task.
@@ -6563,7 +6563,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
       <itunes:episodeType>trailer</itunes:episodeType>
       <itunes:season>1</itunes:season>
       <itunes:author>Respect The Crit</itunes:author>
-      <itunes:image href="https://megaphone.imgix.net/podcasts/37a7c4aa-a5d4-11ef-a2a8-1b61a3d016e8/image/69f5146f743ca36b41623bf08555a5e4.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
+      <itunes:image href="https://megaphone-images.spotifycdn.com/podcasts/37a7c4aa-a5d4-11ef-a2a8-1b61a3d016e8/image/69f5146f743ca36b41623bf08555a5e4.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress" />
       <itunes:subtitle>A new actual play table top RPG podcast about exploring new worlds, characters, and game systems through campaign story telling.  Releasing bi-weekly starting in December 2019.  Please join us for our first campaign "Empire's Edge" in the...</itunes:subtitle>
       <itunes:summary>A new actual play table top RPG podcast about exploring new worlds, characters, and game systems through campaign story telling.  Releasing bi-weekly starting in December 2019.  Please join us for our first campaign "Empire's Edge" in the Star Wars rpg system by Fantasy Flight games.
  Please visit us @RespectTheCrit on social media for more info and scheduling
