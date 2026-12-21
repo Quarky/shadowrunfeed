@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:56:55.143572+00:00",
+  "generated_at": "2026-12-21T13:14:41.716207+00:00",
   "state": "published",
   "sources": [
     {
@@ -30,7 +30,7 @@
       "source_rss": "https://feeds.megaphone.fm/robr3326069327",
       "episodes": 24,
       "skipped": {
-        "not_relevant": 166,
+        "not_relevant": 168,
         "invalid_audio": 0,
         "duplicated": 0
       }
