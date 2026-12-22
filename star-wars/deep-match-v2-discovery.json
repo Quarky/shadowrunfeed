@@ -4,7 +4,7 @@
     "shard_moon",
     "moraband"
   ],
-  "generated_at": "2026-12-16T03:14:31.301714+00:00",
+  "generated_at": "2026-12-22T15:19:34.974442+00:00",
   "existing_published_feed_preserved": true,
   "discovery_is_not_automated_rss_promotion": true,
   "searched_source_feeds": 7,
@@ -19,7 +19,7 @@
     "laboratory containment science fiction audio drama"
   ],
   "apple_search_errors": [],
-  "candidate_count": 62,
+  "candidate_count": 60,
   "publisher_transcript_samples": 0,
   "method": "Multiple-constraint scenario prefilter; metadata scores are not transcript review. Human scene-level audit and exact episode/publisher enclosure checks required before adding.",
   "candidates": [
@@ -946,44 +946,6 @@
     },
     {
       "source": "apple-podcast-episode-search",
-      "search_query": "alien archaeology lost civilization podcast",
-      "title": "Sanxingdui and the Shu State",
-      "publisher_synopsis": "This week, we explore yet another place that’s not a backwater or influenced by aliens! In 1986, two pits were excavated at the site of Sanxingdui (Three Stars Mound) in what is today China’s Sichuan province. These two pits, and six more uncovered in 2021, were full of bronze, jade, gold, and ivory objects that appear to have been “sacrificed” (burned or broken) before burial. The artifacts were made in a style never before seen in Chinese material culture. What was going on at Sanxingdui, and why was the site abruptly abandoned thousands of years ago? We can tell you right off the bat that it wasn’t aliens, but you’ll have to listen to the episode to find out more! Interested in learning about how to use X-Rays and similar technology in archaeology? Check out the linked PaleoImaging course from James Elliot! Start your own podcast with Zencastr and get 30% off your first three months with code DIRT. Click this message for more informa",
-      "original_guid": "1000550286636",
-      "episode_link": "https://podcasts.apple.com/us/podcast/sanxingdui-and-the-shu-state/id1404606470?i=1000550286636&uo=4",
-      "publisher": "The Dirt Podcast",
-      "theme": "SHARD MOON",
-      "metadata_relevance": 25,
-      "triggered_scene_mechanisms": [
-        "alien ruins"
-      ],
-      "confidence": "directory_metadata",
-      "full_transcript_examined": false,
-      "audio_reachability_verified": false,
-      "publisher_enclosure_verified": false,
-      "release_state": "discovery_only_requires_publisher_rss_matching"
-    },
-    {
-      "source": "apple-podcast-episode-search",
-      "search_query": "alien archaeology lost civilization podcast",
-      "title": "Sanxingdui and the Shu State - Dirt 175",
-      "publisher_synopsis": "This week, we explore yet another place that’s not a backwater or influenced by aliens! In 1986, two pits were excavated at the site of Sanxingdui (Three Stars Mound) in what is today China’s Sichuan province. These two pits, and six more uncovered in 2021, were full of bronze, jade, gold, and ivory objects that appear to have been “sacrificed” (burned or broken) before burial. The artifacts were made in a style never before seen in Chinese material culture. What was going on at Sanxingdui, and why was the site abruptly abandoned thousands of years ago? We can tell you right off the bat that it wasn’t aliens, but you’ll have to listen to the episode to find out more! Interested in learning about how to use X-Rays and similar technology in archaeology? Check out the linked PaleoImaging course from James Elliot! Start your own podcast with Zencastr and get 30% off your first three months with code DIRT. Click this message for more informa",
-      "original_guid": "1000550287712",
-      "episode_link": "https://podcasts.apple.com/us/podcast/sanxingdui-and-the-shu-state-dirt-175/id947912823?i=1000550287712&uo=4",
-      "publisher": "The Archaeology Podcast Network Feed",
-      "theme": "SHARD MOON",
-      "metadata_relevance": 25,
-      "triggered_scene_mechanisms": [
-        "alien ruins"
-      ],
-      "confidence": "directory_metadata",
-      "full_transcript_examined": false,
-      "audio_reachability_verified": false,
-      "publisher_enclosure_verified": false,
-      "release_state": "discovery_only_requires_publisher_rss_matching"
-    },
-    {
-      "source": "apple-podcast-episode-search",
       "search_query": "Korriban Sith Tomb",
       "title": "Star Wars Knights of the Old Repblic II The Sith Lords (Light Side)",
       "publisher_synopsis": "Synopsis Five years after the events from Star Wars Knights of the Old Republic, the Sith Lords have hunted the Jedi to the edge of extinction and are on the verge of crushing the Old Republic. With the Jedi Order in ruin, the Republic’s only hope is a lone Jedi struggling to reconnect with the Force. As this Jedi, you will be faced with the galaxy’s most dire decision: Follow the light side or succumb to the dark… ~~~~~ Gameplay Playlist ~~~~~ Android iOS ~~~~~ Twitter Website Hosted on Acast. See acast.com/privacy for more information.",
@@ -1024,7 +986,7 @@
       "source": "derelict",
       "source_rss": "https://feeds.megaphone.fm/SBP4341397353",
       "title": "Season 1 - FATHOM - E1 - In the Dark We See",
-      "publisher_synopsis": "DERELICT Premium: https://derelict.supercast.com Something has been found at the bottom of Earth's ocean. An ancient artifact that can only be described as a giant door, inset into the ocean floor. It became known as the Vault. A gigantic enigma, buried and forgotten...nineteen thousand feet down. Just the kind of thing that would interest the galaxy's most powerful corporation, Maas-Dorian. To study the artifact, the company built a massive, self-contained, secret laboratory base surrounding it. That base is named Fathom. It's objective: unlock the secrets of the artifact and discover what it holds.​ A group of scientists, engineers, and workers led by Dr. Eva Graff and Commander Joe Freeman have been working on that task for almost a year, but with little to show for it. The Vault has yet to give up its secrets, and their employers are beginning to lose patience. Add to that, some on the base say they hear...voices. Inside the signal ",
+      "publisher_synopsis": "DERELICT Premium: https://derelict.supercast.com Something has been found at the bottom of Earth's ocean. An ancient artifact that can only be described as a giant door , inset into the ocean floor. It became known as the Vault. A gigantic enigma, buried and forgotten...nineteen thousand feet down. Just the kind of thing that would interest the galaxy's most powerful corporation, Maas-Dorian. To study the artifact, the company built a massive, self-contained, secret laboratory base surrounding it. That base is named Fathom. It's objective: unlock the secrets of the artifact and discover what it holds.​ A group of scientists, engineers, and workers led by Dr. Eva Graff and Commander Joe Freeman have been working on that task for almost a year, but with little to show for it. The Vault has yet to give up its secrets, and their employers are beginning to lose patience. Add to that, some on the base say they hear...voices. Inside the signal",
       "original_guid": "Buzzsprout-8638228",
       "episode_link": "",
       "role": "research_candidate",
@@ -1037,9 +999,9 @@
       "full_transcript_examined": false,
       "publisher_transcript_urls": [],
       "enclosure_type": "audio/mpeg",
-      "declared_bytes": "0",
+      "declared_bytes": "47836682",
       "has_https_publisher_enclosure": true,
-      "publisher_enclosure_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/swap.fm/track/WgbGgxzM3MFRwjmX5fnx/traffic.megaphone.fm/SBP1450899020.mp3?updated=1744759209",
+      "publisher_enclosure_url": "https://rss.art19.com/episodes/41c9cda0-be68-4926-bca8-dc87056db5ea.mp3?rss_browser=BAhJIiJRdWFya3lDYW1wYWlnbkVwaXNvZGVSZXNlYXJjaAY6BkVU--ead4c888b16c376f2671b2bea3c5883d4331b73a",
       "publisher_pub_date": "Mon, 07 Jun 2021 14:00:00 -0000",
       "enclosure_signed_or_volatile": false,
       "audio_reachability_verified": false,
