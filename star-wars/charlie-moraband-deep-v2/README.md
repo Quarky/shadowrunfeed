@@ -61,8 +61,7 @@ A NEW independent 46-episode listening edition dated 26 December 2026; all previ
 | 43 | ACTUAL PLAY · FR | [Star Wars - Rebels sans cause - Sur Moraband](https://podcasters.spotify.com/pod/show/drolistes/episodes/Star-Wars---Rebels-sans-cause---Sur-Moraband-entk99) — Les Drôlistes | French-language tabletop story on Moraband, with a difficult cargo choice. |
 | 44 | AUDIO STORY | [Star Wars: Knights of the Old Republic - Resurgence Episode 5 - The Circle](https://podcasters.spotify.com/pod/show/jeff-lincoln/episodes/Star-Wars-Knights-of-the-Old-Republic---Resurgence-Episode-5---The-Circle-e1h9ar8) — Star Wars: Knights of the Old Republic - Resurgence | Original Old Republic audio fiction involving Sith infiltration and a former Sith world. |
 | 45 | AUDIO STORY | [Star Wars: Knights of the Old Republic - Resurgence Episode 9 - Saboteur](https://podcasters.spotify.com/pod/show/jeff-lincoln/episodes/Star-Wars-Knights-of-the-Old-Republic---Resurgence-Episode-9---Saboteur-e2di1ba) — Star Wars: Knights of the Old Republic - Resurgence | Original Old Republic story on a saboteur and an approaching fleet clash; later-series context. |
-| 46 | SITH LEGENDS | [University of Coruscant 3:1 Marka Ragnos](https:
-//podcasters.spotify.com/pod/show/universityofcoruscant/episodes/University-of-Coruscant-31-Marka-Ragnos-e1luc6c) — University of Coruscant | Short accessible Marka Ragnos history in a fictional university-lecture format. |
+| 46 | SITH LEGENDS | [University of Coruscant 3:1 Marka Ragnos](https://podcasters.spotify.com/pod/show/universityofcoruscant/episodes/University-of-Coruscant-31-Marka-Ragnos-e1luc6c) — University of Coruscant | Short accessible Marka Ragnos history in a fictional university-lecture format. |
 
 ## Import and verification
 
@@ -70,4 +69,3 @@ A NEW independent 46-episode listening edition dated 26 December 2026; all previ
 - Podcast apps can use **Add by RSS URL** to add this new subscription; it does not replace existing subscriptions.
 - All enclosures stay on original publisher HTTPS servers. The catalog does not own redistribution rights in the recordings.
 - The files must actually be published to GitHub and verified from an outside HTTP client before the subscription is claimed live.
-
