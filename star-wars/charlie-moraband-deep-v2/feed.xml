@@ -6,6 +6,9 @@
     <description>46 new original-source Star Wars podcast recordings: Korriban/Moraband, ancient Sith, dark-side trials and actual-play ideas. No audio overlap with 56 previous curated RSS files scanned 26 December 2026. Other parties’ fiction does not establish Charlie campaign history.</description>
     <language>en</language>
     <itunes:author>Independent Moraband Listening Index</itunes:author>
+    <itunes:summary>A source-verified secondary Moraband and Korriban expedition listening catalog, with 46 distinct publisher-hosted recordings and no repeats from the existing curated source catalog.</itunes:summary>
+    <itunes:type>serial</itunes:type>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@main/star-wars/cover.png" />
     <itunes:explicit>yes</itunes:explicit>
     <itunes:category text="Leisure" />
     <atom:link href="https://raw.githubusercontent.com/Quarky/shadowrunfeed/main/star-wars/charlie-moraband-deep-v2/feed.xml" rel="self" type="application/rss+xml" />
