@@ -4,6 +4,6 @@
     <title>Moraband Unheard Alternatives</title>
   </head>
   <body>
-    <outline type="rss" text="Moraband — Unheard Alternatives (46)" title="Moraband — Unheard Alternatives (46)" xmlUrl="https://raw.githubusercontent.com/Quarky/shadowrunfeed/main/star-wars/charlie-moraband-deep-v2/feed.xml" />
+    <outline type="rss" text="Moraband — Unheard Alternatives (46)" title="Moraband — Unheard Alternatives (46)" xmlUrl="https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@main/star-wars/charlie-moraband-deep-v2/feed.xml" />
   </body>
 </opml>
