@@ -1,6 +1,6 @@
 # Charlie Campaign — Moraband Deep Scan: Unheard Alternatives (Edition II)
 
-**Subscribe:** https://raw.githubusercontent.com/Quarky/shadowrunfeed/main/star-wars/charlie-moraband-deep-v2/feed.xml
+**Subscribe:** https://cdn.jsdelivr.net/gh/Quarky/shadowrunfeed@main/star-wars/charlie-moraband-deep-v2/feed.xml
 
 A NEW independent 46-episode listening edition dated 26 December 2026; all previous feeds remain unchanged. No publisher audio is downloaded, modified or rehosted.
 
