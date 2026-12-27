@@ -1,0 +1,327 @@
+{
+  "edition": "2026-12-27",
+  "method": "original publisher RSS per-item iTunes explicit, GUID or exact publisher media identity, no inference",
+  "results": [
+    {
+      "rank": 1,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 3,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "no"
+    },
+    {
+      "rank": 5,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 218,
+      "status": "error",
+      "rating": "unknown",
+      "error": "ValueError"
+    },
+    {
+      "rank": 26,
+      "status": "matched",
+      "match": "guid",
+      "rating": "yes",
+      "channel_rating": "true"
+    },
+    {
+      "rank": 21,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 9,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 37,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 187,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 245,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 66,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 275,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 276,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 31,
+      "status": "matched",
+      "match": "guid",
+      "rating": "yes",
+      "channel_rating": "true"
+    },
+    {
+      "rank": 39,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "no"
+    },
+    {
+      "rank": 49,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "true"
+    },
+    {
+      "rank": 58,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "true"
+    },
+    {
+      "rank": 293,
+      "status": "matched",
+      "match": "guid",
+      "rating": "yes",
+      "channel_rating": "true"
+    },
+    {
+      "rank": 27,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "true"
+    },
+    {
+      "rank": 283,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 301,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 52,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 345,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 12,
+      "status": "matched",
+      "match": "guid",
+      "rating": "yes",
+      "channel_rating": "true"
+    },
+    {
+      "rank": 28,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 29,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 227,
+      "status": "matched",
+      "match": "guid",
+      "rating": "yes",
+      "channel_rating": "true"
+    },
+    {
+      "rank": 191,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "true"
+    },
+    {
+      "rank": 112,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 213,
+      "status": "matched",
+      "match": "guid",
+      "rating": "yes",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 271,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 335,
+      "status": "matched",
+      "match": "guid",
+      "rating": "yes",
+      "channel_rating": "true"
+    },
+    {
+      "rank": 296,
+      "status": "matched",
+      "match": "guid",
+      "rating": "yes",
+      "channel_rating": "true"
+    },
+    {
+      "rank": 299,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "true"
+    },
+    {
+      "rank": 7,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 225,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "no"
+    },
+    {
+      "rank": 18,
+      "status": "matched",
+      "match": "guid",
+      "rating": "yes",
+      "channel_rating": "true"
+    },
+    {
+      "rank": 25,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "yes"
+    },
+    {
+      "rank": 264,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 295,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 177,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "yes"
+    },
+    {
+      "rank": 243,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "true"
+    },
+    {
+      "rank": 11,
+      "status": "matched",
+      "match": "guid",
+      "rating": "yes",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 170,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 171,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    },
+    {
+      "rank": 238,
+      "status": "matched",
+      "match": "guid",
+      "rating": "no",
+      "channel_rating": "false"
+    }
+  ]
+}
