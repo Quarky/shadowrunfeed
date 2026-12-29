@@ -4,7 +4,7 @@
     "shard_moon",
     "moraband"
   ],
-  "generated_at": "2026-12-22T15:19:34.974442+00:00",
+  "generated_at": "2026-12-29T15:58:29.407244+00:00",
   "existing_published_feed_preserved": true,
   "discovery_is_not_automated_rss_promotion": true,
   "searched_source_feeds": 7,
@@ -19,7 +19,7 @@
     "laboratory containment science fiction audio drama"
   ],
   "apple_search_errors": [],
-  "candidate_count": 60,
+  "candidate_count": 61,
   "publisher_transcript_samples": 0,
   "method": "Multiple-constraint scenario prefilter; metadata scores are not transcript review. Human scene-level audit and exact episode/publisher enclosure checks required before adding.",
   "candidates": [
@@ -660,6 +660,25 @@
       "metadata_relevance": 30,
       "triggered_scene_mechanisms": [
         "alien ruins"
+      ],
+      "confidence": "directory_metadata",
+      "full_transcript_examined": false,
+      "audio_reachability_verified": false,
+      "publisher_enclosure_verified": false,
+      "release_state": "discovery_only_requires_publisher_rss_matching"
+    },
+    {
+      "source": "apple-podcast-episode-search",
+      "search_query": "alien archaeology lost civilization podcast",
+      "title": "The Wonder Record Debacle: How Ancient Astronauts and Aliens Claims Skew Archaeology and Perception of Historical Artifacts",
+      "publisher_synopsis": "Explore how the so‑called Wonder Record catalogue claims to list every alien artifact, and why its lack of scholarly rigor misleads researchers and audiences alike. This episode examines the psychology behind collective belief in extraterrestrial influence and the impact on archaeological funding and interpretation. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "original_guid": "1000809115591",
+      "episode_link": "https://podcasts.apple.com/us/podcast/the-wonder-record-debacle-how-ancient-astronauts/id6843216551?i=1000809115591&uo=4",
+      "publisher": "The Ancient Astronauts Podcast: Ancient Space Aliens, Extraterrestrial Visitors, Lost Civilizations, Mysterious Artifacts, An",
+      "theme": "SHARD MOON",
+      "metadata_relevance": 30,
+      "triggered_scene_mechanisms": [
+        "ancient artifact investigation"
       ],
       "confidence": "directory_metadata",
       "full_transcript_examined": false,
