@@ -78,6 +78,20 @@ def validate(path: str) -> dict:
         errors.append("Every item must retain its own publisher explicit rating")
     if flags["yes"] + flags["true"] == 0 or flags["no"] + flags["false"] == 0:
         errors.append("Blanket explicit rating: both explicit and clean episodes expected")
+    # Creator-authored advisories from independently inspected original scripts.
+    # Do not silently override the publisher's item-level explicit tag.
+    woe_advisories = {
+        2: "body gore", 3: "animal slaughter", 4: "murder",
+        5: "police brutality", 6: "self-harm",
+    }
+    for item in items:
+        title = item.findtext("title", "")
+        match = re.search(r"WOE\\.BEGONE — ([2-6]):", title)
+        if match:
+            episode = int(match.group(1))
+            content = item.findtext("description", "").lower()
+            if "content advisory (creator" not in content or woe_advisories[episode] not in content:
+                errors.append(f"Creator content advisory missing for WOE.BEGONE episode {episode}")
     if dict(counts) != COUNTS:
         errors.append(f"Wrong mix: {dict(counts)}; expected {COUNTS}")
     if len(set.union(*sources.values())) < 12:
