@@ -10,7 +10,9 @@ The feed follows a repeatable 120-item pattern: tracks 001–020 alternate STORY
 
 Selection priorities include the Renraku Arcology Shutdown era, everyday life under corporate control, uncertainty around evidence, institutions and intelligence, medical ethics and bodily autonomy, magic and virtual environments, and player-driven responses to crises. These are thematic comparisons: publisher stories and other campaigns are not events from any one Shadowrun game.
 
-The selection was based on publisher titles/synopses, current source-feed identity and audio availability. Eight original creator-script pages from The Program series were also reviewed through distributed samples. **Most recordings were not listened to from start to finish, and no numerical actual-play share or pacing claims are made.** Some shows begin mid-campaign, which may require prior context. Original audio remains hosted by each publisher.
+The selection was based on publisher titles/synopses, current source-feed identity and audio availability. Eighteen original creator-script pages (eight The Program entries and ten The Vesta Clinic entries) were located and reviewed through distributed samples; this is not complete first-to-last listening. **Most recordings were not listened to from start to finish, and no numerical actual-play share or pacing claims are made.** Some shows begin mid-campaign, which may require prior context. Original audio remains hosted by each publisher.
+
+Individual publisher content ratings are retained: 75 episodes are marked explicit and 45 are marked not explicit. The collection carries a channel-level explicit advisory because it contains explicit episodes; it does not mark every individual episode explicit. Explicit filtering in a podcast client can hide some episodes from general library views until permitted.
 
 ## Source variety
 
