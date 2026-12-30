@@ -48,7 +48,18 @@ def validate(path: str) -> dict:
         if kind != expected:
             errors.append(f"#{pos}: {kind}, expected {expected}")
         desc = item.findtext("description", "")
-        if len(desc) < 190 or "selected as a comparison for" not in desc or "transcripts" not in desc:
+        metadata_evidence = (
+            "selected as a comparison for" in desc
+            and "transcripts" in desc
+        )
+        creator_script_evidence = (
+            "PRIMARY CREATOR-SCRIPT SAMPLE:" in desc
+            and "CAMPAIGN LISTENING FOCUS:" in desc
+            and "CREATOR'S ORIGINAL SCRIPT: https://" in desc
+            and "EVIDENCE AND LIMITS:" in desc
+            and "full audio" in desc
+        )
+        if len(desc) < 190 or not (metadata_evidence or creator_script_evidence):
             errors.append(f"#{pos}: insufficient episode-specific editorial evidence/uncertainty")
         if any(s in desc.lower() for s in PUBLIC_REDACTIONS):
             errors.append(f"#{pos}: private proposed GM content exposed")
