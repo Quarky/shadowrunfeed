@@ -69,6 +69,15 @@ def validate(path: str) -> dict:
         if url in enclosures:
             errors.append(f"#{pos}: duplicate enclosure")
         enclosures.add(url)
+    # Channel-level explicit content advisory must not be inherited as the
+    # episode rating: selected originals include both explicit and clean items.
+    flags = collections.Counter(
+        item.findtext(ITS + "explicit", "").strip().lower() for item in items
+    )
+    if flags["yes"] + flags["no"] + flags["true"] + flags["false"] != len(items):
+        errors.append("Every item must retain its own publisher explicit rating")
+    if flags["yes"] + flags["true"] == 0 or flags["no"] + flags["false"] == 0:
+        errors.append("Blanket explicit rating: both explicit and clean episodes expected")
     if dict(counts) != COUNTS:
         errors.append(f"Wrong mix: {dict(counts)}; expected {COUNTS}")
     if len(set.union(*sources.values())) < 12:
